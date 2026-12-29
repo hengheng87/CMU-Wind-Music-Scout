@@ -51,9 +51,49 @@
     '豎琴', '鋼琴', '總譜', '指揮譜', '分譜', '樂譜'
   ];
 
+  var SIMP_TO_TRAD = {
+    '乐': '樂', '谱': '譜', '风': '風', '龙': '龍', '宫': '宮', '让': '讓',
+    '爱': '愛', '梦': '夢', '选': '選', '协': '協', '组': '組', '响': '響',
+    '号': '號', '长': '長', '传': '傳', '记': '記', '兰': '蘭', '飞': '飛',
+    '华': '華', '团': '團', '师': '師', '声': '聲', '钟': '鐘', '铁': '鐵',
+    '竖': '豎', '双': '雙', '单': '單', '萨': '薩', '简': '簡', '听': '聽',
+    '灵': '靈', '欢': '歡', '庆': '慶', '节': '節', '圣': '聖', '诞': '誕',
+    '贝': '貝', '门': '門', '蓝': '藍', '绿': '綠', '云': '雲', '电': '電',
+    '时': '時', '间': '間', '来': '來', '这': '這', '个': '個', '们': '們',
+    '实': '實', '战': '戰', '学': '學', '东': '東', '车': '車', '过': '過',
+    '进': '進', '远': '遠', '边': '邊', '动': '動', '关': '關', '开': '開',
+    '见': '見', '现': '現', '语': '語', '话': '話', '读': '讀', '写': '寫',
+    '谁': '誰', '满': '滿', '温': '溫', '泽': '澤', '岛': '島', '岭': '嶺',
+    '阳': '陽', '阴': '陰', '陆': '陸', '险': '險', '际': '際', '随': '隨',
+    '隐': '隱', '难': '難', '离': '離', '鸟': '鳥', '鸣': '鳴', '鱼': '魚',
+    '鲜': '鮮', '齐': '齊', '亚': '亞', '国': '國', '对': '對', '发': '發',
+    '无': '無', '归': '歸', '岁': '歲', '画': '畫', '樱': '櫻', '星': '星',
+    '书': '書', '圆': '圓', '铜': '銅', '管': '管', '键': '鍵', '盘': '盤'
+  };
+
   var INSTRUMENT_WORD_SET = {};
   for (var i = 0; i < INSTRUMENT_WORDS.length; i++) {
     INSTRUMENT_WORD_SET[normalizeText(INSTRUMENT_WORDS[i])] = true;
+  }
+
+  function foldKanaAndCjk(value) {
+    if (!value) return '';
+    var out = '';
+    for (var i = 0; i < value.length; i++) {
+      var code = value.charCodeAt(i);
+      if (code >= 0x30A1 && code <= 0x30F6) {
+        // Katakana -> Hiragana so まーどっく <-> マードック match seamlessly
+        out += String.fromCharCode(code - 0x60);
+      } else {
+        var ch = value.charAt(i);
+        out += SIMP_TO_TRAD[ch] || ch;
+      }
+    }
+    return out;
+  }
+
+  function hasCjkOrKana(value) {
+    return /[\u3040-\u30ff\u3400-\u9fff]/.test(value);
   }
 
   function normalizeText(value) {
@@ -63,7 +103,7 @@
       // NFKC combines half-width katakana dakuten (e.g. ﾏｰﾄﾞｯｸ -> マードック) and full-width chars
       s = s.normalize('NFKC');
     }
-    return s
+    return foldKanaAndCjk(s)
       .replace(/[\u2018\u2019\u201A\u201B\u2032\u2035`´＇]/g, "'")
       .replace(/[\u201C\u201D\u201E\u201F\u2033\u2036＂]/g, '"')
       .replace(/[\u2010-\u2015\u2212\uFF0D]/g, '-')
@@ -74,6 +114,178 @@
 
   function compactText(value) {
     return normalizeText(value).replace(/[\s\-_.,:;()\[\]{}/\\|"'!?・･~]+/g, '');
+  }
+
+  function tokenizeWords(normText) {
+    if (!normText) return [];
+    return normText.split(/[\s\-_.,:;()\[\]{}/\\|"'!?・･~]+/).filter(function (tk) {
+      return tk.length >= 2 || hasCjkOrKana(tk);
+    });
+  }
+
+  /**
+   * Bounded Optimal String Alignment (Damerau-Levenshtein) distance.
+   * Returns maxDist + 1 immediately when distance exceeds maxDist.
+   */
+  function damerauBounded(a, b, maxDist) {
+    var la = a.length;
+    var lb = b.length;
+    if (a === b) return 0;
+    if (Math.abs(la - lb) > maxDist) return maxDist + 1;
+    if (la === 0) return lb;
+    if (lb === 0) return la;
+
+    var prevPrev = null;
+    var prev = new Array(lb + 1);
+    for (var j = 0; j <= lb; j++) prev[j] = j;
+
+    for (var i = 1; i <= la; i++) {
+      var curr = new Array(lb + 1);
+      curr[0] = i;
+      var rowMin = i;
+      var ca = a.charCodeAt(i - 1);
+      for (var k = 1; k <= lb; k++) {
+        var cost = ca === b.charCodeAt(k - 1) ? 0 : 1;
+        var val = Math.min(
+          prev[k] + 1,
+          curr[k - 1] + 1,
+          prev[k - 1] + cost
+        );
+        if (i > 1 && k > 1 && ca === b.charCodeAt(k - 2) && a.charCodeAt(i - 2) === b.charCodeAt(k - 1)) {
+          val = Math.min(val, prevPrev[k - 2] + 1);
+        }
+        curr[k] = val;
+        if (val < rowMin) rowMin = val;
+      }
+      if (rowMin > maxDist) return maxDist + 1;
+      prevPrev = prev;
+      prev = curr;
+    }
+    return prev[lb];
+  }
+
+  function maxEditsForToken(len) {
+    if (len <= 3) return 0;
+    if (len <= 6) return 1;
+    return 2;
+  }
+
+  /**
+   * Returns distance (0..maxDist) if needle matches any token closely, else -1.
+   */
+  function bestTokenFuzzyDistance(needle, candidateTokens, maxDistOverride) {
+    var nLen = needle.length;
+    var maxDist = maxDistOverride != null ? maxDistOverride : maxEditsForToken(nLen);
+    var best = maxDist + 1;
+    for (var i = 0; i < candidateTokens.length; i++) {
+      var cand = candidateTokens[i];
+      if (!cand) continue;
+      if (cand === needle) return 0;
+      if (cand.indexOf(needle) !== -1 && nLen >= 2) return 0;
+      if (maxDist <= 0) continue;
+      if (Math.abs(cand.length - nLen) > maxDist) {
+        // Also allow prefix-length typo matching for longer words (e.g. "christms" vs "christmas")
+        if (cand.length > nLen + maxDist && nLen >= 5) {
+          var pref = cand.slice(0, Math.min(cand.length, nLen + 1));
+          var pd = damerauBounded(needle, pref, maxDist);
+          if (pdistOk(pdistOrMax(pd), best, maxDist)) best = pd;
+        }
+        continue;
+      }
+      var d = damerauBounded(needle, cand, Math.min(maxDist, best - 1));
+      if (d < best) {
+        best = d;
+        if (best === 1) return 1;
+      }
+    }
+    return best <= maxDist ? best : -1;
+  }
+
+  function pdistOrMax(d) { return d; }
+  function pdistOk(d, best, maxDist) { return d <= maxDist && d < best; }
+
+  /**
+   * Checks whether needle is an ordered subsequence of haystack (used for skipped CJK chars).
+   * Returns compactness score in (0, 1] or 0 if not matched.
+   */
+  function orderedSubsequenceRatio(needle, haystack) {
+    if (!needle || !haystack || needle.length > haystack.length) return 0;
+    var ni = 0;
+    var first = -1;
+    var last = -1;
+    for (var hi = 0; hi < haystack.length && ni < needle.length; hi++) {
+      if (haystack.charCodeAt(hi) === needle.charCodeAt(ni)) {
+        if (first === -1) first = hi;
+        last = hi;
+        ni++;
+      }
+    }
+    if (ni < needle.length) return 0;
+    var span = last - first + 1;
+    return needle.length / span;
+  }
+
+  function makeBigrams(s) {
+    var set = {};
+    var count = 0;
+    for (var i = 0; i < s.length - 1; i++) {
+      var bg = s.slice(i, i + 2);
+      if (!set[bg]) {
+        set[bg] = true;
+        count++;
+      }
+    }
+    return { set: set, count: count };
+  }
+
+  function bigramDice(a, b) {
+    if (a.length < 2 || b.length < 2) return 0;
+    var ba = makeBigrams(a);
+    var bb = makeBigrams(b);
+    if (ba.count === 0 || bb.count === 0) return 0;
+    var inter = 0;
+    for (var k in ba.set) {
+      if (Object.prototype.hasOwnProperty.call(ba.set, k) && bb.set[k]) inter++;
+    }
+    return (2 * inter) / (ba.count + bb.count);
+  }
+
+  function scoreCompactFuzzy(qCompact, targets) {
+    if (!qCompact || qCompact.length < 3 || !targets.length) return 0;
+    var qIsCjk = hasCjkOrKana(qCompact);
+    var maxEdits = qCompact.length >= 10 ? 2 : (qCompact.length >= 5 ? 1 : 0);
+    var best = 0;
+
+    for (var i = 0; i < targets.length; i++) {
+      var tgt = targets[i];
+      if (!tgt) continue;
+
+      if (qIsCjk && qCompact.length >= 3 && tgt.length >= qCompact.length) {
+        var subRatio = orderedSubsequenceRatio(qCompact, tgt);
+        if (subRatio >= 0.42) {
+          var subScore = Math.round(230 + Math.min(subRatio, 1) * 80);
+          if (subScore > best) best = subScore;
+        }
+      }
+
+      if (maxEdits > 0 && Math.abs(tgt.length - qCompact.length) <= maxEdits) {
+        var dist = damerauBounded(qCompact, tgt, maxEdits);
+        if (dist <= maxEdits) {
+          var editScore = 310 - dist * 35;
+          if (editScore > best) best = editScore;
+        }
+      }
+
+      if (qCompact.length >= 4 && tgt.length >= 4 && tgt.length <= qCompact.length * 2.5) {
+        var dice = bigramDice(qCompact, tgt);
+        var minDice = qIsCjk ? 0.50 : 0.56;
+        if (dice >= minDice) {
+          var diceScore = Math.round(205 + dice * 95);
+          if (diceScore > best) best = diceScore;
+        }
+      }
+    }
+    return best;
   }
 
   function stripInstrumentNoise(text) {
@@ -152,15 +364,30 @@
         instSet[instList[k]] = true;
       }
 
+      var titleCompact = compactText(item.title || '');
+      var aliasesCompact = (Array.isArray(item.aliases) ? item.aliases : []).map(compactText).filter(Boolean);
+      var folderCompact = compactText(item.originalFolderName || '');
+      var foldedTargets = [];
+      if (titleCompact) foldedTargets.push(titleCompact);
+      if (folderCompact && folderCompact !== titleCompact) foldedTargets.push(folderCompact);
+      for (var ai = 0; ai < aliasesCompact.length; ai++) {
+        if (aliasesCompact[ai] && foldedTargets.indexOf(aliasesCompact[ai]) === -1) {
+          foldedTargets.push(aliasesCompact[ai]);
+        }
+      }
+
       return {
         item: item,
         codeNorm: codeNorm,
         codeCompact: compactText(codeNorm),
         titleNorm: rawSearchTitle,
         titleCore: stripInstrumentNoise(rawSearchTitle),
-        titleCompact: compactText(item.title || ''),
-        aliasesCompact: (Array.isArray(item.aliases) ? item.aliases : []).map(compactText).filter(Boolean),
+        titleTokens: tokenizeWords(rawSearchTitle),
+        titleCompact: titleCompact,
+        aliasesCompact: aliasesCompact,
+        foldedTargets: foldedTargets,
         composerNorm: rawSearchComposer,
+        composerTokens: tokenizeWords(rawSearchComposer),
         composerCompact: compactText(rawSearchComposer),
         seriesNorm: normalizeText((item.seriesName || '') + ' ' + (item.seriesGroup || '')),
         fullNorm: rawSearchText,
@@ -181,12 +408,16 @@
       var full = entry.searchText
         ? normalizeText(entry.searchText)
         : normalizeText((entry.schoolName || '') + ' ' + tNorm + ' ' + cNorm + ' ' + (entry.notes || ''));
+      var tCompact = compactText(entry.title || '');
       return {
         item: entry,
         titleNorm: tNorm,
         titleCore: stripInstrumentNoise(tNorm),
-        titleCompact: compactText(entry.title || ''),
+        titleTokens: tokenizeWords(tNorm),
+        titleCompact: tCompact,
+        foldedTargets: tCompact ? [tCompact] : [],
         composerNorm: cNorm,
+        composerTokens: tokenizeWords(cNorm),
         schoolNorm: normalizeText(entry.schoolName || ''),
         fullNorm: full,
         fullCompact: compactText(full)
@@ -238,54 +469,82 @@
       // Token-based matching using core tokens (excluding instrument words so "clarinet concerto" won't match "Idol Clarinet")
       // When the query contains BOTH instrument words and core words (e.g. "clarinet concerto"),
       // require the instrument words to also appear in the piece TITLE (never part filenames).
-      if (titleScore === 0 && tokInfo.coreTokens.length > 0) {
-        var coreMatches = 0;
-        for (var t = 0; t < tokInfo.coreTokens.length; t++) {
-          var tok = tokInfo.coreTokens[t];
-          if (indexed.titleCore.indexOf(tok) !== -1 || indexed.titleNorm.indexOf(tok) !== -1) {
-            coreMatches++;
-          }
-        }
-        var instOk = true;
-        if (tokInfo.instrumentTokens.length > 0) {
-          for (var iq = 0; iq < tokInfo.instrumentTokens.length; iq++) {
-            if (indexed.titleNorm.indexOf(tokInfo.instrumentTokens[iq]) === -1) {
+      var instOk = true;
+      if (tokInfo.instrumentTokens.length > 0) {
+        for (var iq = 0; iq < tokInfo.instrumentTokens.length; iq++) {
+          var instTok = tokInfo.instrumentTokens[iq];
+          if (indexed.titleNorm.indexOf(instTok) === -1) {
+            // Allow 1-char typo only on longer instrument names (e.g. "clarnet")
+            var instDist = instTok.length >= 5 ? bestTokenFuzzyDistance(instTok, indexed.titleTokens, 1) : -1;
+            if (instDist === -1) {
               instOk = false;
               break;
             }
           }
         }
-        if (instOk && coreMatches === tokInfo.coreTokens.length) {
+      }
+
+      if (titleScore === 0 && tokInfo.coreTokens.length > 0 && instOk) {
+        var coreMatches = 0;
+        var fuzzyMatches = 0;
+        var totalEdits = 0;
+        for (var t = 0; t < tokInfo.coreTokens.length; t++) {
+          var tok = tokInfo.coreTokens[t];
+          if (indexed.titleCore.indexOf(tok) !== -1 || indexed.titleNorm.indexOf(tok) !== -1) {
+            coreMatches++;
+            fuzzyMatches++;
+          } else {
+            var fd = bestTokenFuzzyDistance(tok, indexed.titleTokens);
+            if (fd !== -1) {
+              fuzzyMatches++;
+              totalEdits += fd;
+            }
+          }
+        }
+        if (coreMatches === tokInfo.coreTokens.length) {
           titleScore = 360 + coreMatches * 25;
-        } else if (instOk && tokInfo.coreTokens.length >= 3 && coreMatches >= tokInfo.coreTokens.length - 1) {
-          titleScore = 180 + coreMatches * 15;
+        } else if (fuzzyMatches === tokInfo.coreTokens.length) {
+          titleScore = Math.max(245, 340 + fuzzyMatches * 10 - totalEdits * 28);
+        } else if (tokInfo.coreTokens.length >= 3 && fuzzyMatches >= tokInfo.coreTokens.length - 1) {
+          titleScore = Math.max(175, 220 + fuzzyMatches * 12 - totalEdits * 22);
+        }
+      }
+
+      // Fuzzy compact / CJK ordered subsequence / bigram Dice fallback (e.g. "莫道克最後一封信", "beyondthehorizn")
+      if (titleScore === 0 && instOk && qCompact.length >= 3) {
+        var compactFuzzy = scoreCompactFuzzy(qCompact, indexed.foldedTargets);
+        if (compactFuzzy > 0) {
+          titleScore = compactFuzzy;
         }
       }
 
       // If user typed ONLY instrument words (e.g. "clarinet"), allow matching piece title directly (never random part files)
-      if (titleScore === 0 && tokInfo.coreTokens.length === 0 && tokInfo.instrumentTokens.length > 0) {
-        var allInstHit = true;
-        for (var ii = 0; ii < tokInfo.instrumentTokens.length; ii++) {
-          if (indexed.titleNorm.indexOf(tokInfo.instrumentTokens[ii]) === -1) {
-            allInstHit = false;
-            break;
-          }
-        }
-        if (allInstHit) titleScore = 240;
+      if (titleScore === 0 && tokInfo.coreTokens.length === 0 && tokInfo.instrumentTokens.length > 0 && instOk) {
+        titleScore = 240;
       }
 
-      // Composer / series fallback ONLY when user did NOT separate a composer explicitly
+      // Composer / series fallback ONLY when user did NOT separate a composer explicitly (with fuzzy composer support)
       if (titleScore === 0 && allowComposerOnly && tokInfo.coreTokens.length > 0) {
-        var compMatchAll = true;
+        var compExactAll = true;
+        var compFuzzyAll = true;
+        var compEdits = 0;
         for (var c = 0; c < tokInfo.coreTokens.length; c++) {
           var cTok = tokInfo.coreTokens[c];
-          if (indexed.composerNorm.indexOf(cTok) === -1 && indexed.seriesNorm.indexOf(cTok) === -1) {
-            compMatchAll = false;
-            break;
+          var exactInComp = indexed.composerNorm.indexOf(cTok) !== -1 || indexed.seriesNorm.indexOf(cTok) !== -1;
+          if (!exactInComp) {
+            compExactAll = false;
+            var cd = bestTokenFuzzyDistance(cTok, indexed.composerTokens);
+            if (cd === -1) {
+              compFuzzyAll = false;
+              break;
+            }
+            compEdits += cd;
           }
         }
-        if (compMatchAll) {
+        if (compExactAll) {
           titleScore = 220;
+        } else if (compFuzzyAll && indexed.composerTokens.length > 0) {
+          titleScore = Math.max(155, 200 - compEdits * 20);
         }
       }
 
@@ -301,7 +560,10 @@
         var compToks = analyzeTokens(qComp).coreTokens;
         var compHits = 0;
         for (var ct = 0; ct < compToks.length; ct++) {
-          if (indexed.composerNorm.indexOf(compToks[ct]) !== -1) compHits++;
+          if (indexed.composerNorm.indexOf(compToks[ct]) !== -1 ||
+              bestTokenFuzzyDistance(compToks[ct], indexed.composerTokens) !== -1) {
+            compHits++;
+          }
         }
         if (compToks.length > 0 && compHits === compToks.length) compScore = 100;
       }
@@ -329,18 +591,34 @@
         var toks = analyzeTokens(qTitle).coreTokens;
         if (toks.length > 0) {
           var hits = 0;
+          var fuzzyHits = 0;
+          var edits = 0;
           for (var i = 0; i < toks.length; i++) {
             if (indexed.titleCore.indexOf(toks[i]) !== -1 || indexed.titleNorm.indexOf(toks[i]) !== -1) {
               hits++;
+              fuzzyHits++;
+            } else {
+              var fd = bestTokenFuzzyDistance(toks[i], indexed.titleTokens);
+              if (fd !== -1) {
+                fuzzyHits++;
+                edits += fd;
+              }
             }
           }
           if (hits === toks.length) titleScore = 320 + hits * 20;
+          else if (fuzzyHits === toks.length) titleScore = Math.max(230, 305 + fuzzyHits * 8 - edits * 25);
         }
+      }
+      if (titleScore === 0 && qCompact.length >= 3) {
+        var scFuzzy = scoreCompactFuzzy(qCompact, indexed.foldedTargets);
+        if (scFuzzy > 0) titleScore = scFuzzy;
       }
       if (titleScore === 0 && !qComp) {
         var fullToks = analyzeTokens(qTitle).coreTokens;
         if (fullToks.length > 0 && fullToks.every(function (tk) {
-          return indexed.composerNorm.indexOf(tk) !== -1 || indexed.schoolNorm.indexOf(tk) !== -1;
+          return indexed.composerNorm.indexOf(tk) !== -1 ||
+            indexed.schoolNorm.indexOf(tk) !== -1 ||
+            bestTokenFuzzyDistance(tk, indexed.composerTokens) !== -1;
         })) {
           titleScore = 180;
         }
@@ -481,7 +759,7 @@
       var bestSchool = [];
       for (var s = 0; s < schoolIndex.length; s++) {
         var sScore = scoreIndexedSchool(schoolIndex[s], parsed.title, parsed.composer);
-        if (sScore >= 320) {
+        if (sScore >= 240) {
           bestSchool.push({ item: schoolIndex[s].item, score: sScore });
         }
       }

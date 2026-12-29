@@ -211,3 +211,64 @@ class TestRealGeneratedDataSchema:
         assert (out_dir / "data" / "schools.json").exists()
         assert (out_dir / "data" / "audit.json").exists()
         assert (out_dir / "data" / "meta.json").exists()
+
+    def test_fuzzy_search_engine_real_data(self):
+        import json
+        import shutil
+        import subprocess
+
+        node = shutil.which("node")
+        if not node:
+            pytest.skip("Node.js not available")
+
+        script = r"""
+const fs = require('fs');
+const vm = require('vm');
+const code = fs.readFileSync('web/js/search.js', 'utf8');
+const sandbox = { window: {}, console, performance: { now: () => Date.now() } };
+vm.runInNewContext(code, sandbox);
+const S = sandbox.window.CMUSearch;
+
+const catalog = JSON.parse(fs.readFileSync('data/catalog.json', 'utf8')).items;
+const schools = JSON.parse(fs.readFileSync('data/schools.json', 'utf8')).items;
+const catIdx = S.buildCatalogSearchIndex(catalog);
+const schIdx = S.buildSchoolSearchIndex(schools);
+
+const run = (q) => S.filterCatalog(catIdx, { query: q }).items.map(x => x.catalogCode);
+const runSch = (q) => S.filterSchoolItems(schIdx, q, 'all').map(x => x.title);
+
+const checks = {
+  beyndHorizn: run('beynd horizn'),
+  christmsFestval: run('christms festval'),
+  mergedBeyond: run('beyondthehorizon'),
+  hiraganaMurdoch: run('まーどっく'),
+  skippedCjk1: run('莫道克最後一封信'),
+  skippedCjk2: run('莫道克信'),
+  typoComposer: S.filterCatalog(catIdx, { query: 'alfred red' }).items.map(x => x.composer),
+  guardrailClarinet: run('Clarinet Concerto'),
+  schoolTypo: runSch('el camno real'),
+  batchFuzzy: S.matchBatchList('beynd horizn\nel camno real\n不存在XYZ999', catIdx, schIdx),
+};
+console.log(JSON.stringify(checks));
+"""
+        proc = subprocess.run(
+            [node, "-e", script],
+            cwd=str(REPO_ROOT),
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            check=True,
+        )
+        res = json.loads(proc.stdout.strip())
+        assert "B03" in res["beyndHorizn"] and "B04" in res["beyndHorizn"], res["beyndHorizn"]
+        assert "A01" in res["christmsFestval"], res["christmsFestval"]
+        assert "B03" in res["mergedBeyond"] and "B04" in res["mergedBeyond"], res["mergedBeyond"]
+        assert "JP40" in res["hiraganaMurdoch"], res["hiraganaMurdoch"]
+        assert "JP40" in res["skippedCjk1"], res["skippedCjk1"]
+        assert "JP40" in res["skippedCjk2"], res["skippedCjk2"]
+        assert any("Reed" in c for c in res["typoComposer"]), res["typoComposer"]
+        assert res["guardrailClarinet"] == [], res["guardrailClarinet"]
+        assert any("El Camino Real" in t for t in res["schoolTypo"]), res["schoolTypo"][:5]
+        assert len(res["batchFuzzy"]["owned"]) == 1, res["batchFuzzy"]
+        assert len(res["batchFuzzy"]["schoolBorrow"]) == 1, res["batchFuzzy"]
+        assert len(res["batchFuzzy"]["missing"]) == 1, res["batchFuzzy"]
