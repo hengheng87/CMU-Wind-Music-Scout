@@ -1,5 +1,6 @@
-# Local migration artifacts (never commit raw exports/dumps)
+# Local migration artifacts & generated site output
 migration_sources/
+dist/
 
 # Python artifacts
 __pycache__/

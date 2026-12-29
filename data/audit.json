@@ -1,0 +1,1033 @@
+{
+  "version": "11.0",
+  "schemaVersion": "11.0.0",
+  "generatedAt": "2026-12-29T12:45:22Z",
+  "scanCoverage": {
+    "seriesTotal": 35,
+    "seriesDepth1Complete": true,
+    "piecesTotal": 352,
+    "piecesDepth2Scanned": 98,
+    "piecesShallow": 254,
+    "remainingSeries": [
+      "01-A",
+      "03-C",
+      "04-D",
+      "05-E",
+      "06-F",
+      "07-G",
+      "08-H",
+      "09-I",
+      "10-J",
+      "12-L",
+      "13-M",
+      "14-N",
+      "15-O",
+      "16-P",
+      "18-R",
+      "19-S",
+      "20-T",
+      "22-V",
+      "23-W",
+      "25-Y",
+      "31-JG風情畫系列(日)",
+      "32-AG風情畫系列(美)",
+      "34-IC協奏曲系列",
+      "35-OT其他",
+      "36-PER打擊重奏",
+      "37-EN重奏系列"
+    ]
+  },
+  "missingScore": [
+    {
+      "catalogId": "1sTwLdPEHczDUyk8FIPh5EWw64qvUvz8Q",
+      "catalogCode": "JP14",
+      "seriesName": "28-JP日文系列",
+      "title": "ワン~君だけは( ONE from ‘’A chorus line’’ )",
+      "composer": "Marvin HAMLISCH",
+      "folderUrl": "https://drive.google.com/drive/folders/1sTwLdPEHczDUyk8FIPh5EWw64qvUvz8Q",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1S2v94j-KLuzw5e-PVEx6yXMrpX2wT_Er",
+      "catalogCode": "JP15",
+      "seriesName": "28-JP日文系列",
+      "title": "デイ.トリッパー",
+      "composer": "The Beatles",
+      "folderUrl": "https://drive.google.com/drive/folders/1S2v94j-KLuzw5e-PVEx6yXMrpX2wT_Er",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1qYb8i0o7HI-4SLS6n9ScKTsd_rG8gum7",
+      "catalogCode": "JP39",
+      "seriesName": "28-JP日文系列",
+      "title": "さくらのうた (改訂版)",
+      "composer": "福田洋介",
+      "folderUrl": "https://drive.google.com/drive/folders/1qYb8i0o7HI-4SLS6n9ScKTsd_rG8gum7",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "10lnBwIa21M9rxx-n-AwiKsHEiFtEDpI5",
+      "catalogCode": "JP46",
+      "seriesName": "28-JP日文系列",
+      "title": "茶色の小瓶",
+      "composer": "Joseph Eastburn Winner",
+      "folderUrl": "https://drive.google.com/drive/folders/10lnBwIa21M9rxx-n-AwiKsHEiFtEDpI5",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 2,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1JTkgifactFdwRaokknFO5kPfB5g2JmPD",
+      "catalogCode": "JP48",
+      "seriesName": "28-JP日文系列",
+      "title": "アストロラーベ (Astrolabe)",
+      "composer": "清水大輔",
+      "folderUrl": "https://drive.google.com/drive/folders/1JTkgifactFdwRaokknFO5kPfB5g2JmPD",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 2,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1PllqF0UKlZ3wtdqeApgZ5kPg86nb9VGg",
+      "catalogCode": "JP50",
+      "seriesName": "28-JP日文系列",
+      "title": "Omens of Love",
+      "composer": "和泉宏隆",
+      "folderUrl": "https://drive.google.com/drive/folders/1PllqF0UKlZ3wtdqeApgZ5kPg86nb9VGg",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 2,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1-g9RO2ycU81CvOmyhomODRV4lPa1daQ9",
+      "catalogCode": "JP54",
+      "seriesName": "28-JP日文系列",
+      "title": "樹は芽吹き、音は谺して ~台湾復興のためのコラール~",
+      "composer": "片岡寬晶",
+      "folderUrl": "https://drive.google.com/drive/folders/1-g9RO2ycU81CvOmyhomODRV4lPa1daQ9",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 2,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1ZgZPLeF8T3u_Rd_54c0ng8zwyhygNiki",
+      "catalogCode": "JP56",
+      "seriesName": "28-JP日文系列",
+      "title": "聖エルモの火",
+      "composer": "",
+      "folderUrl": "https://drive.google.com/drive/folders/1ZgZPLeF8T3u_Rd_54c0ng8zwyhygNiki",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 13,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1lKtKBXd4WcJteXQmP0pU5P7ZkRy0hqWl",
+      "catalogCode": "JP57",
+      "seriesName": "28-JP日文系列",
+      "title": "寳島(真島俊夫)",
+      "composer": "",
+      "folderUrl": "https://drive.google.com/drive/folders/1lKtKBXd4WcJteXQmP0pU5P7ZkRy0hqWl",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 11,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1y7XHJO9iyTUrIjUWuKNi0XyrCXo5IGb0",
+      "catalogCode": "CH01",
+      "seriesName": "30-CH中文曲目",
+      "title": "乾杯",
+      "composer": "長渕剛",
+      "folderUrl": "https://drive.google.com/drive/folders/1y7XHJO9iyTUrIjUWuKNi0XyrCXo5IGb0",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 7,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1gn8zyRpvk2_1jVuobFgT-LyT0MuLNNOX",
+      "catalogCode": "CH03",
+      "seriesName": "30-CH中文曲目",
+      "title": "望春風",
+      "composer": "鄧雨賢",
+      "folderUrl": "https://drive.google.com/drive/folders/1gn8zyRpvk2_1jVuobFgT-LyT0MuLNNOX",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 9,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1VPAz--27qtwiWoKyd8bnxbRGdR8Dzt1Z",
+      "catalogCode": "CH04",
+      "seriesName": "30-CH中文曲目",
+      "title": "鼓聲若響",
+      "composer": "陳昇",
+      "folderUrl": "https://drive.google.com/drive/folders/1VPAz--27qtwiWoKyd8bnxbRGdR8Dzt1Z",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 11,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1LrTIwQX0Em5LTnbuhV6Z6ZDQWP6ePlZn",
+      "catalogCode": "CH06",
+      "seriesName": "30-CH中文曲目",
+      "title": "春節序曲",
+      "composer": "李煥之",
+      "folderUrl": "https://drive.google.com/drive/folders/1LrTIwQX0Em5LTnbuhV6Z6ZDQWP6ePlZn",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1IBcXLOl1K-wdmEj0bphqQVtaoK82ipJQ",
+      "catalogCode": "CH10",
+      "seriesName": "30-CH中文曲目",
+      "title": "埔裏社",
+      "composer": "陳泰吉",
+      "folderUrl": "https://drive.google.com/drive/folders/1IBcXLOl1K-wdmEj0bphqQVtaoK82ipJQ",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 11,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    }
+  ],
+  "icloudAnomalies": [
+    {
+      "catalogId": "1FIOS6Bbjg1biW-t-AcEOr6drCJthOqJ8",
+      "catalogCode": "A01",
+      "seriesName": "01-A",
+      "title": "A Christmas Festival",
+      "fileName": ".A Christmas Festival-分譜.pdf.icloud",
+      "parentName": "A01-A Christmas Festival",
+      "fileId": "1PNjbmxhwEPZdlulHl6OvtmK69Mazwh2e",
+      "folderUrl": "https://drive.google.com/drive/folders/1FIOS6Bbjg1biW-t-AcEOr6drCJthOqJ8",
+      "url": "https://drive.google.com/file/d/1PNjbmxhwEPZdlulHl6OvtmK69Mazwh2e/view"
+    },
+    {
+      "catalogId": "1FIOS6Bbjg1biW-t-AcEOr6drCJthOqJ8",
+      "catalogCode": "A01",
+      "seriesName": "01-A",
+      "title": "A Christmas Festival",
+      "fileName": ".A Christmas Festival-總譜.pdf.icloud",
+      "parentName": "A01-A Christmas Festival",
+      "fileId": "1RSjXiX4NsRML8gickTmOfdWptrRvTPnS",
+      "folderUrl": "https://drive.google.com/drive/folders/1FIOS6Bbjg1biW-t-AcEOr6drCJthOqJ8",
+      "url": "https://drive.google.com/file/d/1RSjXiX4NsRML8gickTmOfdWptrRvTPnS/view"
+    },
+    {
+      "catalogId": "1fN3spGMkna95G2zqDZ7nryeyUbN8geqq",
+      "catalogCode": "A02",
+      "seriesName": "01-A",
+      "title": "A Christmas Wish",
+      "fileName": ".A Christmas Wish-分譜.pdf.icloud",
+      "parentName": "A02-A Christmas Wish",
+      "fileId": "1c_wulYeLpxm11N-SfFGEEWQlfMUUNWPc",
+      "folderUrl": "https://drive.google.com/drive/folders/1fN3spGMkna95G2zqDZ7nryeyUbN8geqq",
+      "url": "https://drive.google.com/file/d/1c_wulYeLpxm11N-SfFGEEWQlfMUUNWPc/view"
+    },
+    {
+      "catalogId": "1qzRGSmQrSrIz6FuodPimtdOsNCCXynjO",
+      "catalogCode": "A03",
+      "seriesName": "01-A",
+      "title": "A Huntingdon Celebration",
+      "fileName": ".A Huntingdon Celebration-分譜.PDF.icloud",
+      "parentName": "A03-A Huntingdon Celebration",
+      "fileId": "12oLGQN7sInn3nArrF6RNQZ1ZGyXyDyTk",
+      "folderUrl": "https://drive.google.com/drive/folders/1qzRGSmQrSrIz6FuodPimtdOsNCCXynjO",
+      "url": "https://drive.google.com/file/d/12oLGQN7sInn3nArrF6RNQZ1ZGyXyDyTk/view"
+    },
+    {
+      "catalogId": "1qzRGSmQrSrIz6FuodPimtdOsNCCXynjO",
+      "catalogCode": "A03",
+      "seriesName": "01-A",
+      "title": "A Huntingdon Celebration",
+      "fileName": ".A Huntingdon Celebration-總譜.PDF.icloud",
+      "parentName": "A03-A Huntingdon Celebration",
+      "fileId": "1ChJnZIprLMVCqmtuG6SQhJ4hHniC-a-u",
+      "folderUrl": "https://drive.google.com/drive/folders/1qzRGSmQrSrIz6FuodPimtdOsNCCXynjO",
+      "url": "https://drive.google.com/file/d/1ChJnZIprLMVCqmtuG6SQhJ4hHniC-a-u/view"
+    },
+    {
+      "catalogId": "1Xe65yCsA07lhVIqEJUnC_jDVpOy8gqPB",
+      "catalogCode": "A04",
+      "seriesName": "01-A",
+      "title": "A Legend from Yao",
+      "fileName": ".A Legend from Yao 分譜.pdf.icloud",
+      "parentName": "A04-A Legend from Yao",
+      "fileId": "1kIza6OYr9w-43zYya9O8eMNXtDjo7ikG",
+      "folderUrl": "https://drive.google.com/drive/folders/1Xe65yCsA07lhVIqEJUnC_jDVpOy8gqPB",
+      "url": "https://drive.google.com/file/d/1kIza6OYr9w-43zYya9O8eMNXtDjo7ikG/view"
+    },
+    {
+      "catalogId": "1Xe65yCsA07lhVIqEJUnC_jDVpOy8gqPB",
+      "catalogCode": "A04",
+      "seriesName": "01-A",
+      "title": "A Legend from Yao",
+      "fileName": ".A Legend from Yao 總譜.pdf.icloud",
+      "parentName": "A04-A Legend from Yao",
+      "fileId": "1w5RW2RrlzUMSSsIOtD4gKyZ1tXc62j-V",
+      "folderUrl": "https://drive.google.com/drive/folders/1Xe65yCsA07lhVIqEJUnC_jDVpOy8gqPB",
+      "url": "https://drive.google.com/file/d/1w5RW2RrlzUMSSsIOtD4gKyZ1tXc62j-V/view"
+    },
+    {
+      "catalogId": "1EvFIPnvnp6NYOSEYOXi_SWIOtSec-PpT",
+      "catalogCode": "A05",
+      "seriesName": "01-A",
+      "title": "A Little Concert Suite",
+      "fileName": ".A litle concert suite - 分譜.pdf.icloud",
+      "parentName": "A05-A Little Concert Suite",
+      "fileId": "1AzPTrNglp2yYSsjPgaZIK86ZnrQvVXae",
+      "folderUrl": "https://drive.google.com/drive/folders/1EvFIPnvnp6NYOSEYOXi_SWIOtSec-PpT",
+      "url": "https://drive.google.com/file/d/1AzPTrNglp2yYSsjPgaZIK86ZnrQvVXae/view"
+    },
+    {
+      "catalogId": "1EvFIPnvnp6NYOSEYOXi_SWIOtSec-PpT",
+      "catalogCode": "A05",
+      "seriesName": "01-A",
+      "title": "A Little Concert Suite",
+      "fileName": ".A litle concert suite - 總譜.pdf.icloud",
+      "parentName": "A05-A Little Concert Suite",
+      "fileId": "13syrdcjfa_5A4Hj7iFj37OvSEUZQDq8U",
+      "folderUrl": "https://drive.google.com/drive/folders/1EvFIPnvnp6NYOSEYOXi_SWIOtSec-PpT",
+      "url": "https://drive.google.com/file/d/13syrdcjfa_5A4Hj7iFj37OvSEUZQDq8U/view"
+    },
+    {
+      "catalogId": "1is_S3eQc6zaihV-fxxUr-BlKoIMpSBOd",
+      "catalogCode": "A06",
+      "seriesName": "01-A",
+      "title": "A Merry Christmas",
+      "fileName": ".A Merry Christmas-分譜.pdf.icloud",
+      "parentName": "A06-A Merry Christmas",
+      "fileId": "1gNOa7XpBSjnj52DxBo65eqibssGX7NAV",
+      "folderUrl": "https://drive.google.com/drive/folders/1is_S3eQc6zaihV-fxxUr-BlKoIMpSBOd",
+      "url": "https://drive.google.com/file/d/1gNOa7XpBSjnj52DxBo65eqibssGX7NAV/view"
+    },
+    {
+      "catalogId": "1QsZQ4NPK_FCoBOce0A3TAS88q5LfUpIo",
+      "catalogCode": "A07",
+      "seriesName": "01-A",
+      "title": "A Springtime Celebration",
+      "fileName": ".A Springtime Celebration-parts.pdf.icloud",
+      "parentName": "A07-A Springtime Celebration",
+      "fileId": "1DSt8NsymILr8paufFZOUrcIwotjHi3sY",
+      "folderUrl": "https://drive.google.com/drive/folders/1QsZQ4NPK_FCoBOce0A3TAS88q5LfUpIo",
+      "url": "https://drive.google.com/file/d/1DSt8NsymILr8paufFZOUrcIwotjHi3sY/view"
+    },
+    {
+      "catalogId": "1iWgZM21D03p98-XG6HoyrqPUA3eV5P0n",
+      "catalogCode": "A08",
+      "seriesName": "01-A",
+      "title": "ABBA GOLD",
+      "fileName": ".ABBA GOLD-分譜.pdf.icloud",
+      "parentName": "A08-ABBA GOLD",
+      "fileId": "11tPtqdqu0VZruNAUp4vIGeeQPmNzVLCi",
+      "folderUrl": "https://drive.google.com/drive/folders/1iWgZM21D03p98-XG6HoyrqPUA3eV5P0n",
+      "url": "https://drive.google.com/file/d/11tPtqdqu0VZruNAUp4vIGeeQPmNzVLCi/view"
+    },
+    {
+      "catalogId": "1iWgZM21D03p98-XG6HoyrqPUA3eV5P0n",
+      "catalogCode": "A08",
+      "seriesName": "01-A",
+      "title": "ABBA GOLD",
+      "fileName": ".ABBA GOLD-總譜.pdf.icloud",
+      "parentName": "A08-ABBA GOLD",
+      "fileId": "10YMq_CK26lUTL9DfHtlMyVPMxH-nGmFV",
+      "folderUrl": "https://drive.google.com/drive/folders/1iWgZM21D03p98-XG6HoyrqPUA3eV5P0n",
+      "url": "https://drive.google.com/file/d/10YMq_CK26lUTL9DfHtlMyVPMxH-nGmFV/view"
+    },
+    {
+      "catalogId": "1c04TQgd5Pk4KcJyXqFmPB9z7uqnCjJnI",
+      "catalogCode": "A09",
+      "seriesName": "01-A",
+      "title": "Aladdin",
+      "fileName": ".Aladdin-分譜.pdf.icloud",
+      "parentName": "A09-Aladdin",
+      "fileId": "1uM2xtvVo1IbsMtMWGLc2BM-0wKy0_H7f",
+      "folderUrl": "https://drive.google.com/drive/folders/1c04TQgd5Pk4KcJyXqFmPB9z7uqnCjJnI",
+      "url": "https://drive.google.com/file/d/1uM2xtvVo1IbsMtMWGLc2BM-0wKy0_H7f/view"
+    },
+    {
+      "catalogId": "1c04TQgd5Pk4KcJyXqFmPB9z7uqnCjJnI",
+      "catalogCode": "A09",
+      "seriesName": "01-A",
+      "title": "Aladdin",
+      "fileName": ".Aladdin-總譜.pdf.icloud",
+      "parentName": "A09-Aladdin",
+      "fileId": "1dt6GS3IWwBh2kHkWWrd1rLMfMqOGyVeb",
+      "folderUrl": "https://drive.google.com/drive/folders/1c04TQgd5Pk4KcJyXqFmPB9z7uqnCjJnI",
+      "url": "https://drive.google.com/file/d/1dt6GS3IWwBh2kHkWWrd1rLMfMqOGyVeb/view"
+    },
+    {
+      "catalogId": "1HtHK_sdci0kRoiT8t45k9KDCN9j4874y",
+      "catalogCode": "A11",
+      "seriesName": "01-A",
+      "title": "An American in Paris",
+      "fileName": ".An American in Paris - 分譜.pdf.icloud",
+      "parentName": "A11-An American in Paris",
+      "fileId": "1JsEma1I63p458zPE0rdPaNbmWrcsqVv9",
+      "folderUrl": "https://drive.google.com/drive/folders/1HtHK_sdci0kRoiT8t45k9KDCN9j4874y",
+      "url": "https://drive.google.com/file/d/1JsEma1I63p458zPE0rdPaNbmWrcsqVv9/view"
+    },
+    {
+      "catalogId": "19LEpEi97yxhenBky6rUkedtfcWQRXXyx",
+      "catalogCode": "A12",
+      "seriesName": "01-A",
+      "title": "At Dawn They Slept",
+      "fileName": ".At Dawn They Slept-分譜.pdf.icloud",
+      "parentName": "A12-At Dawn They Slept",
+      "fileId": "1DZPZoIloL1Ye2PTGwWbwXOpbaYNFxjgh",
+      "folderUrl": "https://drive.google.com/drive/folders/19LEpEi97yxhenBky6rUkedtfcWQRXXyx",
+      "url": "https://drive.google.com/file/d/1DZPZoIloL1Ye2PTGwWbwXOpbaYNFxjgh/view"
+    },
+    {
+      "catalogId": "19LEpEi97yxhenBky6rUkedtfcWQRXXyx",
+      "catalogCode": "A12",
+      "seriesName": "01-A",
+      "title": "At Dawn They Slept",
+      "fileName": ".At Dawn They Slept-總譜.pdf.icloud",
+      "parentName": "A12-At Dawn They Slept",
+      "fileId": "1pRGdU6WiLO-xVmqHEStsD_aYxUiiGjSr",
+      "folderUrl": "https://drive.google.com/drive/folders/19LEpEi97yxhenBky6rUkedtfcWQRXXyx",
+      "url": "https://drive.google.com/file/d/1pRGdU6WiLO-xVmqHEStsD_aYxUiiGjSr/view"
+    },
+    {
+      "catalogId": "1AieadID31P7dra6o5pw3owQHkIYLb_2B",
+      "catalogCode": "A13",
+      "seriesName": "01-A",
+      "title": "Appalachian Overture",
+      "fileName": ".Appalachian Overture-分譜.pdf.icloud",
+      "parentName": "A13-Appalachian Overture",
+      "fileId": "1XNiGTJncwZQQAE7i-Te_F0Jb63qjNoAX",
+      "folderUrl": "https://drive.google.com/drive/folders/1AieadID31P7dra6o5pw3owQHkIYLb_2B",
+      "url": "https://drive.google.com/file/d/1XNiGTJncwZQQAE7i-Te_F0Jb63qjNoAX/view"
+    },
+    {
+      "catalogId": "1AieadID31P7dra6o5pw3owQHkIYLb_2B",
+      "catalogCode": "A13",
+      "seriesName": "01-A",
+      "title": "Appalachian Overture",
+      "fileName": ".Appalachian Overture-總譜.pdf.icloud",
+      "parentName": "A13-Appalachian Overture",
+      "fileId": "1IrJ08NUANHcc_z-ob66q69bWGSnju_Jx",
+      "folderUrl": "https://drive.google.com/drive/folders/1AieadID31P7dra6o5pw3owQHkIYLb_2B",
+      "url": "https://drive.google.com/file/d/1IrJ08NUANHcc_z-ob66q69bWGSnju_Jx/view"
+    },
+    {
+      "catalogId": "1_QV44ixcQyFVH9owACO8SHsbkrctopz-",
+      "catalogCode": "A15",
+      "seriesName": "01-A",
+      "title": "Armenian Dances Part I",
+      "fileName": ".Armenian Dance Part I-分譜.pdf.icloud",
+      "parentName": "A15-Armenian Dances Part I",
+      "fileId": "1JAkI5Ye2qlPt5RGEgYz4HBs_KASUnpTS",
+      "folderUrl": "https://drive.google.com/drive/folders/1_QV44ixcQyFVH9owACO8SHsbkrctopz-",
+      "url": "https://drive.google.com/file/d/1JAkI5Ye2qlPt5RGEgYz4HBs_KASUnpTS/view"
+    },
+    {
+      "catalogId": "1_QV44ixcQyFVH9owACO8SHsbkrctopz-",
+      "catalogCode": "A15",
+      "seriesName": "01-A",
+      "title": "Armenian Dances Part I",
+      "fileName": ".Armenian Dance Part I-總譜.pdf.icloud",
+      "parentName": "A15-Armenian Dances Part I",
+      "fileId": "15JOD1MJ7mHS3sMkB_86ThcscFhEfWvEe",
+      "folderUrl": "https://drive.google.com/drive/folders/1_QV44ixcQyFVH9owACO8SHsbkrctopz-",
+      "url": "https://drive.google.com/file/d/15JOD1MJ7mHS3sMkB_86ThcscFhEfWvEe/view"
+    },
+    {
+      "catalogId": "1GTXbNGlxEHGzgFrWVxNRAebnMo2rbUUD",
+      "catalogCode": "A16",
+      "seriesName": "01-A",
+      "title": "A Trumpeter_s Lullaby",
+      "fileName": ".A Trumpeter_s Lullaby - 分譜.pdf.icloud",
+      "parentName": "A16-A Trumpeter_s Lullaby",
+      "fileId": "154I2f3vc3oBCCaf43ORlO8C3UjMf9aUm",
+      "folderUrl": "https://drive.google.com/drive/folders/1GTXbNGlxEHGzgFrWVxNRAebnMo2rbUUD",
+      "url": "https://drive.google.com/file/d/154I2f3vc3oBCCaf43ORlO8C3UjMf9aUm/view"
+    },
+    {
+      "catalogId": "1GTXbNGlxEHGzgFrWVxNRAebnMo2rbUUD",
+      "catalogCode": "A16",
+      "seriesName": "01-A",
+      "title": "A Trumpeter_s Lullaby",
+      "fileName": ".A Trumpeter_s Lullaby - 總譜.pdf.icloud",
+      "parentName": "A16-A Trumpeter_s Lullaby",
+      "fileId": "1ERHYH1kes2Lsdq49P_VMlSwZfQMUJ0zx",
+      "folderUrl": "https://drive.google.com/drive/folders/1GTXbNGlxEHGzgFrWVxNRAebnMo2rbUUD",
+      "url": "https://drive.google.com/file/d/1ERHYH1kes2Lsdq49P_VMlSwZfQMUJ0zx/view"
+    },
+    {
+      "catalogId": "1Cz079TUsoVYYABPkYe8gQ_Q2BYHqaeWS",
+      "catalogCode": "A17",
+      "seriesName": "01-A",
+      "title": "A Vision of Majesty",
+      "fileName": ".A Vision of Majesty-分譜.pdf.icloud",
+      "parentName": "A17-A Vision of Majesty",
+      "fileId": "14a87gXUQsk6Q5eHHtkrd1dFeDv3oQ_r_",
+      "folderUrl": "https://drive.google.com/drive/folders/1Cz079TUsoVYYABPkYe8gQ_Q2BYHqaeWS",
+      "url": "https://drive.google.com/file/d/14a87gXUQsk6Q5eHHtkrd1dFeDv3oQ_r_/view"
+    },
+    {
+      "catalogId": "1Cz079TUsoVYYABPkYe8gQ_Q2BYHqaeWS",
+      "catalogCode": "A17",
+      "seriesName": "01-A",
+      "title": "A Vision of Majesty",
+      "fileName": ".A Vision of Majesty-總譜.pdf.icloud",
+      "parentName": "A17-A Vision of Majesty",
+      "fileId": "1yA9GFHaUug6YP_eNNxIiPZQm_d_naS2u",
+      "folderUrl": "https://drive.google.com/drive/folders/1Cz079TUsoVYYABPkYe8gQ_Q2BYHqaeWS",
+      "url": "https://drive.google.com/file/d/1yA9GFHaUug6YP_eNNxIiPZQm_d_naS2u/view"
+    },
+    {
+      "catalogId": "1hxDA__gZiW7PrrRvpEQ6ogHPnl6ZGCDY",
+      "catalogCode": "A18",
+      "seriesName": "01-A",
+      "title": "Arsenal Concert March",
+      "fileName": ".Arsenal Concert March-總譜.pdf.icloud",
+      "parentName": "A18-Arsenal Concert March",
+      "fileId": "1A_gm1_BRJBNVmgTbHvdf0YukdJVgeLDT",
+      "folderUrl": "https://drive.google.com/drive/folders/1hxDA__gZiW7PrrRvpEQ6ogHPnl6ZGCDY",
+      "url": "https://drive.google.com/file/d/1A_gm1_BRJBNVmgTbHvdf0YukdJVgeLDT/view"
+    },
+    {
+      "catalogId": "1o0Zp6U_nxnxZUFa9vu8oOCevFDQiceQ8",
+      "catalogCode": "A19",
+      "seriesName": "01-A",
+      "title": "Arabesque",
+      "fileName": ".Arabesque conductor 總譜.pdf.icloud",
+      "parentName": "A19-Arabesque",
+      "fileId": "1UmsrperLPVWqN81QaQ6Ld30nMWfp6uFV",
+      "folderUrl": "https://drive.google.com/drive/folders/1o0Zp6U_nxnxZUFa9vu8oOCevFDQiceQ8",
+      "url": "https://drive.google.com/file/d/1UmsrperLPVWqN81QaQ6Ld30nMWfp6uFV/view"
+    }
+  ],
+  "duplicates": [
+    {
+      "groupId": "dup-beyond-the-horizon",
+      "normalizedKey": "beyondthehorizon",
+      "displayTitle": "Beyond The Horizon",
+      "reason": "正規化曲名相同（不同曲號/資料夾）",
+      "items": [
+        {
+          "catalogId": "1Ogeap63-zSo6ShRCinkueqEL6xE7Hufq",
+          "catalogCode": "B03",
+          "seriesName": "02-B",
+          "title": "Beyond The Horizon",
+          "composer": "Tracy O. Behrman",
+          "folderUrl": "https://drive.google.com/drive/folders/1Ogeap63-zSo6ShRCinkueqEL6xE7Hufq",
+          "hasScore": true,
+          "scanStatus": "scanned"
+        },
+        {
+          "catalogId": "1V2cRbsMMrDM-E1IgWEZM792aJn8Gaw42",
+          "catalogCode": "B04",
+          "seriesName": "02-B",
+          "title": "Beyond The Horizon",
+          "composer": "Ted Ricketts",
+          "folderUrl": "https://drive.google.com/drive/folders/1V2cRbsMMrDM-E1IgWEZM792aJn8Gaw42",
+          "hasScore": true,
+          "scanStatus": "scanned"
+        }
+      ]
+    },
+    {
+      "groupId": "dup-bugler-s-holiday",
+      "normalizedKey": "buglersholiday",
+      "displayTitle": "Bugler’s holiday",
+      "reason": "正規化曲名相同（不同曲號/資料夾）",
+      "items": [
+        {
+          "catalogId": "1ZqhXpje244FNiKE9vp6Lk_FCKX3fjDmF",
+          "catalogCode": "B07",
+          "seriesName": "02-B",
+          "title": "Bugler’s holiday",
+          "composer": "Michael Edwards",
+          "folderUrl": "https://drive.google.com/drive/folders/1ZqhXpje244FNiKE9vp6Lk_FCKX3fjDmF",
+          "hasScore": true,
+          "scanStatus": "scanned"
+        },
+        {
+          "catalogId": "1IyyWvU3FmNxXgFkWSefSxiS3z2B-Icyl",
+          "catalogCode": "IC05",
+          "seriesName": "34-IC協奏曲系列",
+          "title": "Bugler_s Holiday",
+          "composer": "Leroy Anderson",
+          "folderUrl": "https://drive.google.com/drive/folders/1IyyWvU3FmNxXgFkWSefSxiS3z2B-Icyl",
+          "hasScore": false,
+          "scanStatus": "shallow"
+        }
+      ]
+    },
+    {
+      "groupId": "dup-hymn-to-the-infinite-sky",
+      "normalizedKey": "hymntotheinfinitesky",
+      "displayTitle": "Hymn to the infinite sky",
+      "reason": "正規化曲名相同（不同曲號/資料夾）",
+      "items": [
+        {
+          "catalogId": "1klL9z0RST57v2JCpJFvoscA2RdF1wL8F",
+          "catalogCode": "H12",
+          "seriesName": "08-H",
+          "title": "Hymn to the infinite sky",
+          "composer": "Satoshi Yagisawa",
+          "folderUrl": "https://drive.google.com/drive/folders/1klL9z0RST57v2JCpJFvoscA2RdF1wL8F",
+          "hasScore": false,
+          "scanStatus": "shallow"
+        },
+        {
+          "catalogId": "1kGw3Jffz6Yc7JcN8jB7-_ia0eDLDnvA1",
+          "catalogCode": "JP49",
+          "seriesName": "28-JP日文系列",
+          "title": "Hymn to the Infinite Sky",
+          "composer": "八木澤教司",
+          "folderUrl": "https://drive.google.com/drive/folders/1kGw3Jffz6Yc7JcN8jB7-_ia0eDLDnvA1",
+          "hasScore": true,
+          "scanStatus": "scanned"
+        }
+      ]
+    },
+    {
+      "groupId": "dup-jupiter",
+      "normalizedKey": "jupiter",
+      "displayTitle": "Jupiter",
+      "reason": "正規化曲名相同（不同曲號/資料夾）",
+      "items": [
+        {
+          "catalogId": "1cYPCjPJPdmQP4dhon08eI18_vTvZexZM",
+          "catalogCode": "J01",
+          "seriesName": "10-J",
+          "title": "Jupiter",
+          "composer": "Gustav Holst",
+          "folderUrl": "https://drive.google.com/drive/folders/1cYPCjPJPdmQP4dhon08eI18_vTvZexZM",
+          "hasScore": false,
+          "scanStatus": "shallow"
+        },
+        {
+          "catalogId": "1m_FnLZ-6wVx4m1GJwUADaLNaL_ojg1qv",
+          "catalogCode": "J06",
+          "seriesName": "10-J",
+          "title": "Jupiter",
+          "composer": "Gustav Holst",
+          "folderUrl": "https://drive.google.com/drive/folders/1m_FnLZ-6wVx4m1GJwUADaLNaL_ojg1qv",
+          "hasScore": false,
+          "scanStatus": "shallow"
+        }
+      ]
+    },
+    {
+      "groupId": "dup-les-miserable",
+      "normalizedKey": "lesmiserable",
+      "displayTitle": "Les miserable",
+      "reason": "正規化曲名相同（不同曲號/資料夾）",
+      "items": [
+        {
+          "catalogId": "1z2XxcU9JbpIhJ8Ya_oehih5bSzoQFNZ9",
+          "catalogCode": "L06",
+          "seriesName": "12-L",
+          "title": "Les miserable",
+          "composer": "",
+          "folderUrl": "https://drive.google.com/drive/folders/1z2XxcU9JbpIhJ8Ya_oehih5bSzoQFNZ9",
+          "hasScore": false,
+          "scanStatus": "shallow"
+        },
+        {
+          "catalogId": "1qPhLuRuxdkNvajdud5biAdZFPvkxYQPH",
+          "catalogCode": "L14",
+          "seriesName": "12-L",
+          "title": "Les miserable",
+          "composer": "Claude Michel Schonberg",
+          "folderUrl": "https://drive.google.com/drive/folders/1qPhLuRuxdkNvajdud5biAdZFPvkxYQPH",
+          "hasScore": false,
+          "scanStatus": "shallow"
+        }
+      ]
+    },
+    {
+      "groupId": "dup-libertango",
+      "normalizedKey": "libertango",
+      "displayTitle": "Libertango",
+      "reason": "正規化曲名相同（不同曲號/資料夾）",
+      "items": [
+        {
+          "catalogId": "1gvhhdZ_tMo76e04DgfBD9niSd1TG0TIR",
+          "catalogCode": "L11",
+          "seriesName": "12-L",
+          "title": "Libertango",
+          "composer": "Piazolla",
+          "folderUrl": "https://drive.google.com/drive/folders/1gvhhdZ_tMo76e04DgfBD9niSd1TG0TIR",
+          "hasScore": false,
+          "scanStatus": "shallow"
+        },
+        {
+          "catalogId": "1FayPDTUwZ8Kc9Z5TLZfAn3IaiyJwTEpI",
+          "catalogCode": "L12",
+          "seriesName": "12-L",
+          "title": "Libertango",
+          "composer": "Piazolla",
+          "folderUrl": "https://drive.google.com/drive/folders/1FayPDTUwZ8Kc9Z5TLZfAn3IaiyJwTEpI",
+          "hasScore": false,
+          "scanStatus": "shallow"
+        }
+      ]
+    },
+    {
+      "groupId": "dup-my-neighbor-totoro",
+      "normalizedKey": "myneighbortotoro",
+      "displayTitle": "My Neighbor Totoro",
+      "reason": "正規化曲名相同（不同曲號/資料夾）",
+      "items": [
+        {
+          "catalogId": "1gZ7AhQCy35QdAoECIgMoHLKZklTYKx0G",
+          "catalogCode": "M13",
+          "seriesName": "13-M",
+          "title": "My Neighbor Totoro",
+          "composer": "久石 讓",
+          "folderUrl": "https://drive.google.com/drive/folders/1gZ7AhQCy35QdAoECIgMoHLKZklTYKx0G",
+          "hasScore": false,
+          "scanStatus": "shallow"
+        },
+        {
+          "catalogId": "1pAC9fOQsUOa-jcRcTaopmOhHLuLWh3__",
+          "catalogCode": "JH11",
+          "seriesName": "29-JH久石讓系列",
+          "title": "My Neighbor Totoro",
+          "composer": "久石讓",
+          "folderUrl": "https://drive.google.com/drive/folders/1pAC9fOQsUOa-jcRcTaopmOhHLuLWh3__",
+          "hasScore": true,
+          "scanStatus": "scanned"
+        }
+      ]
+    },
+    {
+      "groupId": "dup-tequila-doug-adams",
+      "normalizedKey": "tequila",
+      "displayTitle": "Tequila(Doug Adams)",
+      "reason": "正規化曲名相同（不同曲號/資料夾）",
+      "items": [
+        {
+          "catalogId": "1NVZ_WNUFpqUNKHIHAOicWlNBa8KTqumz",
+          "catalogCode": "T02",
+          "seriesName": "20-T",
+          "title": "Tequila(Doug Adams)",
+          "composer": "",
+          "folderUrl": "https://drive.google.com/drive/folders/1NVZ_WNUFpqUNKHIHAOicWlNBa8KTqumz",
+          "hasScore": false,
+          "scanStatus": "shallow"
+        },
+        {
+          "catalogId": "1_X7Kd1D6XIh4C3r-f92lpTUu0bogndla",
+          "catalogCode": "T32",
+          "seriesName": "20-T",
+          "title": "Tequila(Mike Story)",
+          "composer": "Chuck Rio",
+          "folderUrl": "https://drive.google.com/drive/folders/1_X7Kd1D6XIh4C3r-f92lpTUu0bogndla",
+          "hasScore": false,
+          "scanStatus": "shallow"
+        }
+      ]
+    },
+    {
+      "groupId": "dup-theme-from-schindler-s-list-violine",
+      "normalizedKey": "themefromschindlerslist",
+      "displayTitle": "Theme from schindler_s list (Violine)",
+      "reason": "正規化曲名相同（不同曲號/資料夾）",
+      "items": [
+        {
+          "catalogId": "1I7HqDBsWHaVxp15wXo89zDqcxMzyo6ze",
+          "catalogCode": "T25",
+          "seriesName": "20-T",
+          "title": "Theme from schindler_s list (Violine)",
+          "composer": "JOHN WILLIAMS",
+          "folderUrl": "https://drive.google.com/drive/folders/1I7HqDBsWHaVxp15wXo89zDqcxMzyo6ze",
+          "hasScore": false,
+          "scanStatus": "shallow"
+        },
+        {
+          "catalogId": "1H0XfOQhsqy5_TVrgsp62ovj-rD6BgtS2",
+          "catalogCode": "IC01",
+          "seriesName": "34-IC協奏曲系列",
+          "title": "Theme from ‘’ Schindler’s list’’",
+          "composer": "",
+          "folderUrl": "https://drive.google.com/drive/folders/1H0XfOQhsqy5_TVrgsp62ovj-rD6BgtS2",
+          "hasScore": false,
+          "scanStatus": "shallow"
+        }
+      ]
+    },
+    {
+      "groupId": "dup-さくらのうた",
+      "normalizedKey": "さくらのうた",
+      "displayTitle": "さくらのうた",
+      "reason": "正規化曲名相同（不同曲號/資料夾）",
+      "items": [
+        {
+          "catalogId": "1-EF0xwKwn00XLdDsLJ5bt3_eYGcLxTCp",
+          "catalogCode": "JP38",
+          "seriesName": "28-JP日文系列",
+          "title": "さくらのうた",
+          "composer": "福田洋介",
+          "folderUrl": "https://drive.google.com/drive/folders/1-EF0xwKwn00XLdDsLJ5bt3_eYGcLxTCp",
+          "hasScore": true,
+          "scanStatus": "scanned"
+        },
+        {
+          "catalogId": "1qYb8i0o7HI-4SLS6n9ScKTsd_rG8gum7",
+          "catalogCode": "JP39",
+          "seriesName": "28-JP日文系列",
+          "title": "さくらのうた (改訂版)",
+          "composer": "福田洋介",
+          "folderUrl": "https://drive.google.com/drive/folders/1qYb8i0o7HI-4SLS6n9ScKTsd_rG8gum7",
+          "hasScore": false,
+          "scanStatus": "scanned"
+        }
+      ]
+    }
+  ],
+  "exchangeLogSummary": {
+    "sourceFile": "換譜記錄1140916.xlsx",
+    "sourceUrl": "https://drive.google.com/file/d/1F7_l1ToQb5cyj-HqA3oumgf8UNKncLEq/view",
+    "totalRecords": 147,
+    "recentRecords": [
+      {
+        "date": "2026-09-20",
+        "school": "中正大學",
+        "piece": "The Inferno",
+        "direction": "借入",
+        "notes": ""
+      },
+      {
+        "date": "2026-09-10",
+        "school": "中正大學",
+        "piece": "Sailing with Whales",
+        "direction": "借出",
+        "notes": ""
+      },
+      {
+        "date": "2025-09-15",
+        "school": "銘傳大學",
+        "piece": "Harry Potter Symphonic Suite",
+        "direction": "借入",
+        "notes": ""
+      },
+      {
+        "date": "2025-08-13",
+        "school": "中山醫學大學",
+        "piece": "Tequilla(Mike Story)",
+        "direction": "借入",
+        "notes": ""
+      },
+      {
+        "date": "2025-08-02",
+        "school": "銘傳大學",
+        "piece": "The Secret of The White Rose",
+        "direction": "借出",
+        "notes": ""
+      },
+      {
+        "date": "2024-09-19",
+        "school": "成功大學",
+        "piece": "arabesque",
+        "direction": "借出",
+        "notes": ""
+      },
+      {
+        "date": "2024-09-19",
+        "school": "成功大學",
+        "piece": "A Symphonic Poem-Taiwan",
+        "direction": "借入",
+        "notes": ""
+      },
+      {
+        "date": "2024-09-06",
+        "school": "中央大學",
+        "piece": "Music adventure",
+        "direction": "借出",
+        "notes": ""
+      },
+      {
+        "date": "2024-09-06",
+        "school": "中央大學",
+        "piece": "Toy Box Fantasy",
+        "direction": "借入",
+        "notes": ""
+      },
+      {
+        "date": "2024-05-22",
+        "school": "張祺楨",
+        "piece": "Memories of friendship",
+        "direction": "借入",
+        "notes": ""
+      },
+      {
+        "date": "2023-07-23",
+        "school": "徐敏淇",
+        "piece": "The Little Mermaid Medley",
+        "direction": "借入",
+        "notes": ""
+      },
+      {
+        "date": "2023-05-22",
+        "school": "東華大學",
+        "piece": "マードックからの最後の手紙",
+        "direction": "借出",
+        "notes": ""
+      },
+      {
+        "date": "2023-05-22",
+        "school": "東華大學",
+        "piece": "Sailing with Whales",
+        "direction": "借入",
+        "notes": ""
+      },
+      {
+        "date": "2023-04-07",
+        "school": "蔡東桓",
+        "piece": "Goddess of fire",
+        "direction": "借入",
+        "notes": ""
+      },
+      {
+        "date": "2023-04-06",
+        "school": "蔡東桓",
+        "piece": "Piedmont Festival Overture",
+        "direction": "借出",
+        "notes": ""
+      },
+      {
+        "date": "2023-01-08",
+        "school": "陳日建",
+        "piece": "Expedition",
+        "direction": "借入",
+        "notes": ""
+      },
+      {
+        "date": "2022-12-05",
+        "school": "陳日建",
+        "piece": "マゼランの未知なる大陸への挑戦",
+        "direction": "借入",
+        "notes": ""
+      },
+      {
+        "date": "2022-11-16",
+        "school": "南實踐絮音管弦樂社",
+        "piece": "March Prelude:Alnwick Town",
+        "direction": "借出",
+        "notes": ""
+      },
+      {
+        "date": "2022-11-16",
+        "school": "南實踐絮音管弦樂社",
+        "piece": "さくらのうた(改訂版)",
+        "direction": "借入",
+        "notes": ""
+      },
+      {
+        "date": "2022-11-16",
+        "school": "王瑾璇",
+        "piece": "マードックからの最後の手紙",
+        "direction": "借入",
+        "notes": ""
+      },
+      {
+        "date": "2022-11-13",
+        "school": "雄工校友管樂團",
+        "piece": "斐伊川に流るるクシナダ姫の涙",
+        "direction": "借出",
+        "notes": ""
+      },
+      {
+        "date": "2022-11-13",
+        "school": "雄工校友管樂團",
+        "piece": "さくらのうた",
+        "direction": "借入",
+        "notes": ""
+      },
+      {
+        "date": "2022-10-08",
+        "school": "中教大",
+        "piece": "Danse Diabolique",
+        "direction": "借入",
+        "notes": ""
+      },
+      {
+        "date": "2022-09-21",
+        "school": "中山醫學大學",
+        "piece": "March Prelude:Alnwick Town",
+        "direction": "借入",
+        "notes": ""
+      },
+      {
+        "date": "2022-09-16",
+        "school": "中山醫學大學",
+        "piece": "March Op.99",
+        "direction": "借出",
+        "notes": ""
+      },
+      {
+        "date": "2022-09-09",
+        "school": "台東高中管樂團",
+        "piece": "Suite from Hymn of the Highlands",
+        "direction": "借出",
+        "notes": ""
+      },
+      {
+        "date": "2022-09-09",
+        "school": "台東高中管樂團",
+        "piece": "On the Palm avenue",
+        "direction": "借入",
+        "notes": ""
+      },
+      {
+        "date": "2022-09-05",
+        "school": "陳泰吉",
+        "piece": "「風の谷のナウシカ」Highlights",
+        "direction": "借入",
+        "notes": ""
+      },
+      {
+        "date": "2022-08-28",
+        "school": "清翠交響樂團",
+        "piece": "大仏と鹿",
+        "direction": "借入",
+        "notes": ""
+      },
+      {
+        "date": "2022-08-23",
+        "school": "賴嵩霖(建中校友團)",
+        "piece": "斐伊川に流るるクシナダ姫の涙",
+        "direction": "借入",
+        "notes": ""
+      }
+    ]
+  }
+}

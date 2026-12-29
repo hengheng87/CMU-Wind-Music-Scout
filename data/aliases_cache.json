@@ -1,0 +1,2579 @@
+{
+  "version": "11.0",
+  "generatedAt": "2026-12-29T12:32:06Z",
+  "mode": "offline-seeded",
+  "groupCount": 135,
+  "entryCount": 477,
+  "aliases": {
+    "マードックからの最後の手紙": [
+      "來自莫道克的最後一封信",
+      "The Last Letter from Murdoch",
+      "Murdoch",
+      "樽屋雅徳",
+      "Masanori Taruya"
+    ],
+    "來自莫道克的最後一封信": [
+      "マードックからの最後の手紙",
+      "The Last Letter from Murdoch",
+      "Murdoch",
+      "樽屋雅徳",
+      "Masanori Taruya"
+    ],
+    "thelastletterfrommurdoch": [
+      "マードックからの最後の手紙",
+      "來自莫道克的最後一封信",
+      "Murdoch",
+      "樽屋雅徳",
+      "Masanori Taruya"
+    ],
+    "murdoch": [
+      "マードックからの最後の手紙",
+      "來自莫道克的最後一封信",
+      "The Last Letter from Murdoch",
+      "樽屋雅徳",
+      "Masanori Taruya"
+    ],
+    "樽屋雅徳": [
+      "マードックからの最後の手紙",
+      "來自莫道克的最後一封信",
+      "The Last Letter from Murdoch",
+      "Murdoch",
+      "Masanori Taruya"
+    ],
+    "masanoritaruya": [
+      "マードックからの最後の手紙",
+      "來自莫道克的最後一封信",
+      "The Last Letter from Murdoch",
+      "Murdoch",
+      "樽屋雅徳"
+    ],
+    "千と千尋の神隠し": [
+      "神隱少女",
+      "Spirited Away",
+      "千與千尋",
+      "もののけ姫",
+      "魔法公主",
+      "Princess Mononoke",
+      "となりのトトロ",
+      "龍貓",
+      "My Neighbor Totoro",
+      "Totoro",
+      "もののけ姫メドレー",
+      "魔法公主組曲",
+      "Princess Mononoke Medley",
+      "となりのトトロ・メドレー",
+      "龍貓組曲",
+      "Totoro Medley",
+      "メドレー",
+      "「千と千尋の神隠し」メドレー"
+    ],
+    "神隱少女": [
+      "千と千尋の神隠し",
+      "Spirited Away",
+      "千與千尋",
+      "もののけ姫",
+      "魔法公主",
+      "Princess Mononoke",
+      "となりのトトロ",
+      "龍貓",
+      "My Neighbor Totoro",
+      "Totoro",
+      "もののけ姫メドレー",
+      "魔法公主組曲",
+      "Princess Mononoke Medley",
+      "となりのトトロ・メドレー",
+      "龍貓組曲",
+      "Totoro Medley",
+      "メドレー",
+      "「千と千尋の神隠し」メドレー"
+    ],
+    "spiritedaway": [
+      "千と千尋の神隠し",
+      "神隱少女",
+      "千與千尋",
+      "もののけ姫",
+      "魔法公主",
+      "Princess Mononoke",
+      "となりのトトロ",
+      "龍貓",
+      "My Neighbor Totoro",
+      "Totoro",
+      "もののけ姫メドレー",
+      "魔法公主組曲",
+      "Princess Mononoke Medley",
+      "となりのトトロ・メドレー",
+      "龍貓組曲",
+      "Totoro Medley",
+      "メドレー",
+      "「千と千尋の神隠し」メドレー"
+    ],
+    "千與千尋": [
+      "千と千尋の神隠し",
+      "神隱少女",
+      "Spirited Away",
+      "もののけ姫",
+      "魔法公主",
+      "Princess Mononoke",
+      "となりのトトロ",
+      "龍貓",
+      "My Neighbor Totoro",
+      "Totoro",
+      "もののけ姫メドレー",
+      "魔法公主組曲",
+      "Princess Mononoke Medley",
+      "となりのトトロ・メドレー",
+      "龍貓組曲",
+      "Totoro Medley",
+      "メドレー",
+      "「千と千尋の神隠し」メドレー"
+    ],
+    "もののけ姫": [
+      "千と千尋の神隠し",
+      "神隱少女",
+      "Spirited Away",
+      "千與千尋",
+      "魔法公主",
+      "Princess Mononoke",
+      "となりのトトロ",
+      "龍貓",
+      "My Neighbor Totoro",
+      "Totoro",
+      "もののけ姫メドレー",
+      "魔法公主組曲",
+      "Princess Mononoke Medley",
+      "となりのトトロ・メドレー",
+      "龍貓組曲",
+      "Totoro Medley",
+      "メドレー",
+      "「千と千尋の神隠し」メドレー"
+    ],
+    "魔法公主": [
+      "千と千尋の神隠し",
+      "神隱少女",
+      "Spirited Away",
+      "千與千尋",
+      "もののけ姫",
+      "Princess Mononoke",
+      "となりのトトロ",
+      "龍貓",
+      "My Neighbor Totoro",
+      "Totoro",
+      "もののけ姫メドレー",
+      "魔法公主組曲",
+      "Princess Mononoke Medley",
+      "となりのトトロ・メドレー",
+      "龍貓組曲",
+      "Totoro Medley",
+      "メドレー",
+      "「千と千尋の神隠し」メドレー"
+    ],
+    "princessmononoke": [
+      "千と千尋の神隠し",
+      "神隱少女",
+      "Spirited Away",
+      "千與千尋",
+      "もののけ姫",
+      "魔法公主",
+      "となりのトトロ",
+      "龍貓",
+      "My Neighbor Totoro",
+      "Totoro",
+      "もののけ姫メドレー",
+      "魔法公主組曲",
+      "Princess Mononoke Medley",
+      "となりのトトロ・メドレー",
+      "龍貓組曲",
+      "Totoro Medley",
+      "メドレー",
+      "「千と千尋の神隠し」メドレー"
+    ],
+    "となりのトトロ": [
+      "千と千尋の神隠し",
+      "神隱少女",
+      "Spirited Away",
+      "千與千尋",
+      "もののけ姫",
+      "魔法公主",
+      "Princess Mononoke",
+      "龍貓",
+      "My Neighbor Totoro",
+      "Totoro",
+      "もののけ姫メドレー",
+      "魔法公主組曲",
+      "Princess Mononoke Medley",
+      "となりのトトロ・メドレー",
+      "龍貓組曲",
+      "Totoro Medley",
+      "メドレー",
+      "「千と千尋の神隠し」メドレー"
+    ],
+    "龍貓": [
+      "千と千尋の神隠し",
+      "神隱少女",
+      "Spirited Away",
+      "千與千尋",
+      "もののけ姫",
+      "魔法公主",
+      "Princess Mononoke",
+      "となりのトトロ",
+      "My Neighbor Totoro",
+      "Totoro",
+      "もののけ姫メドレー",
+      "魔法公主組曲",
+      "Princess Mononoke Medley",
+      "となりのトトロ・メドレー",
+      "龍貓組曲",
+      "Totoro Medley",
+      "メドレー",
+      "「千と千尋の神隠し」メドレー"
+    ],
+    "myneighbortotoro": [
+      "千と千尋の神隠し",
+      "神隱少女",
+      "Spirited Away",
+      "千與千尋",
+      "もののけ姫",
+      "魔法公主",
+      "Princess Mononoke",
+      "となりのトトロ",
+      "龍貓",
+      "Totoro",
+      "もののけ姫メドレー",
+      "魔法公主組曲",
+      "Princess Mononoke Medley",
+      "となりのトトロ・メドレー",
+      "龍貓組曲",
+      "Totoro Medley",
+      "メドレー",
+      "「千と千尋の神隠し」メドレー"
+    ],
+    "totoro": [
+      "千と千尋の神隠し",
+      "神隱少女",
+      "Spirited Away",
+      "千與千尋",
+      "もののけ姫",
+      "魔法公主",
+      "Princess Mononoke",
+      "となりのトトロ",
+      "龍貓",
+      "My Neighbor Totoro",
+      "もののけ姫メドレー",
+      "魔法公主組曲",
+      "Princess Mononoke Medley",
+      "となりのトトロ・メドレー",
+      "龍貓組曲",
+      "Totoro Medley",
+      "メドレー",
+      "「千と千尋の神隠し」メドレー"
+    ],
+    "もののけ姫メドレー": [
+      "千と千尋の神隠し",
+      "神隱少女",
+      "Spirited Away",
+      "千與千尋",
+      "もののけ姫",
+      "魔法公主",
+      "Princess Mononoke",
+      "となりのトトロ",
+      "龍貓",
+      "My Neighbor Totoro",
+      "Totoro",
+      "魔法公主組曲",
+      "Princess Mononoke Medley",
+      "となりのトトロ・メドレー",
+      "龍貓組曲",
+      "Totoro Medley",
+      "メドレー",
+      "「千と千尋の神隠し」メドレー"
+    ],
+    "魔法公主組曲": [
+      "千と千尋の神隠し",
+      "神隱少女",
+      "Spirited Away",
+      "千與千尋",
+      "もののけ姫",
+      "魔法公主",
+      "Princess Mononoke",
+      "となりのトトロ",
+      "龍貓",
+      "My Neighbor Totoro",
+      "Totoro",
+      "もののけ姫メドレー",
+      "Princess Mononoke Medley",
+      "となりのトトロ・メドレー",
+      "龍貓組曲",
+      "Totoro Medley",
+      "メドレー",
+      "「千と千尋の神隠し」メドレー"
+    ],
+    "princessmononokemedley": [
+      "千と千尋の神隠し",
+      "神隱少女",
+      "Spirited Away",
+      "千與千尋",
+      "もののけ姫",
+      "魔法公主",
+      "Princess Mononoke",
+      "となりのトトロ",
+      "龍貓",
+      "My Neighbor Totoro",
+      "Totoro",
+      "もののけ姫メドレー",
+      "魔法公主組曲",
+      "となりのトトロ・メドレー",
+      "龍貓組曲",
+      "Totoro Medley",
+      "メドレー",
+      "「千と千尋の神隠し」メドレー"
+    ],
+    "となりのトトロメドレー": [
+      "千と千尋の神隠し",
+      "神隱少女",
+      "Spirited Away",
+      "千與千尋",
+      "もののけ姫",
+      "魔法公主",
+      "Princess Mononoke",
+      "となりのトトロ",
+      "龍貓",
+      "My Neighbor Totoro",
+      "Totoro",
+      "もののけ姫メドレー",
+      "魔法公主組曲",
+      "Princess Mononoke Medley",
+      "龍貓組曲",
+      "Totoro Medley",
+      "メドレー",
+      "「千と千尋の神隠し」メドレー"
+    ],
+    "龍貓組曲": [
+      "千と千尋の神隠し",
+      "神隱少女",
+      "Spirited Away",
+      "千與千尋",
+      "もののけ姫",
+      "魔法公主",
+      "Princess Mononoke",
+      "となりのトトロ",
+      "龍貓",
+      "My Neighbor Totoro",
+      "Totoro",
+      "もののけ姫メドレー",
+      "魔法公主組曲",
+      "Princess Mononoke Medley",
+      "となりのトトロ・メドレー",
+      "Totoro Medley",
+      "メドレー",
+      "「千と千尋の神隠し」メドレー"
+    ],
+    "totoromedley": [
+      "千と千尋の神隠し",
+      "神隱少女",
+      "Spirited Away",
+      "千與千尋",
+      "もののけ姫",
+      "魔法公主",
+      "Princess Mononoke",
+      "となりのトトロ",
+      "龍貓",
+      "My Neighbor Totoro",
+      "Totoro",
+      "もののけ姫メドレー",
+      "魔法公主組曲",
+      "Princess Mononoke Medley",
+      "となりのトトロ・メドレー",
+      "龍貓組曲",
+      "メドレー",
+      "「千と千尋の神隠し」メドレー"
+    ],
+    "メドレー": [
+      "千と千尋の神隠し",
+      "神隱少女",
+      "Spirited Away",
+      "千與千尋",
+      "もののけ姫",
+      "魔法公主",
+      "Princess Mononoke",
+      "となりのトトロ",
+      "龍貓",
+      "My Neighbor Totoro",
+      "Totoro",
+      "もののけ姫メドレー",
+      "魔法公主組曲",
+      "Princess Mononoke Medley",
+      "となりのトトロ・メドレー",
+      "龍貓組曲",
+      "Totoro Medley",
+      "「千と千尋の神隠し」メドレー"
+    ],
+    "千と千尋の神隠しメドレー": [
+      "千と千尋の神隠し",
+      "神隱少女",
+      "Spirited Away",
+      "千與千尋",
+      "もののけ姫",
+      "魔法公主",
+      "Princess Mononoke",
+      "となりのトトロ",
+      "龍貓",
+      "My Neighbor Totoro",
+      "Totoro",
+      "もののけ姫メドレー",
+      "魔法公主組曲",
+      "Princess Mononoke Medley",
+      "となりのトトロ・メドレー",
+      "龍貓組曲",
+      "Totoro Medley",
+      "メドレー"
+    ],
+    "魔女の宅急便": [
+      "魔女宅急便",
+      "Kiki's Delivery Service",
+      "Kiki"
+    ],
+    "魔女宅急便": [
+      "魔女の宅急便",
+      "Kiki's Delivery Service",
+      "Kiki"
+    ],
+    "kikisdeliveryservice": [
+      "魔女の宅急便",
+      "魔女宅急便",
+      "Kiki"
+    ],
+    "kiki": [
+      "魔女の宅急便",
+      "魔女宅急便",
+      "Kiki's Delivery Service"
+    ],
+    "風の谷のナウシカ": [
+      "風之谷",
+      "Nausicaa of the Valley of the Wind",
+      "Nausicaa",
+      "「風の谷のナウシカ」Highlights",
+      "Highlights"
+    ],
+    "風之谷": [
+      "風の谷のナウシカ",
+      "Nausicaa of the Valley of the Wind",
+      "Nausicaa",
+      "「風の谷のナウシカ」Highlights",
+      "Highlights"
+    ],
+    "nausicaaofthevalleyofthewind": [
+      "風の谷のナウシカ",
+      "風之谷",
+      "Nausicaa",
+      "「風の谷のナウシカ」Highlights",
+      "Highlights"
+    ],
+    "nausicaa": [
+      "風の谷のナウシカ",
+      "風之谷",
+      "Nausicaa of the Valley of the Wind",
+      "「風の谷のナウシカ」Highlights",
+      "Highlights"
+    ],
+    "風の谷のナウシカhighlights": [
+      "風の谷のナウシカ",
+      "風之谷",
+      "Nausicaa of the Valley of the Wind",
+      "Nausicaa",
+      "Highlights"
+    ],
+    "highlights": [
+      "風の谷のナウシカ",
+      "風之谷",
+      "Nausicaa of the Valley of the Wind",
+      "Nausicaa",
+      "「風の谷のナウシカ」Highlights"
+    ],
+    "天空の城ラピュタ": [
+      "天空之城",
+      "Laputa",
+      "Castle in the Sky",
+      "君をのせて",
+      "伴隨著你",
+      "Carrying You"
+    ],
+    "天空之城": [
+      "天空の城ラピュタ",
+      "Laputa",
+      "Castle in the Sky",
+      "君をのせて",
+      "伴隨著你",
+      "Carrying You"
+    ],
+    "laputa": [
+      "天空の城ラピュタ",
+      "天空之城",
+      "Castle in the Sky",
+      "君をのせて",
+      "伴隨著你",
+      "Carrying You"
+    ],
+    "castleinthesky": [
+      "天空の城ラピュタ",
+      "天空之城",
+      "Laputa",
+      "君をのせて",
+      "伴隨著你",
+      "Carrying You"
+    ],
+    "君をのせて": [
+      "天空の城ラピュタ",
+      "天空之城",
+      "Laputa",
+      "Castle in the Sky",
+      "伴隨著你",
+      "Carrying You"
+    ],
+    "伴隨著你": [
+      "天空の城ラピュタ",
+      "天空之城",
+      "Laputa",
+      "Castle in the Sky",
+      "君をのせて",
+      "Carrying You"
+    ],
+    "carryingyou": [
+      "天空の城ラピュタ",
+      "天空之城",
+      "Laputa",
+      "Castle in the Sky",
+      "君をのせて",
+      "伴隨著你"
+    ],
+    "ハウルの動く城": [
+      "霍爾的移動城堡",
+      "Howl's Moving Castle",
+      "人生のメリーゴーランド",
+      "Merry-Go-Round of Life"
+    ],
+    "霍爾的移動城堡": [
+      "ハウルの動く城",
+      "Howl's Moving Castle",
+      "人生のメリーゴーランド",
+      "Merry-Go-Round of Life"
+    ],
+    "howlsmovingcastle": [
+      "ハウルの動く城",
+      "霍爾的移動城堡",
+      "人生のメリーゴーランド",
+      "Merry-Go-Round of Life"
+    ],
+    "人生のメリーゴーランド": [
+      "ハウルの動く城",
+      "霍爾的移動城堡",
+      "Howl's Moving Castle",
+      "Merry-Go-Round of Life"
+    ],
+    "merry-go-roundoflife": [
+      "ハウルの動く城",
+      "霍爾的移動城堡",
+      "Howl's Moving Castle",
+      "人生のメリーゴーランド"
+    ],
+    "崖の上のポニョ": [
+      "崖上的波妞",
+      "Ponyo"
+    ],
+    "崖上的波妞": [
+      "崖の上のポニョ",
+      "Ponyo"
+    ],
+    "ponyo": [
+      "崖の上のポニョ",
+      "崖上的波妞"
+    ],
+    "菊次郎の夏": [
+      "菊次郎的夏天",
+      "Summer",
+      "久石讓",
+      "久石譲",
+      "Joe Hisaishi",
+      "「Summer」菊次郎の夏主題曲",
+      "菊次郎の夏主題曲"
+    ],
+    "菊次郎的夏天": [
+      "菊次郎の夏",
+      "Summer",
+      "久石讓",
+      "久石譲",
+      "Joe Hisaishi",
+      "「Summer」菊次郎の夏主題曲",
+      "菊次郎の夏主題曲"
+    ],
+    "summer": [
+      "菊次郎の夏",
+      "菊次郎的夏天",
+      "久石讓",
+      "久石譲",
+      "Joe Hisaishi",
+      "「Summer」菊次郎の夏主題曲",
+      "菊次郎の夏主題曲"
+    ],
+    "久石讓": [
+      "菊次郎の夏",
+      "菊次郎的夏天",
+      "Summer",
+      "久石譲",
+      "Joe Hisaishi",
+      "「Summer」菊次郎の夏主題曲",
+      "菊次郎の夏主題曲"
+    ],
+    "久石譲": [
+      "菊次郎の夏",
+      "菊次郎的夏天",
+      "Summer",
+      "久石讓",
+      "Joe Hisaishi",
+      "「Summer」菊次郎の夏主題曲",
+      "菊次郎の夏主題曲"
+    ],
+    "joehisaishi": [
+      "菊次郎の夏",
+      "菊次郎的夏天",
+      "Summer",
+      "久石讓",
+      "久石譲",
+      "「Summer」菊次郎の夏主題曲",
+      "菊次郎の夏主題曲"
+    ],
+    "summer菊次郎の夏主題曲": [
+      "菊次郎の夏",
+      "菊次郎的夏天",
+      "Summer",
+      "久石讓",
+      "久石譲",
+      "Joe Hisaishi",
+      "菊次郎の夏主題曲"
+    ],
+    "菊次郎の夏主題曲": [
+      "菊次郎の夏",
+      "菊次郎的夏天",
+      "Summer",
+      "久石讓",
+      "久石譲",
+      "Joe Hisaishi",
+      "「Summer」菊次郎の夏主題曲"
+    ],
+    "紅の豚": [
+      "紅豬",
+      "Porco Rosso"
+    ],
+    "紅豬": [
+      "紅の豚",
+      "Porco Rosso"
+    ],
+    "porcorosso": [
+      "紅の豚",
+      "紅豬"
+    ],
+    "宝島": [
+      "寶島",
+      "Takarajima",
+      "Treasure Island",
+      "T-SQUARE",
+      "和泉宏隆"
+    ],
+    "寶島": [
+      "宝島",
+      "Takarajima",
+      "Treasure Island",
+      "T-SQUARE",
+      "和泉宏隆"
+    ],
+    "takarajima": [
+      "宝島",
+      "寶島",
+      "Treasure Island",
+      "T-SQUARE",
+      "和泉宏隆"
+    ],
+    "treasureisland": [
+      "宝島",
+      "寶島",
+      "Takarajima",
+      "T-SQUARE",
+      "和泉宏隆"
+    ],
+    "t-square": [
+      "宝島",
+      "寶島",
+      "Takarajima",
+      "Treasure Island",
+      "和泉宏隆"
+    ],
+    "和泉宏隆": [
+      "宝島",
+      "寶島",
+      "Takarajima",
+      "Treasure Island",
+      "T-SQUARE"
+    ],
+    "エルクンバンチェロ": [
+      "El Cumbanchero",
+      "曼波"
+    ],
+    "elcumbanchero": [
+      "エル・クンバンチェロ",
+      "曼波"
+    ],
+    "曼波": [
+      "エル・クンバンチェロ",
+      "El Cumbanchero"
+    ],
+    "アルヴァマー序曲": [
+      "Alvamar Overture",
+      "阿爾瓦瑪序曲"
+    ],
+    "alvamaroverture": [
+      "アルヴァマー序曲",
+      "阿爾瓦瑪序曲"
+    ],
+    "阿爾瓦瑪序曲": [
+      "アルヴァマー序曲",
+      "Alvamar Overture"
+    ],
+    "春の猟犬": [
+      "春之獵犬",
+      "The Hounds of Spring",
+      "Alfred Reed"
+    ],
+    "春之獵犬": [
+      "春の猟犬",
+      "The Hounds of Spring",
+      "Alfred Reed"
+    ],
+    "thehoundsofspring": [
+      "春の猟犬",
+      "春之獵犬",
+      "Alfred Reed"
+    ],
+    "alfredreed": [
+      "春の猟犬",
+      "春之獵犬",
+      "The Hounds of Spring"
+    ],
+    "エルサの行進": [
+      "艾爾莎的婚禮遊行",
+      "Elsa's Procession to the Cathedral"
+    ],
+    "艾爾莎的婚禮遊行": [
+      "エルサの行進",
+      "Elsa's Procession to the Cathedral"
+    ],
+    "elsasprocessiontothecathedral": [
+      "エルサの行進",
+      "艾爾莎的婚禮遊行"
+    ],
+    "ダンソン第2番": [
+      "Danzon No. 2",
+      "Danzón No. 2",
+      "丹頌第二號"
+    ],
+    "danzonno2": [
+      "ダンソン第2番",
+      "Danzón No. 2",
+      "丹頌第二號"
+    ],
+    "danzónno2": [
+      "ダンソン第2番",
+      "Danzon No. 2",
+      "丹頌第二號"
+    ],
+    "丹頌第二號": [
+      "ダンソン第2番",
+      "Danzon No. 2",
+      "Danzón No. 2"
+    ],
+    "祝典序曲": [
+      "Festive Overture",
+      "節慶序曲",
+      "Shostakovich"
+    ],
+    "festiveoverture": [
+      "祝典序曲",
+      "節慶序曲",
+      "Shostakovich"
+    ],
+    "節慶序曲": [
+      "祝典序曲",
+      "Festive Overture",
+      "Shostakovich"
+    ],
+    "shostakovich": [
+      "祝典序曲",
+      "Festive Overture",
+      "節慶序曲"
+    ],
+    "火星": [
+      "木星",
+      "Jupiter",
+      "The Planets",
+      "行星組曲"
+    ],
+    "木星": [
+      "火星",
+      "Jupiter",
+      "The Planets",
+      "行星組曲"
+    ],
+    "jupiter": [
+      "火星",
+      "木星",
+      "The Planets",
+      "行星組曲"
+    ],
+    "theplanets": [
+      "火星",
+      "木星",
+      "Jupiter",
+      "行星組曲"
+    ],
+    "行星組曲": [
+      "火星",
+      "木星",
+      "Jupiter",
+      "The Planets"
+    ],
+    "新世界より": [
+      "新世界交響曲",
+      "From the New World",
+      "Dvorak"
+    ],
+    "新世界交響曲": [
+      "新世界より",
+      "From the New World",
+      "Dvorak"
+    ],
+    "fromthenewworld": [
+      "新世界より",
+      "新世界交響曲",
+      "Dvorak"
+    ],
+    "dvorak": [
+      "新世界より",
+      "新世界交響曲",
+      "From the New World"
+    ],
+    "銀河鉄道999": [
+      "銀河鐵道999",
+      "Galaxy Express 999"
+    ],
+    "銀河鐵道999": [
+      "銀河鉄道999",
+      "Galaxy Express 999"
+    ],
+    "galaxyexpress999": [
+      "銀河鉄道999",
+      "銀河鐵道999"
+    ],
+    "残酷な天使のテーゼ": [
+      "殘酷天使的行動綱領",
+      "A Cruel Angel's Thesis",
+      "Evangelion",
+      "EVA"
+    ],
+    "殘酷天使的行動綱領": [
+      "残酷な天使のテーゼ",
+      "A Cruel Angel's Thesis",
+      "Evangelion",
+      "EVA"
+    ],
+    "acruelangelsthesis": [
+      "残酷な天使のテーゼ",
+      "殘酷天使的行動綱領",
+      "Evangelion",
+      "EVA"
+    ],
+    "evangelion": [
+      "残酷な天使のテーゼ",
+      "殘酷天使的行動綱領",
+      "A Cruel Angel's Thesis",
+      "EVA"
+    ],
+    "eva": [
+      "残酷な天使のテーゼ",
+      "殘酷天使的行動綱領",
+      "A Cruel Angel's Thesis",
+      "Evangelion"
+    ],
+    "ルパン三世": [
+      "魯邦三世",
+      "Lupin III",
+      "Lupin the Third"
+    ],
+    "魯邦三世": [
+      "ルパン三世",
+      "Lupin III",
+      "Lupin the Third"
+    ],
+    "lupiniii": [
+      "ルパン三世",
+      "魯邦三世",
+      "Lupin the Third"
+    ],
+    "lupinthethird": [
+      "ルパン三世",
+      "魯邦三世",
+      "Lupin III"
+    ],
+    "名探偵コナン": [
+      "名偵探柯南",
+      "Detective Conan"
+    ],
+    "名偵探柯南": [
+      "名探偵コナン",
+      "Detective Conan"
+    ],
+    "detectiveconan": [
+      "名探偵コナン",
+      "名偵探柯南"
+    ],
+    "おどるポンポコリン": [
+      "おどるポこりん",
+      "櫻桃小丸子",
+      "Dancing Pompokolin"
+    ],
+    "おどるポこりん": [
+      "おどるポンポコリン",
+      "櫻桃小丸子",
+      "Dancing Pompokolin"
+    ],
+    "櫻桃小丸子": [
+      "おどるポンポコリン",
+      "おどるポこりん",
+      "Dancing Pompokolin"
+    ],
+    "dancingpompokolin": [
+      "おどるポンポコリン",
+      "おどるポこりん",
+      "櫻桃小丸子"
+    ],
+    "ケロッとマーチ": [
+      "Keroro軍曹進行曲",
+      "Sgt. Frog March"
+    ],
+    "keroro軍曹進行曲": [
+      "ケロッ!とマーチ",
+      "Sgt. Frog March"
+    ],
+    "sgtfrogmarch": [
+      "ケロッ!とマーチ",
+      "Keroro軍曹進行曲"
+    ],
+    "サウンドオブミュージック": [
+      "サワンド・オブ・ミュージック",
+      "真善美",
+      "The Sound of Music"
+    ],
+    "サワンドオブミュージック": [
+      "サウンド・オブ・ミュージック",
+      "真善美",
+      "The Sound of Music"
+    ],
+    "真善美": [
+      "サウンド・オブ・ミュージック",
+      "サワンド・オブ・ミュージック",
+      "The Sound of Music"
+    ],
+    "thesoundofmusic": [
+      "サウンド・オブ・ミュージック",
+      "サワンド・オブ・ミュージック",
+      "真善美"
+    ],
+    "星条旗よ永遠なれ": [
+      "星條旗永不落",
+      "The Stars and Stripes Forever",
+      "Sousa"
+    ],
+    "星條旗永不落": [
+      "星条旗よ永遠なれ",
+      "The Stars and Stripes Forever",
+      "Sousa"
+    ],
+    "thestarsandstripesforever": [
+      "星条旗よ永遠なれ",
+      "星條旗永不落",
+      "Sousa"
+    ],
+    "sousa": [
+      "星条旗よ永遠なれ",
+      "星條旗永不落",
+      "The Stars and Stripes Forever"
+    ],
+    "ワシントンポスト": [
+      "華盛頓郵報進行曲",
+      "The Washington Post"
+    ],
+    "華盛頓郵報進行曲": [
+      "ワシントン・ポスト",
+      "The Washington Post"
+    ],
+    "thewashingtonpost": [
+      "ワシントン・ポスト",
+      "華盛頓郵報進行曲"
+    ],
+    "シンドラーのリスト": [
+      "辛德勒的名單",
+      "Schindler's List"
+    ],
+    "辛德勒的名單": [
+      "シンドラーのリスト",
+      "Schindler's List"
+    ],
+    "schindlerslist": [
+      "シンドラーのリスト",
+      "辛德勒的名單"
+    ],
+    "ウエストサイドストーリー": [
+      "西城故事",
+      "West Side Story"
+    ],
+    "西城故事": [
+      "ウエスト・サイド・ストーリー",
+      "West Side Story"
+    ],
+    "westsidestory": [
+      "ウエスト・サイド・ストーリー",
+      "西城故事"
+    ],
+    "レミゼラブル": [
+      "悲慘世界",
+      "Les Miserables",
+      "Les Misérables"
+    ],
+    "悲慘世界": [
+      "レ・ミゼラブル",
+      "Les Miserables",
+      "Les Misérables"
+    ],
+    "lesmiserables": [
+      "レ・ミゼラブル",
+      "悲慘世界",
+      "Les Misérables"
+    ],
+    "lesmisérables": [
+      "レ・ミゼラブル",
+      "悲慘世界",
+      "Les Miserables"
+    ],
+    "オペラ座の怪人": [
+      "歌劇魅影",
+      "The Phantom of the Opera"
+    ],
+    "歌劇魅影": [
+      "オペラ座の怪人",
+      "The Phantom of the Opera"
+    ],
+    "thephantomoftheopera": [
+      "オペラ座の怪人",
+      "歌劇魅影"
+    ],
+    "パイレーツオブカリビアン": [
+      "神鬼奇航",
+      "Pirates of the Caribbean"
+    ],
+    "神鬼奇航": [
+      "パイレーツ・オブ・カリビアン",
+      "Pirates of the Caribbean"
+    ],
+    "piratesofthecaribbean": [
+      "パイレーツ・オブ・カリビアン",
+      "神鬼奇航"
+    ],
+    "美女と野獣": [
+      "美女與野獸",
+      "Beauty and the Beast"
+    ],
+    "美女與野獸": [
+      "美女と野獣",
+      "Beauty and the Beast"
+    ],
+    "beautyandthebeast": [
+      "美女と野獣",
+      "美女與野獸"
+    ],
+    "リトルマーメイド": [
+      "小美人魚",
+      "The Little Mermaid"
+    ],
+    "小美人魚": [
+      "リトル・マーメイド",
+      "The Little Mermaid"
+    ],
+    "thelittlemermaid": [
+      "リトル・マーメイド",
+      "小美人魚"
+    ],
+    "アラジン": [
+      "阿拉丁",
+      "Aladdin"
+    ],
+    "阿拉丁": [
+      "アラジン",
+      "Aladdin"
+    ],
+    "aladdin": [
+      "アラジン",
+      "阿拉丁"
+    ],
+    "ライオンキング": [
+      "獅子王",
+      "The Lion King"
+    ],
+    "獅子王": [
+      "ライオン・キング",
+      "The Lion King"
+    ],
+    "thelionking": [
+      "ライオン・キング",
+      "獅子王"
+    ],
+    "アナと雪の女王": [
+      "冰雪奇緣",
+      "Frozen",
+      "Let It Go"
+    ],
+    "冰雪奇緣": [
+      "アナと雪の女王",
+      "Frozen",
+      "Let It Go"
+    ],
+    "frozen": [
+      "アナと雪の女王",
+      "冰雪奇緣",
+      "Let It Go"
+    ],
+    "letitgo": [
+      "アナと雪の女王",
+      "冰雪奇緣",
+      "Frozen"
+    ],
+    "グレイテストショーマン": [
+      "大娛樂家",
+      "The Greatest Showman"
+    ],
+    "大娛樂家": [
+      "グレイテスト・ショーマン",
+      "The Greatest Showman"
+    ],
+    "thegreatestshowman": [
+      "グレイテスト・ショーマン",
+      "大娛樂家"
+    ],
+    "ラプソディインブルー": [
+      "藍色狂想曲",
+      "Rhapsody in Blue"
+    ],
+    "藍色狂想曲": [
+      "ラプソディ・イン・ブルー",
+      "Rhapsody in Blue"
+    ],
+    "rhapsodyinblue": [
+      "ラプソディ・イン・ブルー",
+      "藍色狂想曲"
+    ],
+    "ボヘミアンラプソディ": [
+      "波西米亞狂想曲",
+      "Bohemian Rhapsody",
+      "Queen"
+    ],
+    "波西米亞狂想曲": [
+      "ボヘミアン・ラプソディ",
+      "Bohemian Rhapsody",
+      "Queen"
+    ],
+    "bohemianrhapsody": [
+      "ボヘミアン・ラプソディ",
+      "波西米亞狂想曲",
+      "Queen"
+    ],
+    "queen": [
+      "ボヘミアン・ラプソディ",
+      "波西米亞狂想曲",
+      "Bohemian Rhapsody"
+    ],
+    "ウィーアーザワールド": [
+      "四海一家",
+      "We Are the World"
+    ],
+    "四海一家": [
+      "ウィー・アー・ザ・ワールド",
+      "We Are the World"
+    ],
+    "wearetheworld": [
+      "ウィー・アー・ザ・ワールド",
+      "四海一家"
+    ],
+    "ディープパープルメドレー": [
+      "深紫樂團組曲",
+      "Deep Purple Medley"
+    ],
+    "深紫樂團組曲": [
+      "ディープ・パープル・メドレー",
+      "Deep Purple Medley"
+    ],
+    "deeppurplemedley": [
+      "ディープ・パープル・メドレー",
+      "深紫樂團組曲"
+    ],
+    "シングシングシング": [
+      "Sing, Sing, Sing",
+      "搖擺樂"
+    ],
+    "singsingsing": [
+      "シング・シング・シング",
+      "搖擺樂"
+    ],
+    "搖擺樂": [
+      "シング・シング・シング",
+      "Sing, Sing, Sing"
+    ],
+    "インザムード": [
+      "In the Mood",
+      "情緒高昂"
+    ],
+    "inthemood": [
+      "イン・ザ・ムード",
+      "情緒高昂"
+    ],
+    "情緒高昂": [
+      "イン・ザ・ムード",
+      "In the Mood"
+    ],
+    "76本のトロンボーン": [
+      "76支長號",
+      "76 Trombones"
+    ],
+    "76支長號": [
+      "76本のトロンボーン",
+      "76 Trombones"
+    ],
+    "76trombones": [
+      "76本のトロンボーン",
+      "76支長號"
+    ],
+    "カンタベリーコラール": [
+      "坎特伯雷聖詠",
+      "Canterbury Chorale"
+    ],
+    "坎特伯雷聖詠": [
+      "カンタベリー・コラール",
+      "Canterbury Chorale"
+    ],
+    "canterburychorale": [
+      "カンタベリー・コラール",
+      "坎特伯雷聖詠"
+    ],
+    "ガリバー旅行記": [
+      "格列佛遊記",
+      "Gulliver's Travels"
+    ],
+    "格列佛遊記": [
+      "ガリバー旅行記",
+      "Gulliver's Travels"
+    ],
+    "gulliverstravels": [
+      "ガリバー旅行記",
+      "格列佛遊記"
+    ],
+    "神々の運命": [
+      "眾神的命運",
+      "Fate of the Gods"
+    ],
+    "眾神的命運": [
+      "神々の運命",
+      "Fate of the Gods"
+    ],
+    "fateofthegods": [
+      "神々の運命",
+      "眾神的命運"
+    ],
+    "火の女神": [
+      "火之女神",
+      "Goddess of Fire"
+    ],
+    "火之女神": [
+      "火の女神",
+      "Goddess of Fire"
+    ],
+    "goddessoffire": [
+      "火の女神",
+      "火之女神"
+    ],
+    "激流の中へ": [
+      "Into the Raging River",
+      "怒濤之中"
+    ],
+    "intotheragingriver": [
+      "激流の中へ",
+      "怒濤之中"
+    ],
+    "怒濤之中": [
+      "激流の中へ",
+      "Into the Raging River"
+    ],
+    "春の喜びの中へ": [
+      "Into the Joy of Spring",
+      "春之喜悅"
+    ],
+    "intothejoyofspring": [
+      "春の喜びの中へ",
+      "春之喜悅"
+    ],
+    "春之喜悅": [
+      "春の喜びの中へ",
+      "Into the Joy of Spring"
+    ],
+    "地平線の彼方": [
+      "地平線的彼端",
+      "Beyond The Horizon",
+      "ビヨンド・ザ・ホライズン"
+    ],
+    "地平線的彼端": [
+      "地平線の彼方",
+      "Beyond The Horizon",
+      "ビヨンド・ザ・ホライズン"
+    ],
+    "beyondthehorizon": [
+      "地平線の彼方",
+      "地平線的彼端",
+      "ビヨンド・ザ・ホライズン"
+    ],
+    "ビヨンドザホライズン": [
+      "地平線の彼方",
+      "地平線的彼端",
+      "Beyond The Horizon"
+    ],
+    "イギリス民謡組曲": [
+      "英國民謠組曲",
+      "English Folk Song Suite"
+    ],
+    "英國民謠組曲": [
+      "イギリス民謡組曲",
+      "English Folk Song Suite"
+    ],
+    "englishfolksongsuite": [
+      "イギリス民謡組曲",
+      "英國民謠組曲"
+    ],
+    "日本民謡組曲": [
+      "日本民謠組曲",
+      "Japanese Folk Song Suite"
+    ],
+    "日本民謠組曲": [
+      "日本民謡組曲",
+      "Japanese Folk Song Suite"
+    ],
+    "japanesefolksongsuite": [
+      "日本民謡組曲",
+      "日本民謠組曲"
+    ],
+    "主よ人の望みの喜びよ": [
+      "Jesu, Joy of Man's Desiring",
+      "耶穌，世人仰望的喜悅"
+    ],
+    "jesujoyofmansdesiring": [
+      "主よ、人の望みの喜びよ",
+      "耶穌，世人仰望的喜悅"
+    ],
+    "耶穌世人仰望的喜悅": [
+      "主よ、人の望みの喜びよ",
+      "Jesu, Joy of Man's Desiring"
+    ],
+    "スペイン奇想曲": [
+      "西班牙隨想曲",
+      "Capriccio Espagnol"
+    ],
+    "西班牙隨想曲": [
+      "スペイン奇想曲",
+      "Capriccio Espagnol"
+    ],
+    "capriccioespagnol": [
+      "スペイン奇想曲",
+      "西班牙隨想曲"
+    ],
+    "バッカナール": [
+      "酒神之舞",
+      "Danse Bacchanale"
+    ],
+    "酒神之舞": [
+      "バッカナール",
+      "Danse Bacchanale"
+    ],
+    "dansebacchanale": [
+      "バッカナール",
+      "酒神之舞"
+    ],
+    "クリスマスフェスティバル": [
+      "聖誕節慶",
+      "A Christmas Festival"
+    ],
+    "聖誕節慶": [
+      "クリスマス・フェスティバル",
+      "A Christmas Festival"
+    ],
+    "achristmasfestival": [
+      "クリスマス・フェスティバル",
+      "聖誕節慶"
+    ],
+    "望春風": [
+      "Bong Chun Hong",
+      "Spring Breeze"
+    ],
+    "bongchunhong": [
+      "望春風",
+      "Spring Breeze"
+    ],
+    "springbreeze": [
+      "望春風",
+      "Bong Chun Hong"
+    ],
+    "乾杯": [
+      "Kanpai",
+      "長渕剛"
+    ],
+    "kanpai": [
+      "乾杯",
+      "長渕剛"
+    ],
+    "長渕剛": [
+      "乾杯",
+      "Kanpai"
+    ],
+    "豐年祭": [
+      "丰年祭",
+      "Harvest Festival",
+      "許雙亮"
+    ],
+    "丰年祭": [
+      "豐年祭",
+      "Harvest Festival",
+      "許雙亮"
+    ],
+    "harvestfestival": [
+      "豐年祭",
+      "丰年祭",
+      "許雙亮"
+    ],
+    "許雙亮": [
+      "豐年祭",
+      "丰年祭",
+      "Harvest Festival"
+    ],
+    "月亮代表我的心": [
+      "The Moon Represents My Heart"
+    ],
+    "themoonrepresentsmyheart": [
+      "月亮代表我的心"
+    ],
+    "菊花台": [
+      "Chrysanthemum Terrace",
+      "周杰倫"
+    ],
+    "chrysanthemumterrace": [
+      "菊花台",
+      "周杰倫"
+    ],
+    "周杰倫": [
+      "菊花台",
+      "Chrysanthemum Terrace"
+    ],
+    "紅蓮華": [
+      "Gurenge",
+      "鬼滅之刃",
+      "Demon Slayer",
+      "LiSA",
+      "紅蓮華 (Gurenge)"
+    ],
+    "gurenge": [
+      "紅蓮華",
+      "鬼滅之刃",
+      "Demon Slayer",
+      "LiSA",
+      "紅蓮華 (Gurenge)"
+    ],
+    "鬼滅之刃": [
+      "紅蓮華",
+      "Gurenge",
+      "Demon Slayer",
+      "LiSA",
+      "紅蓮華 (Gurenge)"
+    ],
+    "demonslayer": [
+      "紅蓮華",
+      "Gurenge",
+      "鬼滅之刃",
+      "LiSA",
+      "紅蓮華 (Gurenge)"
+    ],
+    "lisa": [
+      "紅蓮華",
+      "Gurenge",
+      "鬼滅之刃",
+      "Demon Slayer",
+      "紅蓮華 (Gurenge)"
+    ],
+    "紅蓮華gurenge": [
+      "紅蓮華",
+      "Gurenge",
+      "鬼滅之刃",
+      "Demon Slayer",
+      "LiSA"
+    ],
+    "夜に駆ける": [
+      "向夜晚奔去",
+      "Racing into the Night",
+      "YOASOBI",
+      "アイドル",
+      "Idol",
+      "我推的孩子",
+      "アイドル (Idol)"
+    ],
+    "向夜晚奔去": [
+      "夜に駆ける",
+      "Racing into the Night",
+      "YOASOBI",
+      "アイドル",
+      "Idol",
+      "我推的孩子",
+      "アイドル (Idol)"
+    ],
+    "racingintothenight": [
+      "夜に駆ける",
+      "向夜晚奔去",
+      "YOASOBI",
+      "アイドル",
+      "Idol",
+      "我推的孩子",
+      "アイドル (Idol)"
+    ],
+    "yoasobi": [
+      "夜に駆ける",
+      "向夜晚奔去",
+      "Racing into the Night",
+      "アイドル",
+      "Idol",
+      "我推的孩子",
+      "アイドル (Idol)"
+    ],
+    "アイドル": [
+      "夜に駆ける",
+      "向夜晚奔去",
+      "Racing into the Night",
+      "YOASOBI",
+      "Idol",
+      "我推的孩子",
+      "アイドル (Idol)"
+    ],
+    "idol": [
+      "夜に駆ける",
+      "向夜晚奔去",
+      "Racing into the Night",
+      "YOASOBI",
+      "アイドル",
+      "我推的孩子",
+      "アイドル (Idol)"
+    ],
+    "我推的孩子": [
+      "夜に駆ける",
+      "向夜晚奔去",
+      "Racing into the Night",
+      "YOASOBI",
+      "アイドル",
+      "Idol",
+      "アイドル (Idol)"
+    ],
+    "アイドルidol": [
+      "夜に駆ける",
+      "向夜晚奔去",
+      "Racing into the Night",
+      "YOASOBI",
+      "アイドル",
+      "Idol",
+      "我推的孩子"
+    ],
+    "米津玄師": [
+      "Lemon",
+      "檸檬"
+    ],
+    "lemon": [
+      "米津玄師",
+      "檸檬"
+    ],
+    "檸檬": [
+      "米津玄師",
+      "Lemon"
+    ],
+    "打上花火": [
+      "高空煙火",
+      "Fireworks"
+    ],
+    "高空煙火": [
+      "打上花火",
+      "Fireworks"
+    ],
+    "fireworks": [
+      "打上花火",
+      "高空煙火"
+    ],
+    "千本桜": [
+      "千本櫻",
+      "Senbonzakura"
+    ],
+    "千本櫻": [
+      "千本桜",
+      "Senbonzakura"
+    ],
+    "senbonzakura": [
+      "千本桜",
+      "千本櫻"
+    ],
+    "情熱大陸": [
+      "熱情大陸",
+      "Jounetsu Tairiku",
+      "葉加瀬太郎"
+    ],
+    "熱情大陸": [
+      "情熱大陸",
+      "Jounetsu Tairiku",
+      "葉加瀬太郎"
+    ],
+    "jounetsutairiku": [
+      "情熱大陸",
+      "熱情大陸",
+      "葉加瀬太郎"
+    ],
+    "葉加瀬太郎": [
+      "情熱大陸",
+      "熱情大陸",
+      "Jounetsu Tairiku"
+    ],
+    "愛にできることはまだあるかい": [
+      "愛能做的還有什麼",
+      "天氣之子",
+      "Weathering with You"
+    ],
+    "愛能做的還有什麼": [
+      "愛にできることはまだあるかい",
+      "天氣之子",
+      "Weathering with You"
+    ],
+    "天氣之子": [
+      "愛にできることはまだあるかい",
+      "愛能做的還有什麼",
+      "Weathering with You"
+    ],
+    "weatheringwithyou": [
+      "愛にできることはまだあるかい",
+      "愛能做的還有什麼",
+      "天氣之子"
+    ],
+    "前前前世": [
+      "Zenzenzense",
+      "你的名字",
+      "Your Name",
+      "君の名は。",
+      "スパークル",
+      "Sparkle",
+      "火花"
+    ],
+    "zenzenzense": [
+      "前前前世",
+      "你的名字",
+      "Your Name",
+      "君の名は。",
+      "スパークル",
+      "Sparkle",
+      "火花"
+    ],
+    "你的名字": [
+      "前前前世",
+      "Zenzenzense",
+      "Your Name",
+      "君の名は。",
+      "スパークル",
+      "Sparkle",
+      "火花"
+    ],
+    "yourname": [
+      "前前前世",
+      "Zenzenzense",
+      "你的名字",
+      "君の名は。",
+      "スパークル",
+      "Sparkle",
+      "火花"
+    ],
+    "君の名は": [
+      "前前前世",
+      "Zenzenzense",
+      "你的名字",
+      "Your Name",
+      "スパークル",
+      "Sparkle",
+      "火花"
+    ],
+    "スパークル": [
+      "前前前世",
+      "Zenzenzense",
+      "你的名字",
+      "Your Name",
+      "君の名は。",
+      "Sparkle",
+      "火花"
+    ],
+    "sparkle": [
+      "前前前世",
+      "Zenzenzense",
+      "你的名字",
+      "Your Name",
+      "君の名は。",
+      "スパークル",
+      "火花"
+    ],
+    "火花": [
+      "前前前世",
+      "Zenzenzense",
+      "你的名字",
+      "Your Name",
+      "君の名は。",
+      "スパークル",
+      "Sparkle"
+    ],
+    "青と夏": [
+      "青與夏",
+      "Ao to Natsu",
+      "Mrs. GREEN APPLE"
+    ],
+    "青與夏": [
+      "青と夏",
+      "Ao to Natsu",
+      "Mrs. GREEN APPLE"
+    ],
+    "aotonatsu": [
+      "青と夏",
+      "青與夏",
+      "Mrs. GREEN APPLE"
+    ],
+    "mrsgreenapple": [
+      "青と夏",
+      "青與夏",
+      "Ao to Natsu"
+    ],
+    "海の見える街": [
+      "看得見海的街道",
+      "A Town with an Ocean View"
+    ],
+    "看得見海的街道": [
+      "海の見える街",
+      "A Town with an Ocean View"
+    ],
+    "atownwithanoceanview": [
+      "海の見える街",
+      "看得見海的街道"
+    ],
+    "ジャパニーズグラフィティ": [
+      "日本風情畫",
+      "Japanese Graffiti",
+      "ジァパニーズ．グラフィティー"
+    ],
+    "日本風情畫": [
+      "ジャパニーズ・グラフィティ",
+      "Japanese Graffiti",
+      "ジァパニーズ．グラフィティー"
+    ],
+    "japanesegraffiti": [
+      "ジャパニーズ・グラフィティ",
+      "日本風情畫",
+      "ジァパニーズ．グラフィティー"
+    ],
+    "ジァパニーズグラフィティー": [
+      "ジャパニーズ・グラフィティ",
+      "日本風情畫",
+      "Japanese Graffiti"
+    ],
+    "アメリカングラフィティ": [
+      "美國風情畫",
+      "American Graffiti",
+      "アメリカン．グラフィティー"
+    ],
+    "美國風情畫": [
+      "アメリカン・グラフィティ",
+      "American Graffiti",
+      "アメリカン．グラフィティー"
+    ],
+    "americangraffiti": [
+      "アメリカン・グラフィティ",
+      "美國風情畫",
+      "アメリカン．グラフィティー"
+    ],
+    "アメリカングラフィティー": [
+      "アメリカン・グラフィティ",
+      "美國風情畫",
+      "American Graffiti"
+    ],
+    "風紋": [
+      "Fumon",
+      "保科洋",
+      "復興",
+      "Fukkou",
+      "Hiroshi Hoshina"
+    ],
+    "fumon": [
+      "風紋",
+      "保科洋",
+      "復興",
+      "Fukkou",
+      "Hiroshi Hoshina"
+    ],
+    "保科洋": [
+      "風紋",
+      "Fumon",
+      "復興",
+      "Fukkou",
+      "Hiroshi Hoshina"
+    ],
+    "復興": [
+      "風紋",
+      "Fumon",
+      "保科洋",
+      "Fukkou",
+      "Hiroshi Hoshina"
+    ],
+    "fukkou": [
+      "風紋",
+      "Fumon",
+      "保科洋",
+      "復興",
+      "Hiroshi Hoshina"
+    ],
+    "hiroshihoshina": [
+      "風紋",
+      "Fumon",
+      "保科洋",
+      "復興",
+      "Fukkou"
+    ],
+    "七夕": [
+      "Tanabata",
+      "酒井格",
+      "The Seventh Night of July"
+    ],
+    "tanabata": [
+      "七夕",
+      "酒井格",
+      "The Seventh Night of July"
+    ],
+    "酒井格": [
+      "七夕",
+      "Tanabata",
+      "The Seventh Night of July"
+    ],
+    "theseventhnightofjuly": [
+      "七夕",
+      "Tanabata",
+      "酒井格"
+    ],
+    "オリエント急行": [
+      "東方快車",
+      "Orient Express",
+      "Philip Sparke"
+    ],
+    "東方快車": [
+      "オリエント急行",
+      "Orient Express",
+      "Philip Sparke"
+    ],
+    "orientexpress": [
+      "オリエント急行",
+      "東方快車",
+      "Philip Sparke"
+    ],
+    "philipsparke": [
+      "オリエント急行",
+      "東方快車",
+      "Orient Express"
+    ],
+    "アヴェマリア": [
+      "Ave Maria",
+      "聖母頌"
+    ],
+    "avemaria": [
+      "アヴェ・マリア",
+      "聖母頌"
+    ],
+    "聖母頌": [
+      "アヴェ・マリア",
+      "Ave Maria"
+    ],
+    "ボレロ": [
+      "Bolero",
+      "波麗露",
+      "Ravel"
+    ],
+    "bolero": [
+      "ボレロ",
+      "波麗露",
+      "Ravel"
+    ],
+    "波麗露": [
+      "ボレロ",
+      "Bolero",
+      "Ravel"
+    ],
+    "ravel": [
+      "ボレロ",
+      "Bolero",
+      "波麗露"
+    ],
+    "カルメン": [
+      "Carmen",
+      "卡門組曲",
+      "Bizet"
+    ],
+    "carmen": [
+      "カルメン",
+      "卡門組曲",
+      "Bizet"
+    ],
+    "卡門組曲": [
+      "カルメン",
+      "Carmen",
+      "Bizet"
+    ],
+    "bizet": [
+      "カルメン",
+      "Carmen",
+      "卡門組曲"
+    ],
+    "白鳥の湖": [
+      "天鵝湖",
+      "Swan Lake",
+      "Tchaikovsky"
+    ],
+    "天鵝湖": [
+      "白鳥の湖",
+      "Swan Lake",
+      "Tchaikovsky"
+    ],
+    "swanlake": [
+      "白鳥の湖",
+      "天鵝湖",
+      "Tchaikovsky"
+    ],
+    "tchaikovsky": [
+      "白鳥の湖",
+      "天鵝湖",
+      "Swan Lake"
+    ],
+    "くるみ割り人形": [
+      "胡桃鉗",
+      "The Nutcracker"
+    ],
+    "胡桃鉗": [
+      "くるみ割り人形",
+      "The Nutcracker"
+    ],
+    "thenutcracker": [
+      "くるみ割り人形",
+      "胡桃鉗"
+    ],
+    "展覧会の絵": [
+      "展覽會之畫",
+      "Pictures at an Exhibition",
+      "Mussorgsky"
+    ],
+    "展覽會之畫": [
+      "展覧会の絵",
+      "Pictures at an Exhibition",
+      "Mussorgsky"
+    ],
+    "picturesatanexhibition": [
+      "展覧会の絵",
+      "展覽會之畫",
+      "Mussorgsky"
+    ],
+    "mussorgsky": [
+      "展覧会の絵",
+      "展覽會之畫",
+      "Pictures at an Exhibition"
+    ],
+    "威風堂々": [
+      "威風凜凜進行曲",
+      "Pomp and Circumstance",
+      "Elgar"
+    ],
+    "威風凜凜進行曲": [
+      "威風堂々",
+      "Pomp and Circumstance",
+      "Elgar"
+    ],
+    "pompandcircumstance": [
+      "威風堂々",
+      "威風凜凜進行曲",
+      "Elgar"
+    ],
+    "elgar": [
+      "威風堂々",
+      "威風凜凜進行曲",
+      "Pomp and Circumstance"
+    ],
+    "ラデツキー行進曲": [
+      "拉德茨基進行曲",
+      "Radetzky March",
+      "Strauss"
+    ],
+    "拉德茨基進行曲": [
+      "ラデツキー行進曲",
+      "Radetzky March",
+      "Strauss"
+    ],
+    "radetzkymarch": [
+      "ラデツキー行進曲",
+      "拉德茨基進行曲",
+      "Strauss"
+    ],
+    "strauss": [
+      "ラデツキー行進曲",
+      "拉德茨基進行曲",
+      "Radetzky March"
+    ],
+    "カントリーロード": [
+      "鄉村路",
+      "Take Me Home, Country Roads",
+      "心之谷"
+    ],
+    "鄉村路": [
+      "カントリー・ロード",
+      "Take Me Home, Country Roads",
+      "心之谷"
+    ],
+    "takemehomecountryroads": [
+      "カントリー・ロード",
+      "鄉村路",
+      "心之谷"
+    ],
+    "心之谷": [
+      "カントリー・ロード",
+      "鄉村路",
+      "Take Me Home, Country Roads"
+    ],
+    "風になる": [
+      "幻化成風",
+      "Kaze ni Naru",
+      "貓的報恩"
+    ],
+    "幻化成風": [
+      "風になる",
+      "Kaze ni Naru",
+      "貓的報恩"
+    ],
+    "kazeninaru": [
+      "風になる",
+      "幻化成風",
+      "貓的報恩"
+    ],
+    "貓的報恩": [
+      "風になる",
+      "幻化成風",
+      "Kaze ni Naru"
+    ],
+    "世界に一つだけの花": [
+      "世界上唯一的花",
+      "SMAP"
+    ],
+    "世界上唯一的花": [
+      "世界に一つだけの花",
+      "SMAP"
+    ],
+    "smap": [
+      "世界に一つだけの花",
+      "世界上唯一的花"
+    ],
+    "涙そうそう": [
+      "淚光閃閃",
+      "Nada Sou Sou"
+    ],
+    "淚光閃閃": [
+      "涙そうそう",
+      "Nada Sou Sou"
+    ],
+    "nadasousou": [
+      "涙そうそう",
+      "淚光閃閃"
+    ],
+    "ふるさと": [
+      "故鄉",
+      "Furusato"
+    ],
+    "故鄉": [
+      "ふるさと",
+      "Furusato"
+    ],
+    "furusato": [
+      "ふるさと",
+      "故鄉"
+    ],
+    "宇宙戦艦ヤマト": [
+      "宇宙戰艦大和號",
+      "Space Battleship Yamato"
+    ],
+    "宇宙戰艦大和號": [
+      "宇宙戦艦ヤマト",
+      "Space Battleship Yamato"
+    ],
+    "spacebattleshipyamato": [
+      "宇宙戦艦ヤマト",
+      "宇宙戰艦大和號"
+    ],
+    "ドラえもん": [
+      "哆啦A夢",
+      "Doraemon"
+    ],
+    "哆啦a夢": [
+      "ドラえもん",
+      "Doraemon"
+    ],
+    "doraemon": [
+      "ドラえもん",
+      "哆啦A夢"
+    ],
+    "アンパンマン": [
+      "麵包超人",
+      "Anpanman"
+    ],
+    "麵包超人": [
+      "アンパンマン",
+      "Anpanman"
+    ],
+    "anpanman": [
+      "アンパンマン",
+      "麵包超人"
+    ],
+    "魔女の宅急便コレクション": [
+      "魔女宅急便精選",
+      "Kiki Collection"
+    ],
+    "魔女宅急便精選": [
+      "魔女の宅急便コレクション",
+      "Kiki Collection"
+    ],
+    "kikicollection": [
+      "魔女の宅急便コレクション",
+      "魔女宅急便精選"
+    ],
+    "真島俊夫": [
+      "Toshio Mashima"
+    ],
+    "toshiomashima": [
+      "真島俊夫"
+    ],
+    "岩井直溥": [
+      "Naohiro Iwai"
+    ],
+    "naohiroiwai": [
+      "岩井直溥"
+    ],
+    "八木澤教司": [
+      "Satoshi Yagisawa"
+    ],
+    "satoshiyagisawa": [
+      "八木澤教司"
+    ],
+    "天野正道": [
+      "Masamicz Amano"
+    ],
+    "masamiczamano": [
+      "天野正道"
+    ],
+    "星出尚志": [
+      "Takashi Hoshide"
+    ],
+    "takashihoshide": [
+      "星出尚志"
+    ],
+    "山里佐和子": [
+      "Sawako Yamazato"
+    ],
+    "sawakoyamazato": [
+      "山里佐和子"
+    ],
+    "高橋宏樹": [
+      "Hiroki Takahashi"
+    ],
+    "hirokitakahashi": [
+      "高橋宏樹"
+    ],
+    "福田洋介": [
+      "Yosuke Fukuda"
+    ],
+    "yosukefukuda": [
+      "福田洋介"
+    ],
+    "清水大輔": [
+      "Daisuke Shimizu"
+    ],
+    "daisukeshimizu": [
+      "清水大輔"
+    ],
+    "後藤洋": [
+      "Yo Goto"
+    ],
+    "yogoto": [
+      "後藤洋"
+    ],
+    "海上鋼琴師": [
+      "The Legend of 1900"
+    ],
+    "thelegendof1900": [
+      "海上鋼琴師"
+    ],
+    "哈利波特": [
+      "Harry Potter",
+      "ハリー・ポッター"
+    ],
+    "harrypotter": [
+      "哈利波特",
+      "ハリー・ポッター"
+    ],
+    "ハリーポッター": [
+      "哈利波特",
+      "Harry Potter"
+    ],
+    "星際大戰": [
+      "Star Wars",
+      "スター・ウォーズ"
+    ],
+    "starwars": [
+      "星際大戰",
+      "スター・ウォーズ"
+    ],
+    "スターウォーズ": [
+      "星際大戰",
+      "Star Wars"
+    ],
+    "侏羅紀公園": [
+      "Jurassic Park",
+      "ジュラシック・パーク"
+    ],
+    "jurassicpark": [
+      "侏羅紀公園",
+      "ジュラシック・パーク"
+    ],
+    "ジュラシックパーク": [
+      "侏羅紀公園",
+      "Jurassic Park"
+    ],
+    "印第安納瓊斯": [
+      "Indiana Jones"
+    ],
+    "indianajones": [
+      "印第安納瓊斯"
+    ],
+    "超人特攻隊": [
+      "The Incredibles"
+    ],
+    "theincredibles": [
+      "超人特攻隊"
+    ],
+    "瓦力": [
+      "WALL-E"
+    ],
+    "wall-e": [
+      "瓦力"
+    ],
+    "玩具總動員": [
+      "Toy Story",
+      "トイ・ストーリー"
+    ],
+    "toystory": [
+      "玩具總動員",
+      "トイ・ストーリー"
+    ],
+    "トイストーリー": [
+      "玩具總動員",
+      "Toy Story"
+    ],
+    "怪獸電力公司": [
+      "Monsters, Inc."
+    ],
+    "monstersinc": [
+      "怪獸電力公司"
+    ],
+    "可可夜總會": [
+      "Coco"
+    ],
+    "coco": [
+      "可可夜總會"
+    ],
+    "動物方城市": [
+      "Zootopia"
+    ],
+    "zootopia": [
+      "動物方城市"
+    ],
+    "無敵破壞王": [
+      "Wreck-It Ralph"
+    ],
+    "wreck-itralph": [
+      "無敵破壞王"
+    ],
+    "灌籃高手": [
+      "Slam Dunk",
+      "スラムダンク"
+    ],
+    "slamdunk": [
+      "灌籃高手",
+      "スラムダンク"
+    ],
+    "スラムダンク": [
+      "灌籃高手",
+      "Slam Dunk"
+    ],
+    "進擊的巨人": [
+      "Attack on Titan",
+      "進撃の巨人"
+    ],
+    "attackontitan": [
+      "進擊的巨人",
+      "進撃の巨人"
+    ],
+    "進撃の巨人": [
+      "進擊的巨人",
+      "Attack on Titan"
+    ],
+    "航海王": [
+      "海賊王",
+      "One Piece",
+      "ワンピース"
+    ],
+    "海賊王": [
+      "航海王",
+      "One Piece",
+      "ワンピース"
+    ],
+    "onepiece": [
+      "航海王",
+      "海賊王",
+      "ワンピース"
+    ],
+    "ワンピース": [
+      "航海王",
+      "海賊王",
+      "One Piece"
+    ],
+    "七龍珠": [
+      "Dragon Ball",
+      "ドラゴンボール"
+    ],
+    "dragonball": [
+      "七龍珠",
+      "ドラゴンボール"
+    ],
+    "ドラゴンボール": [
+      "七龍珠",
+      "Dragon Ball"
+    ],
+    "精靈寶可夢": [
+      "神奇寶貝",
+      "Pokemon",
+      "ポケモン"
+    ],
+    "神奇寶貝": [
+      "精靈寶可夢",
+      "Pokemon",
+      "ポケモン"
+    ],
+    "pokemon": [
+      "精靈寶可夢",
+      "神奇寶貝",
+      "ポケモン"
+    ],
+    "ポケモン": [
+      "精靈寶可夢",
+      "神奇寶貝",
+      "Pokemon"
+    ],
+    "宮崎駿": [
+      "吉卜力",
+      "Studio Ghibli",
+      "ジブリ"
+    ],
+    "吉卜力": [
+      "宮崎駿",
+      "Studio Ghibli",
+      "ジブリ"
+    ],
+    "studioghibli": [
+      "宮崎駿",
+      "吉卜力",
+      "ジブリ"
+    ],
+    "ジブリ": [
+      "宮崎駿",
+      "吉卜力",
+      "Studio Ghibli"
+    ],
+    "迪士尼": [
+      "Disney",
+      "ディズニー"
+    ],
+    "disney": [
+      "迪士尼",
+      "ディズニー"
+    ],
+    "ディズニー": [
+      "迪士尼",
+      "Disney"
+    ],
+    "memoryfromcats": [
+      "Memory",
+      "from Cats"
+    ],
+    "memory": [
+      "Memory(from Cats)",
+      "from Cats"
+    ],
+    "fromcats": [
+      "Memory(from Cats)",
+      "Memory"
+    ],
+    "themefromschindlerslistvioline": [
+      "Theme from schindler_s list",
+      "Violine"
+    ],
+    "themefromschindlerslist": [
+      "Theme from schindler_s list (Violine)",
+      "Violine"
+    ],
+    "violine": [
+      "Theme from schindler_s list (Violine)",
+      "Theme from schindler_s list"
+    ],
+    "序曲バラの謝肉祭": [
+      "序曲",
+      "バラの謝肉祭"
+    ],
+    "序曲": [
+      "序曲「バラの謝肉祭」",
+      "バラの謝肉祭"
+    ],
+    "バラの謝肉祭": [
+      "序曲「バラの謝肉祭」",
+      "序曲"
+    ],
+    "ワン君だけはonefromachorusline": [
+      "ワン~君だけは",
+      "ONE from \"A chorus line\""
+    ],
+    "ワン君だけは": [
+      "ワン~君だけは( ONE from \"A chorus line\" )",
+      "ONE from \"A chorus line\""
+    ],
+    "onefromachorusline": [
+      "ワン~君だけは( ONE from \"A chorus line\" )",
+      "ワン~君だけは"
+    ],
+    "サクンォンとバンドのためのメモリー": [
+      "サクンォンとバンドのための",
+      "メモリー"
+    ],
+    "サクンォンとバンドのための": [
+      "サクンォンとバンドのための「メモリー」",
+      "メモリー"
+    ],
+    "メモリー": [
+      "サクンォンとバンドのための「メモリー」",
+      "サクンォンとバンドのための"
+    ],
+    "ニュヨクニュヨクnewyorknewyork": [
+      "ニュヨク．ニュヨク",
+      "New York  New York"
+    ],
+    "ニュヨクニュヨク": [
+      "ニュヨク．ニュヨク( New York  New York )",
+      "New York  New York"
+    ],
+    "newyorknewyork": [
+      "ニュヨク．ニュヨク( New York  New York )",
+      "ニュヨク．ニュヨク"
+    ],
+    "篤姬メインテーマ少人數版本": [
+      "篤姬メインテーマ",
+      "少人數版本"
+    ],
+    "篤姬メインテーマ": [
+      "篤姬メインテーマ(少人數版本)",
+      "少人數版本"
+    ],
+    "少人數版本": [
+      "篤姬メインテーマ(少人數版本)",
+      "篤姬メインテーマ"
+    ],
+    "吹奏楽のための風之舞": [
+      "吹奏楽のための",
+      "風之舞"
+    ],
+    "吹奏楽のための": [
+      "吹奏楽のための「風之舞」",
+      "風之舞"
+    ],
+    "風之舞": [
+      "吹奏楽のための「風之舞」",
+      "吹奏楽のための"
+    ],
+    "地底都市カッパドキア-妖精の宿る不思議な岩": [
+      "地底都市 -妖精の宿る不思議な岩",
+      "カッパドキア"
+    ],
+    "地底都市-妖精の宿る不思議な岩": [
+      "地底都市「カッパドキア」-妖精の宿る不思議な岩",
+      "カッパドキア"
+    ],
+    "カッパドキア": [
+      "地底都市「カッパドキア」-妖精の宿る不思議な岩",
+      "地底都市 -妖精の宿る不思議な岩"
+    ],
+    "さくらのうた改訂版": [
+      "さくらのうた",
+      "改訂版"
+    ],
+    "さくらのうた": [
+      "さくらのうた (改訂版)",
+      "改訂版"
+    ],
+    "改訂版": [
+      "さくらのうた (改訂版)",
+      "さくらのうた"
+    ],
+    "アストロラーベastrolabe": [
+      "アストロラーベ",
+      "Astrolabe"
+    ],
+    "アストロラーベ": [
+      "アストロラーベ(Astrolabe)",
+      "Astrolabe"
+    ],
+    "astrolabe": [
+      "アストロラーベ(Astrolabe)",
+      "アストロラーベ"
+    ],
+    "蒼氓愛歌そうぼうあいか三つの異なる表現で": [
+      "蒼氓愛歌  ～三つの異なる表現で～",
+      "そうぼうあいか"
+    ],
+    "蒼氓愛歌三つの異なる表現で": [
+      "蒼氓愛歌（そうぼうあいか） ～三つの異なる表現で～",
+      "そうぼうあいか"
+    ],
+    "そうぼうあいか": [
+      "蒼氓愛歌（そうぼうあいか） ～三つの異なる表現で～",
+      "蒼氓愛歌  ～三つの異なる表現で～"
+    ]
+  }
+}
