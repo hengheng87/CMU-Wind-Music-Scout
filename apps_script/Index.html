@@ -1,0 +1,1144 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>CMU 管樂團譜務智慧搜尋系統 v10.0</title>
+  <style>
+    :root {
+      --bg: #f4f6fb;
+      --surface: #ffffff;
+      --surface-2: #f0f4ff;
+      --border: #dfe5f0;
+      --text: #162033;
+      --muted: #5a6780;
+      --primary: #1f4e8c;
+      --primary-hover: #173d70;
+      --accent: #d97706;
+      --accent-soft: #fef3c7;
+      --ok: #0f766e;
+      --ok-soft: #ccfbf1;
+      --warn: #b45309;
+      --warn-soft: #fef3c7;
+      --danger: #b91c1c;
+      --danger-soft: #fee2e2;
+      --school: #4338ca;
+      --school-soft: #e0e7ff;
+      --shadow: 0 6px 24px rgba(15, 23, 42, 0.06);
+      --radius: 14px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0c1220;
+      --surface: #141c2f;
+      --surface-2: #1c2640;
+      --border: #2a3654;
+      --text: #e8eefb;
+      --muted: #98a8c7;
+      --primary: #4f8de8;
+      --primary-hover: #6aa1f0;
+      --accent: #f59e0b;
+      --accent-soft: rgba(245, 158, 11, 0.18);
+      --ok: #2dd4bf;
+      --ok-soft: rgba(45, 212, 191, 0.16);
+      --warn: #fbbf24;
+      --warn-soft: rgba(251, 191, 36, 0.18);
+      --danger: #f87171;
+      --danger-soft: rgba(248, 113, 113, 0.18);
+      --school: #818cf8;
+      --school-soft: rgba(129, 140, 248, 0.18);
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 16px 14px 48px;
+    }
+
+    /* Header */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--primary), #0e7490);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 21px;
+      flex-shrink: 0;
+      box-shadow: var(--shadow);
+    }
+    .brand h1 {
+      font-size: 18px;
+      margin: 0;
+      letter-spacing: -0.01em;
+    }
+    .brand p {
+      font-size: 12px;
+      margin: 0;
+      color: var(--muted);
+    }
+    .icon-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 13px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+    .icon-btn:hover { background: var(--surface-2); }
+
+    /* Banners */
+    .banner {
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 13px;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      border: 1px solid transparent;
+    }
+    .banner-demo {
+      background: var(--school-soft);
+      color: var(--school);
+      border-color: rgba(99, 102, 241, 0.25);
+    }
+    .banner-warn {
+      background: var(--warn-soft);
+      color: var(--warn);
+      border-color: rgba(245, 158, 11, 0.3);
+    }
+    .banner-dev {
+      background: var(--danger-soft);
+      color: var(--danger);
+      border-color: rgba(239, 68, 68, 0.3);
+    }
+
+    /* Card */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+
+    /* Tabs */
+    .tabs {
+      display: inline-flex;
+      background: var(--bg);
+      border-radius: 10px;
+      padding: 4px;
+      margin-bottom: 14px;
+      border: 1px solid var(--border);
+    }
+    .tab-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 7px 14px;
+      font-size: 14px;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .tab-btn.active {
+      background: var(--surface);
+      color: var(--primary);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+
+    /* Inputs */
+    .search-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    input[type="text"], textarea {
+      width: 100%;
+      flex: 1;
+      min-width: 200px;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--bg);
+      color: var(--text);
+      font-size: 15px;
+      font-family: inherit;
+      outline: none;
+    }
+    input[type="text"]:focus, textarea:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(31, 78, 140, 0.15);
+    }
+    textarea {
+      min-height: 118px;
+      resize: vertical;
+    }
+    .btn {
+      border: 0;
+      border-radius: 10px;
+      padding: 11px 18px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background 0.15s ease, transform 0.05s ease;
+      white-space: nowrap;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-primary:disabled { opacity: 0.6; cursor: not-allowed; }
+    .btn-ghost {
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-ghost:hover { background: var(--surface-2); }
+
+    /* Options */
+    .options-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      margin-top: 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      cursor: pointer;
+      user-select: none;
+      color: var(--text);
+      font-weight: 500;
+    }
+    .toggle input {
+      width: 16px;
+      height: 16px;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+
+    /* Quick chips */
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 10px;
+      align-items: center;
+    }
+    .chip-label { font-size: 12px; color: var(--muted); }
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .chip:hover { border-color: var(--primary); color: var(--primary); }
+
+    /* Summary bar */
+    .summary-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .pill-ok { background: var(--ok-soft); color: var(--ok); }
+    .pill-school { background: var(--school-soft); color: var(--school); }
+    .pill-danger { background: var(--danger-soft); color: var(--danger); }
+    .pill-warn { background: var(--warn-soft); color: var(--warn); }
+    .pill-neutral { background: var(--surface-2); color: var(--muted); }
+
+    /* Piece Group Card */
+    .result-block {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 15px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow);
+    }
+    .result-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .result-title {
+      font-size: 16px;
+      font-weight: 700;
+      margin: 0;
+    }
+    .alias-line {
+      font-size: 12px;
+      color: var(--muted);
+      margin: 0 0 10px;
+    }
+
+    .piece-card {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      margin-top: 10px;
+      background: var(--bg);
+    }
+    .piece-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .piece-name {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-weight: 700;
+      font-size: 15px;
+    }
+    .code-badge {
+      background: var(--primary);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      letter-spacing: 0.03em;
+    }
+    .piece-path {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 10px;
+      word-break: break-all;
+    }
+
+    /* Individual file buttons (Fixes v9.0 single-link bug!) */
+    .file-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      gap: 8px;
+    }
+    .file-btn {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 11px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      transition: border-color 0.12s ease, transform 0.08s ease;
+      word-break: break-word;
+    }
+    .file-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      transform: translateY(-1px);
+    }
+    .file-btn.is-score {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--warn);
+      grid-column: 1 / -1;
+    }
+    .file-btn.disabled-link {
+      opacity: 0.65;
+      pointer-events: none;
+    }
+    .file-icon { flex-shrink: 0; font-size: 15px; }
+
+    /* School Matches */
+    .school-section {
+      margin-top: 12px;
+      border-top: 1px dashed var(--border);
+      padding-top: 10px;
+    }
+    .school-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--school);
+      margin: 0 0 8px;
+    }
+    .school-card {
+      border: 1px solid rgba(99, 102, 241, 0.25);
+      background: var(--school-soft);
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-bottom: 8px;
+    }
+    .school-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--text);
+    }
+    .school-snippet {
+      font-size: 12px;
+      color: var(--muted);
+      margin: 4px 0 8px;
+      word-break: break-word;
+    }
+    .school-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--school);
+      text-decoration: none;
+      background: var(--surface);
+      padding: 5px 10px;
+      border-radius: 8px;
+      border: 1px solid rgba(99, 102, 241, 0.35);
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 22px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #111827;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+      z-index: 999;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    }
+    .toast.show { opacity: 1; }
+
+    .loading {
+      text-align: center;
+      padding: 28px 16px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .hidden { display: none !important; }
+
+    @media (max-width: 560px) {
+      .container { padding: 12px 10px 40px; }
+      .brand h1 { font-size: 16px; }
+      .file-grid { grid-template-columns: 1fr; }
+      .btn { flex: 1; }
+    }
+  </style>
+</head>
+<body data-gas-demo="<?!= (typeof INITIAL_DEMO_MODE !== 'undefined' && INITIAL_DEMO_MODE) ? 'true' : 'false' ?>">
+  <div class="container">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-icon">🎺</div>
+        <div>
+          <h1>CMU 管樂團譜務智慧搜尋</h1>
+          <p id="statusSubtitle">v10.0 · 載入系統狀態中...</p>
+        </div>
+      </div>
+      <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="切換深淺色模式">🌙 深色</button>
+    </header>
+
+    <div id="devBanner" class="banner banner-dev hidden">
+      <span>⚠️</span>
+      <span>偵測到目前使用 <b>/dev</b> 測試網址，請勿直接分享給團員；正式使用請部署後分享 <b>/exec</b> 網址。</span>
+    </div>
+
+    <div id="demoBanner" class="banner banner-demo hidden">
+      <span>🧪</span>
+      <span><b>離線預覽模式（脫敏範例資料）</b>：目前未連線 Google Apps Script 後端，以下示範真實資料夾命名（<code>A01-</code> / <code>[JP51-アイドル]</code>）、總譜置頂、缺總譜警示、多連結按鈕與外校譜單借譜流程。</span>
+    </div>
+
+    <div id="unindexedBanner" class="banner banner-warn hidden">
+      <span>⚠️</span>
+      <span id="unindexedBannerText"></span>
+    </div>
+
+    <section class="card">
+      <div class="tabs" role="tablist">
+        <button type="button" class="tab-btn active" id="tabSingle" role="tab" aria-selected="true">單首搜尋</button>
+        <button type="button" class="tab-btn" id="tabBatch" role="tab" aria-selected="false">批量搜尋</button>
+      </div>
+
+      <div id="singlePanel">
+        <div class="search-row">
+          <input type="text" id="singleQuery" placeholder="輸入中/英/日曲名或曲號（例：Beyond The Horizon、來自莫道克的最後一封信、A15）" autocomplete="off" />
+          <button type="button" class="btn btn-primary" id="singleSearchBtn">🔍 搜尋</button>
+          <button type="button" class="btn btn-ghost" id="clearBtn">清除</button>
+        </div>
+        <div class="chips" id="demoChips">
+          <span class="chip-label">快速測試：</span>
+          <button type="button" class="chip" data-q="Beyond The Horizon">Beyond The Horizon（重複曲號）</button>
+          <button type="button" class="chip" data-q="來自莫道克的最後一封信">來自莫道克（日中別名）</button>
+          <button type="button" class="chip" data-q="アイドル">アイドル（NFKC/JP51）</button>
+          <button type="button" class="chip" data-q="A Christmas Festival">A Christmas Festival（.icloud缺檔）</button>
+          <button type="button" class="chip" data-q="El Camino Real">El Camino Real（需外借）</button>
+          <button type="button" class="chip" data-q="clarinet concerto">clarinet concerto（防誤配）</button>
+        </div>
+      </div>
+
+      <div id="batchPanel" class="hidden">
+        <textarea id="batchQuery" placeholder="每行輸入一首曲名，例如：&#10;Beyond The Horizon&#10;マードックからの最後の手紙&#10;El Camino Real&#10;A Christmas Festival"></textarea>
+        <div class="search-row" style="margin-top:8px;">
+          <button type="button" class="btn btn-primary" id="batchSearchBtn">📋 執行批量搜尋</button>
+          <button type="button" class="btn btn-ghost" id="batchDemoFillBtn">填入範例清單</button>
+          <button type="button" class="btn btn-ghost" id="batchClearBtn">清空</button>
+        </div>
+      </div>
+
+      <div class="options-row">
+        <label class="toggle">
+          <input type="checkbox" id="optUseAI" checked />
+          <span>✨ 啟用 AI 多語別名（中／英／日自動對譯）</span>
+        </label>
+        <label class="toggle">
+          <input type="checkbox" id="optIncludeSchools" />
+          <span>🏫 同時查詢外校譜單（預設僅查無本團譜時才查）</span>
+        </label>
+      </div>
+    </section>
+
+    <div id="resultsToolbar" class="summary-bar hidden">
+      <div class="meta-pills" id="summaryPills"></div>
+      <button type="button" class="btn btn-ghost" id="copyBorrowListBtn">📋 一鍵複製借譜／盤點清單</button>
+    </div>
+
+    <main id="resultsContainer"></main>
+
+    <footer class="footer">
+      CMU 管樂團譜務智慧搜尋系統 v10.0 · Drive 唯讀安全架構 · 預設模型 <code>gemini-2.5-flash</code><br />
+      若於 LINE 內建瀏覽器開啟異常，請改用 Chrome / Safari 外部瀏覽器開啟。
+    </footer>
+  </div>
+
+  <div class="toast" id="toast">已複製到剪貼簿</div>
+
+  <script>
+    // GAS template injection via data attribute (so opening Index.html locally has ZERO JS syntax errors!)
+    var SERVER_DEMO_FLAG = document.body.getAttribute('data-gas-demo') === 'true';
+    var HAS_GAS = (typeof google !== 'undefined' && google.script && google.script.run);
+    var IS_DEMO = !HAS_GAS || SERVER_DEMO_FLAG === true || window.location.search.indexOf('demo=1') !== -1;
+
+    var lastRenderedItems = [];
+    var currentMode = 'single';
+
+    // === 脫敏離線示範資料（依真實管樂譜櫃結構脫敏產生，絕不含真實私人連結或金鑰） ===
+    var DEMO_LIBRARY = [
+      { fileName: 'Beyond the Horizon-總譜.pdf', url: 'https://example.invalid/cmu-demo/b03-score', folderName: 'B03-Beyond The Horizon', relativePath: '管樂譜櫃 / 02-B / B03-Beyond The Horizon', folderId: 'demo-b03', mimeType: 'application/pdf' },
+      { fileName: 'Beyond the Horizon-分譜.pdf', url: 'https://example.invalid/cmu-demo/b03-parts', folderName: 'B03-Beyond The Horizon', relativePath: '管樂譜櫃 / 02-B / B03-Beyond The Horizon', folderId: 'demo-b03', mimeType: 'application/pdf' },
+      { fileName: 'Beyond the Horizon-譜況.txt', url: 'https://example.invalid/cmu-demo/b03-note', folderName: 'B03-Beyond The Horizon', relativePath: '管樂譜櫃 / 02-B / B03-Beyond The Horizon', folderId: 'demo-b03', mimeType: 'text/plain' },
+      { fileName: 'Beyond The Horizon-總譜.pdf', url: 'https://example.invalid/cmu-demo/b04-score', folderName: 'B04-Beyond The Horizon', relativePath: '管樂譜櫃 / 02-B / B04-Beyond The Horizon', folderId: 'demo-b04', mimeType: 'application/pdf' },
+      { fileName: 'Beyond The Horizon-分譜.pdf', url: 'https://example.invalid/cmu-demo/b04-parts', folderName: 'B04-Beyond The Horizon', relativePath: '管樂譜櫃 / 02-B / B04-Beyond The Horizon', folderId: 'demo-b04', mimeType: 'application/pdf' },
+      { fileName: 'Score.pdf', url: 'https://example.invalid/cmu-demo/jp51-score', folderName: '[JP51-アイドル]', relativePath: '管樂譜櫃 / JPOP / [JP51-アイドル]', folderId: 'demo-jp51', mimeType: 'application/pdf' },
+      { fileName: 'Idol - Flute 1.pdf', url: 'https://example.invalid/cmu-demo/jp51-fl1', folderName: '[JP51-アイドル]', relativePath: '管樂譜櫃 / JPOP / [JP51-アイドル]', folderId: 'demo-jp51', mimeType: 'application/pdf' },
+      { fileName: 'Idol - Clarinet 1.pdf', url: 'https://example.invalid/cmu-demo/jp51-cl1', folderName: '[JP51-アイドル]', relativePath: '管樂譜櫃 / JPOP / [JP51-アイドル]', folderId: 'demo-jp51', mimeType: 'application/pdf' },
+      { fileName: 'Idol - Clarinet 3.pdf', url: 'https://example.invalid/cmu-demo/jp51-cl3', folderName: '[JP51-アイドル]', relativePath: '管樂譜櫃 / JPOP / [JP51-アイドル]', folderId: 'demo-jp51', mimeType: 'application/pdf' },
+      { fileName: 'Idol - Alto Sax 1.pdf', url: 'https://example.invalid/cmu-demo/jp51-as1', folderName: '[JP51-アイドル]', relativePath: '管樂譜櫃 / JPOP / [JP51-アイドル]', folderId: 'demo-jp51', mimeType: 'application/pdf' },
+      { fileName: 'Armenian Dance Part I-總譜2.pdf', url: 'https://example.invalid/cmu-demo/a15-score', folderName: 'A15-Armenian Dances Part I', relativePath: '管樂譜櫃 / 01-A / A15-Armenian Dances Part I', folderId: 'demo-a15', mimeType: 'application/pdf' },
+      { fileName: 'Armenian Dance Part I-分譜.pdf', url: 'https://example.invalid/cmu-demo/a15-parts', folderName: 'A15-Armenian Dances Part I', relativePath: '管樂譜櫃 / 01-A / A15-Armenian Dances Part I', folderId: 'demo-a15', mimeType: 'application/pdf' },
+      { fileName: '來自莫道克的最後一封信-分譜.pdf', url: 'https://example.invalid/cmu-demo/m08-parts', folderName: 'M08-來自莫道克的最後一封信', relativePath: '管樂譜櫃 / 13-M / M08-來自莫道克的最後一封信', folderId: 'demo-m08', mimeType: 'application/pdf' },
+      { fileName: '來自莫道克的最後一封信-譜況.txt', url: 'https://example.invalid/cmu-demo/m08-note', folderName: 'M08-來自莫道克的最後一封信', relativePath: '管樂譜櫃 / 13-M / M08-來自莫道克的最後一封信', folderId: 'demo-m08', mimeType: 'text/plain' },
+      { fileName: '.A Christmas Festival-總譜.pdf.icloud', url: '', folderName: 'A01-A Christmas Festival', relativePath: '管樂譜櫃 / 01-A / A01-A Christmas Festival', folderId: 'demo-a01', mimeType: 'application/octet-stream' },
+      { fileName: 'A Christmas Festival-譜況.txt', url: 'https://example.invalid/cmu-demo/a01-note', folderName: 'A01-A Christmas Festival', relativePath: '管樂譜櫃 / 01-A / A01-A Christmas Festival', folderId: 'demo-a01', mimeType: 'text/plain' }
+    ];
+
+    var DEMO_SCHOOLS = [
+      { schoolName: '範例大學管樂團 [2025譜單]', tabName: '2025譜單', content: 'El Camino Real | Alfred Reed | 完整含總譜\nBeyond The Horizon | Rossano Galante | 缺 Cl.3\nArmenian Dances Part I | Alfred Reed | 完整', url: 'https://example.invalid/cmu-demo/school-a' },
+      { schoolName: '示範醫學大學管樂社', tabName: '館藏總表', content: '來自莫道克的最後一封信 | 樽屋雅徳 | 僅分譜\nEl Camino Real | Alfred Reed | 總譜+分譜', url: 'https://example.invalid/cmu-demo/school-b' }
+    ];
+
+    var DEMO_ALIASES = [
+      { titles: ['來自莫道克的最後一封信', 'マードックからの最後の手紙', 'The Last Letter from Murdoch'], composer: '樽屋雅徳' },
+      { titles: ['アイドル', 'Idol', '偶像'], composer: 'Ayase' },
+      { titles: ['El Camino Real', '王者之道'], composer: 'Alfred Reed' },
+      { titles: ['Armenian Dances', 'Armenian Dances Part I', 'Armenian Dance Part I', '亞美尼亞舞曲'], composer: 'Alfred Reed' }
+    ];
+
+    // === Helpers ===
+    function escapeHtml(str) {
+      return String(str == null ? '' : str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function safeUrl(url) {
+      var s = String(url || '').trim();
+      return /^https?:\/\/\S+/i.test(s) ? s : '';
+    }
+
+    function normText(s) {
+      return String(s || '').normalize('NFKC').toLowerCase()
+        .replace(/[\u2010-\u2015\u2212\uFF0D]/g, '-')
+        .replace(/[\u2018\u2019\u2032\uFF07]/g, "'")
+        .replace(/\s+/g, ' ').trim();
+    }
+
+    function showToast(msg) {
+      var t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      setTimeout(function () { t.classList.remove('show'); }, 2200);
+    }
+
+    // === Offline Demo Search Engine (mirrors SearchEngine.gs rules) ===
+    function demoIsScore(name) {
+      var n = normText(name);
+      return /(總譜|全譜|指揮譜|スコア)/.test(n) || /(^|[\s\-_])score($|[\s\-_.0-9])/.test(n);
+    }
+
+    function demoParseCode(folder) {
+      var n = String(folder || '').normalize('NFKC').trim();
+      var m1 = n.match(/^\[([A-Za-z]{1,6}\d{1,4})\s*[-_]/);
+      if (m1) return m1[1].toUpperCase();
+      var m2 = n.match(/^([A-Za-z]{1,4}\d{2,4})[-_]/);
+      if (m2) return m2[1].toUpperCase();
+      var m3 = n.match(/^\[([^\]]{1,12})\]/);
+      return m3 ? m3[1] : '';
+    }
+
+    function demoSearch(query, opts) {
+      var q = String(query || '').trim();
+      if (!q) {
+        return { query: '', status: 'empty', statusLabel: '請輸入曲名', aliases: [], composer: '', pieces: [], schoolMatches: [], aiSource: 'disabled', unindexedWarningCount: 3 };
+      }
+      var nq = normText(q);
+      var titles = [q];
+      var composer = '';
+      if (opts.useAI) {
+        DEMO_ALIASES.forEach(function (entry) {
+          var hit = entry.titles.some(function (t) {
+            var nt = normText(t);
+            return nt === nq || (nq.length >= 3 && nt.indexOf(nq) !== -1) || (nt.length >= 3 && nq.indexOf(nt) !== -1);
+          });
+          if (hit) {
+            entry.titles.forEach(function (t) { if (titles.indexOf(t) === -1) titles.push(t); });
+            composer = entry.composer;
+          }
+        });
+      }
+
+      var groups = {};
+      var allFiles = {};
+      DEMO_LIBRARY.forEach(function (r) {
+        if (/\.icloud$/i.test(r.fileName) || r.fileName === '.DS_Store') return;
+        if (!allFiles[r.folderId]) allFiles[r.folderId] = [];
+        allFiles[r.folderId].push(r);
+
+        var folderNorm = normText(r.folderName);
+        var coreFile = normText(r.fileName.replace(/\.[^.]+$/, '')).replace(/\s*-\s*(flute|clarinet|alto sax)\s*\d*$/i, '').trim();
+        var best = 0;
+        titles.forEach(function (t) {
+          var nt = normText(t);
+          if (!nt) return;
+          var sc = 0;
+          if (folderNorm.indexOf(nt) !== -1) sc += 50;
+          else if (coreFile.indexOf(nt) !== -1 && !/^(clarinet|flute|score)$/i.test(nt)) sc += 50;
+          if (folderNorm.indexOf(nt) !== -1) sc += 20;
+          if (demoParseCode(r.folderName).toLowerCase() === nt) sc = Math.max(sc, 90);
+          if (sc > best) best = sc;
+        });
+        if (best > 40) {
+          if (!groups[r.folderId]) {
+            groups[r.folderId] = {
+              catalogCode: demoParseCode(r.folderName),
+              folderName: r.folderName,
+              relativePath: r.relativePath,
+              score: best,
+              key: r.folderId
+            };
+          }
+        }
+      });
+
+      var pieces = Object.keys(groups).map(function (k) {
+        var g = groups[k];
+        var files = (allFiles[k] || []).map(function (f) {
+          return { name: f.fileName, url: f.url, isScore: demoIsScore(f.fileName), mimeType: f.mimeType };
+        }).sort(function (a, b) {
+          if (a.isScore !== b.isScore) return a.isScore ? -1 : 1;
+          var an = /譜況\.txt$/i.test(a.name), bn = /譜況\.txt$/i.test(b.name);
+          if (an !== bn) return an ? 1 : -1;
+          return a.name.localeCompare(b.name);
+        });
+        return {
+          catalogCode: g.catalogCode,
+          folderName: g.folderName,
+          relativePath: g.relativePath,
+          score: g.score,
+          hasScore: files.some(function (f) { return f.isScore; }),
+          totalFiles: files.length,
+          truncatedCount: 0,
+          files: files
+        };
+      });
+
+      var shouldSchools = opts.includeSchools || pieces.length === 0;
+      var schoolMatches = [];
+      if (shouldSchools) {
+        DEMO_SCHOOLS.forEach(function (s) {
+          var nc = normText(s.content);
+          var hit = titles.find(function (t) { return normText(t).length >= 2 && nc.indexOf(normText(t)) !== -1; });
+          if (hit) {
+            var line = s.content.split('\n').find(function (l) { return normText(l).indexOf(normText(hit)) !== -1; }) || '';
+            schoolMatches.push({ schoolName: s.schoolName, tabName: s.tabName, snippet: line, url: s.url });
+          }
+        });
+      }
+
+      var status = pieces.length > 0 ? 'found' : (schoolMatches.length > 0 ? 'school_found' : 'not_found');
+      var statusLabel = status === 'found' ? '本團擁有' : (status === 'school_found' ? '需外借' : '無結果');
+      return {
+        query: q,
+        status: status,
+        statusLabel: statusLabel,
+        aiUsed: opts.useAI,
+        aiSource: opts.useAI ? 'fallback' : 'disabled',
+        aiModel: 'gemini-2.5-flash',
+        aiWarning: opts.useAI ? '離線示範模式：使用內建小字典模擬別名展開。' : '',
+        aliases: titles,
+        composer: composer,
+        pieces: pieces,
+        schoolMatches: schoolMatches,
+        unindexedWarningCount: 3,
+        searchedSchools: shouldSchools,
+        elapsedMs: 4
+      };
+    }
+
+    // === Rendering ===
+    function statusPillHtml(status, label) {
+      if (status === 'found') return '<span class="pill pill-ok">✅ ' + escapeHtml(label) + '</span>';
+      if (status === 'school_found') return '<span class="pill pill-school">🏫 ' + escapeHtml(label) + '</span>';
+      return '<span class="pill pill-danger">❌ ' + escapeHtml(label) + '</span>';
+    }
+
+    function renderResultCard(res) {
+      var html = '<article class="result-block">';
+      html += '<div class="result-head">';
+      html += '<h2 class="result-title">' + escapeHtml(res.query || '（空白查詢）') + (res.composer ? ' <span style="font-weight:400;font-size:13px;color:var(--muted);">· ' + escapeHtml(res.composer) + '</span>' : '') + '</h2>';
+      html += '<div class="meta-pills">' + statusPillHtml(res.status, res.statusLabel);
+      if (res.elapsedMs != null) {
+        html += '<span class="pill pill-neutral">' + res.elapsedMs + ' ms</span>';
+      }
+      html += '</div></div>';
+
+      if (res.aliases && res.aliases.length > 1) {
+        html += '<p class="alias-line">別名展開：' + res.aliases.map(escapeHtml).join(' ／ ') + '</p>';
+      }
+      if (res.aiWarning) {
+        html += '<p class="alias-line" style="color:var(--warn);">ℹ️ ' + escapeHtml(res.aiWarning) + '</p>';
+      }
+
+      if (res.pieces && res.pieces.length > 0) {
+        res.pieces.forEach(function (p) {
+          html += '<div class="piece-card">';
+          html += '<div class="piece-header">';
+          html += '<div class="piece-name">';
+          if (p.catalogCode) {
+            html += '<span class="code-badge">' + escapeHtml(p.catalogCode) + '</span>';
+          }
+          html += '<span>' + escapeHtml(p.folderName) + '</span>';
+          if (!p.hasPlayablePdf && p.hasPlayablePdf !== undefined) {
+            html += '<span class="pill pill-danger">⚠️ 無實體 PDF（僅紀錄檔）</span>';
+          } else if (!p.hasScore) {
+            html += '<span class="pill pill-warn">⚠️ 缺總譜</span>';
+          }
+          html += '</div>';
+          html += '<span class="pill pill-neutral">' + p.totalFiles + ' 檔</span>';
+          html += '</div>';
+
+          html += '<div class="piece-path">📁 ' + escapeHtml(p.relativePath || p.folderName) + '</div>';
+
+          html += '<div class="file-grid">';
+          (p.files || []).forEach(function (f) {
+            var u = safeUrl(f.url);
+            var cls = 'file-btn' + (f.isScore ? ' is-score' : '') + (u ? '' : ' disabled-link');
+            var icon = f.isScore ? '⭐' : (/譜況\.txt$/i.test(f.name) ? '📝' : '📄');
+            var label = (f.isScore ? '總譜｜' : '') + f.name;
+            if (u) {
+              html += '<a class="' + cls + '" href="' + escapeHtml(u) + '" target="_blank" rel="noopener noreferrer">';
+              html += '<span class="file-icon">' + icon + '</span><span>' + escapeHtml(label) + '</span></a>';
+            } else {
+              html += '<div class="' + cls + '"><span class="file-icon">' + icon + '</span><span>' + escapeHtml(label) + '</span></div>';
+            }
+          });
+          html += '</div>';
+
+          if (p.truncatedCount > 0) {
+            html += '<p class="alias-line" style="margin-top:8px;margin-bottom:0;">…其餘 ' + p.truncatedCount + ' 個檔案請至 Google Drive 原資料夾查看。</p>';
+          }
+          html += '</div>';
+        });
+      }
+
+      if (res.schoolMatches && res.schoolMatches.length > 0) {
+        html += '<div class="school-section">';
+        html += '<p class="school-title">🏫 外校譜單符合項目（' + res.schoolMatches.length + ' 筆）</p>';
+        res.schoolMatches.forEach(function (sm) {
+          var su = safeUrl(sm.url);
+          html += '<div class="school-card">';
+          html += '<div class="school-card-head"><span>' + escapeHtml(sm.schoolName) + '</span>';
+          if (sm.tabName) html += '<span class="pill pill-neutral">' + escapeHtml(sm.tabName) + '</span>';
+          html += '</div>';
+          if (sm.snippet) html += '<p class="school-snippet">' + escapeHtml(sm.snippet) + '</p>';
+          if (su) html += '<a class="school-link" href="' + escapeHtml(su) + '" target="_blank" rel="noopener noreferrer">開啟外校譜單 ↗</a>';
+          html += '</div>';
+        });
+        html += '</div>';
+      }
+
+      if (res.status === 'not_found') {
+        html += '<p style="font-size:14px;color:var(--muted);margin:6px 0 0;">本團譜櫃與已索引的外校譜單中皆查無符合曲目。';
+        if (res.query.toLowerCase().indexOf('christmas festival') !== -1 && IS_DEMO) {
+          html += '<br /><span style="color:var(--warn);">⚠️ 此曲目僅偵測到 <code>.icloud</code> 幽靈佔位檔（無實體 PDF），已於異常報表提醒補上傳！</span>';
+        }
+        html += '</p>';
+      }
+
+      html += '</article>';
+      return html;
+    }
+
+    function renderResults(items, summary) {
+      lastRenderedItems = items || [];
+      var toolbar = document.getElementById('resultsToolbar');
+      var pills = document.getElementById('summaryPills');
+      var container = document.getElementById('resultsContainer');
+
+      if (!lastRenderedItems.length) {
+        toolbar.classList.add('hidden');
+        container.innerHTML = '';
+        return;
+      }
+
+      var owned = summary ? summary.owned : lastRenderedItems.filter(function (x) { return x.status === 'found'; }).length;
+      var school = summary ? summary.schoolOnly : lastRenderedItems.filter(function (x) { return x.status === 'school_found'; }).length;
+      var none = summary ? summary.notFound : lastRenderedItems.filter(function (x) { return x.status === 'not_found'; }).length;
+
+      pills.innerHTML =
+        '<span class="pill pill-neutral">共 ' + lastRenderedItems.length + ' 首</span>' +
+        '<span class="pill pill-ok">本團擁有 ' + owned + '</span>' +
+        '<span class="pill pill-school">需外借 ' + school + '</span>' +
+        '<span class="pill pill-danger">無結果 ' + none + '</span>';
+
+      toolbar.classList.remove('hidden');
+      container.innerHTML = lastRenderedItems.map(renderResultCard).join('');
+
+      var maxWarn = Math.max.apply(null, lastRenderedItems.map(function (x) { return x.unindexedWarningCount || 0; }));
+      if (maxWarn > 0) {
+        document.getElementById('unindexedBannerText').innerHTML =
+          '偵測到 <b>' + maxWarn + '</b> 筆未轉檔檔案（如外校 <code>.xlsx</code>/<code>.pdf</code>）、缺總譜或 <code>.icloud</code> 佔位檔，請譜務至試算表 <code>_DB_Unindexed_Report</code> 分頁確認。';
+        document.getElementById('unindexedBanner').classList.remove('hidden');
+      }
+    }
+
+    function buildBorrowClipboardText() {
+      var lines = ['【CMU 管樂團譜務盤點／借譜清單】'];
+      var needBorrow = [];
+      var missingScore = [];
+      var owned = [];
+
+      lastRenderedItems.forEach(function (res) {
+        if (res.status === 'found') {
+          var labels = (res.pieces || []).map(function (p) {
+            var tag = p.folderName + (p.hasScore ? '' : '（⚠️缺總譜）');
+            if (!p.hasScore) missingScore.push('• ' + p.folderName);
+            return tag;
+          });
+          owned.push('• ' + res.query + ' → ' + labels.join('、'));
+        } else if (res.status === 'school_found') {
+          var sList = (res.schoolMatches || []).map(function (sm) {
+            return sm.schoolName + (sm.url ? ' (' + sm.url + ')' : '');
+          }).join('；');
+          needBorrow.push('• ' + res.query + '｜可洽外校：' + sList);
+        } else if (res.status === 'not_found') {
+          needBorrow.push('• ' + res.query + '｜查無本團與外校紀錄（需另詢）');
+        }
+      });
+
+      if (needBorrow.length) {
+        lines.push('', '🏫 需外借／待確認：');
+        lines = lines.concat(needBorrow);
+      }
+      if (missingScore.length) {
+        lines.push('', '⚠️ 本團已有但缺總譜：');
+        lines = lines.concat(missingScore);
+      }
+      if (owned.length) {
+        lines.push('', '✅ 本團擁有：');
+        lines = lines.concat(owned);
+      }
+      return lines.join('\n');
+    }
+
+    // === Actions ===
+    function getOptions() {
+      return {
+        useAI: document.getElementById('optUseAI').checked,
+        includeSchools: document.getElementById('optIncludeSchools').checked
+      };
+    }
+
+    function runSingleSearch() {
+      var q = document.getElementById('singleQuery').value.trim();
+      var container = document.getElementById('resultsContainer');
+      if (!q) {
+        showToast('請先輸入曲名或曲號');
+        return;
+      }
+      container.innerHTML = '<div class="loading">🔍 正在搜尋譜櫃與別名...</div>';
+      var btn = document.getElementById('singleSearchBtn');
+      btn.disabled = true;
+
+      if (IS_DEMO) {
+        setTimeout(function () {
+          renderResults([demoSearch(q, getOptions())]);
+          btn.disabled = false;
+        }, 120);
+        return;
+      }
+
+      google.script.run
+        .withSuccessHandler(function (res) {
+          renderResults([res]);
+          btn.disabled = false;
+        })
+        .withFailureHandler(function (err) {
+          container.innerHTML = '<div class="banner banner-dev">搜尋失敗：' + escapeHtml(err && err.message ? err.message : err) + '</div>';
+          btn.disabled = false;
+        })
+        .searchForWeb(q, getOptions());
+    }
+
+    function runBatchSearch() {
+      var text = document.getElementById('batchQuery').value.trim();
+      var container = document.getElementById('resultsContainer');
+      if (!text) {
+        showToast('請輸入至少一首曲名（每行一首）');
+        return;
+      }
+      container.innerHTML = '<div class="loading">📋 正在批量搜尋曲目...</div>';
+      var btn = document.getElementById('batchSearchBtn');
+      btn.disabled = true;
+
+      if (IS_DEMO) {
+        setTimeout(function () {
+          var lines = text.split(/\r?\n/).map(function (s) { return s.trim(); }).filter(Boolean);
+          var opts = getOptions();
+          var items = lines.map(function (l) { return demoSearch(l, opts); });
+          var summary = {
+            total: items.length,
+            owned: items.filter(function (x) { return x.status === 'found'; }).length,
+            schoolOnly: items.filter(function (x) { return x.status === 'school_found'; }).length,
+            notFound: items.filter(function (x) { return x.status === 'not_found'; }).length
+          };
+          renderResults(items, summary);
+          btn.disabled = false;
+        }, 160);
+        return;
+      }
+
+      google.script.run
+        .withSuccessHandler(function (payload) {
+          renderResults(payload.items || [], payload.summary);
+          btn.disabled = false;
+        })
+        .withFailureHandler(function (err) {
+          container.innerHTML = '<div class="banner banner-dev">批量搜尋失敗：' + escapeHtml(err && err.message ? err.message : err) + '</div>';
+          btn.disabled = false;
+        })
+        .searchBatchForWeb(text, getOptions());
+    }
+
+    function setTab(mode) {
+      currentMode = mode;
+      var isSingle = mode === 'single';
+      document.getElementById('tabSingle').classList.toggle('active', isSingle);
+      document.getElementById('tabBatch').classList.toggle('active', !isSingle);
+      document.getElementById('singlePanel').classList.toggle('hidden', !isSingle);
+      document.getElementById('batchPanel').classList.toggle('hidden', isSingle);
+    }
+
+    // === Theme ===
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-theme', theme);
+      document.getElementById('themeToggleBtn').textContent = theme === 'dark' ? '☀️ 淺色' : '🌙 深色';
+      try { localStorage.setItem('cmu_scout_theme', theme); } catch (e) {}
+    }
+
+    (function init() {
+      // Theme init
+      var saved = null;
+      try { saved = localStorage.getItem('cmu_scout_theme'); } catch (e) {}
+      if (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        saved = 'dark';
+      }
+      applyTheme(saved || 'light');
+
+      // Warn if on /dev URL
+      if (/\/dev(\?|$|\/)/.test(window.location.href)) {
+        document.getElementById('devBanner').classList.remove('hidden');
+      }
+
+      // Demo vs live init
+      if (IS_DEMO) {
+        document.getElementById('demoBanner').classList.remove('hidden');
+        document.getElementById('statusSubtitle').textContent = 'v10.0 · 離線預覽模式（範例資料）';
+        document.getElementById('singleQuery').value = 'Beyond The Horizon';
+        renderResults([demoSearch('Beyond The Horizon', { useAI: true, includeSchools: true })]);
+      } else {
+        document.getElementById('demoChips').classList.add('hidden');
+        google.script.run
+          .withSuccessHandler(function (meta) {
+            var parts = ['v' + (meta.version || '10.0'), '館藏 ' + (meta.libraryFileCount || 0) + ' 檔', '外校 ' + (meta.schoolTabCount || 0) + ' 分頁'];
+            if (meta.model) parts.push(meta.model);
+            document.getElementById('statusSubtitle').textContent = parts.join(' · ');
+            if (meta.unindexedWarningCount > 0) {
+              document.getElementById('unindexedBannerText').innerHTML =
+                '目前有 <b>' + meta.unindexedWarningCount + '</b> 筆缺總譜／未轉檔／<code>.icloud</code> 異常項目，請譜務檢視試算表 <code>_DB_Unindexed_Report</code>。';
+              document.getElementById('unindexedBanner').classList.remove('hidden');
+            }
+          })
+          .withFailureHandler(function () {
+            document.getElementById('statusSubtitle').textContent = 'v10.0 · 系統已就緒';
+          })
+          .getSystemStatusForWeb();
+      }
+
+      // Events
+      document.getElementById('themeToggleBtn').addEventListener('click', function () {
+        var cur = document.documentElement.getAttribute('data-theme');
+        applyTheme(cur === 'dark' ? 'light' : 'dark');
+      });
+      document.getElementById('tabSingle').addEventListener('click', function () { setTab('single'); });
+      document.getElementById('tabBatch').addEventListener('click', function () { setTab('batch'); });
+      document.getElementById('singleSearchBtn').addEventListener('click', runSingleSearch);
+      document.getElementById('batchSearchBtn').addEventListener('click', runBatchSearch);
+      document.getElementById('singleQuery').addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') runSingleSearch();
+      });
+      document.getElementById('clearBtn').addEventListener('click', function () {
+        document.getElementById('singleQuery').value = '';
+        renderResults([]);
+      });
+      document.getElementById('batchClearBtn').addEventListener('click', function () {
+        document.getElementById('batchQuery').value = '';
+        renderResults([]);
+      });
+      document.getElementById('batchDemoFillBtn').addEventListener('click', function () {
+        document.getElementById('batchQuery').value = 'Beyond The Horizon\nマードックからの最後の手紙\nEl Camino Real\nA Christmas Festival\nclarinet concerto';
+      });
+      document.querySelectorAll('.chip').forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          document.getElementById('singleQuery').value = chip.getAttribute('data-q') || '';
+          runSingleSearch();
+        });
+      });
+      document.getElementById('copyBorrowListBtn').addEventListener('click', function () {
+        var txt = buildBorrowClipboardText();
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(txt).then(function () {
+            showToast('已複製借譜／盤點清單 ✅');
+          }).catch(function () {
+            showToast('複製失敗，請手動選取');
+          });
+        } else {
+          var ta = document.createElement('textarea');
+          ta.value = txt;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          showToast('已複製借譜／盤點清單 ✅');
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

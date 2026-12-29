@@ -1,0 +1,26 @@
+# Local migration artifacts (never commit raw exports/dumps)
+migration_sources/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Node / clasp local state & credentials
+node_modules/
+.clasp.json
+.clasprc.json
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
