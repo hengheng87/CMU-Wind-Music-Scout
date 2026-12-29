@@ -1039,8 +1039,12 @@
     function setTab(mode) {
       currentMode = mode;
       var isSingle = mode === 'single';
-      document.getElementById('tabSingle').classList.toggle('active', isSingle);
-      document.getElementById('tabBatch').classList.toggle('active', !isSingle);
+      var tabSingle = document.getElementById('tabSingle');
+      var tabBatch = document.getElementById('tabBatch');
+      tabSingle.classList.toggle('active', isSingle);
+      tabBatch.classList.toggle('active', !isSingle);
+      tabSingle.setAttribute('aria-selected', isSingle ? 'true' : 'false');
+      tabBatch.setAttribute('aria-selected', !isSingle ? 'true' : 'false');
       document.getElementById('singlePanel').classList.toggle('hidden', !isSingle);
       document.getElementById('batchPanel').classList.toggle('hidden', isSingle);
     }
@@ -1071,7 +1075,7 @@
         document.getElementById('demoBanner').classList.remove('hidden');
         document.getElementById('statusSubtitle').textContent = 'v10.0 · 離線預覽模式（範例資料）';
         document.getElementById('singleQuery').value = 'Beyond The Horizon';
-        renderResults([demoSearch('Beyond The Horizon', { useAI: true, includeSchools: true })]);
+        renderResults([demoSearch('Beyond The Horizon', getOptions())]);
       } else {
         document.getElementById('demoChips').classList.add('hidden');
         google.script.run
