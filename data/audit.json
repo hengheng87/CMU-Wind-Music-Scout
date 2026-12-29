@@ -1,43 +1,627 @@
 {
   "version": "11.0",
   "schemaVersion": "11.0.0",
-  "generatedAt": "2026-12-29T12:45:22Z",
+  "generatedAt": "2026-12-29T13:20:27Z",
   "scanCoverage": {
     "seriesTotal": 35,
     "seriesDepth1Complete": true,
     "piecesTotal": 352,
-    "piecesDepth2Scanned": 98,
-    "piecesShallow": 254,
-    "remainingSeries": [
-      "01-A",
-      "03-C",
-      "04-D",
-      "05-E",
-      "06-F",
-      "07-G",
-      "08-H",
-      "09-I",
-      "10-J",
-      "12-L",
-      "13-M",
-      "14-N",
-      "15-O",
-      "16-P",
-      "18-R",
-      "19-S",
-      "20-T",
-      "22-V",
-      "23-W",
-      "25-Y",
-      "31-JG風情畫系列(日)",
-      "32-AG風情畫系列(美)",
-      "34-IC協奏曲系列",
-      "35-OT其他",
-      "36-PER打擊重奏",
-      "37-EN重奏系列"
-    ]
+    "piecesDepth2Scanned": 352,
+    "piecesShallow": 0,
+    "remainingSeries": []
   },
   "missingScore": [
+    {
+      "catalogId": "1FIOS6Bbjg1biW-t-AcEOr6drCJthOqJ8",
+      "catalogCode": "A01",
+      "seriesName": "01-A",
+      "title": "A Christmas Festival",
+      "composer": "Leroy Anderson",
+      "folderUrl": "https://drive.google.com/drive/folders/1FIOS6Bbjg1biW-t-AcEOr6drCJthOqJ8",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 10,
+      "hasIcloud": true,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1qzRGSmQrSrIz6FuodPimtdOsNCCXynjO",
+      "catalogCode": "A03",
+      "seriesName": "01-A",
+      "title": "A Huntingdon Celebration",
+      "composer": "Philip Sparke",
+      "folderUrl": "https://drive.google.com/drive/folders/1qzRGSmQrSrIz6FuodPimtdOsNCCXynjO",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 0,
+      "hasIcloud": true,
+      "reason": "資料夾內僅發現 .icloud 佔位檔，無法確認總譜"
+    },
+    {
+      "catalogId": "1Xe65yCsA07lhVIqEJUnC_jDVpOy8gqPB",
+      "catalogCode": "A04",
+      "seriesName": "01-A",
+      "title": "A Legend from Yao",
+      "composer": "民謠",
+      "folderUrl": "https://drive.google.com/drive/folders/1Xe65yCsA07lhVIqEJUnC_jDVpOy8gqPB",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 11,
+      "hasIcloud": true,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1EvFIPnvnp6NYOSEYOXi_SWIOtSec-PpT",
+      "catalogCode": "A05",
+      "seriesName": "01-A",
+      "title": "A Little Concert Suite",
+      "composer": "Alfred Reed",
+      "folderUrl": "https://drive.google.com/drive/folders/1EvFIPnvnp6NYOSEYOXi_SWIOtSec-PpT",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 11,
+      "hasIcloud": true,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1is_S3eQc6zaihV-fxxUr-BlKoIMpSBOd",
+      "catalogCode": "A06",
+      "seriesName": "01-A",
+      "title": "A Merry Christmas",
+      "composer": "Carl Frangkiser",
+      "folderUrl": "https://drive.google.com/drive/folders/1is_S3eQc6zaihV-fxxUr-BlKoIMpSBOd",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 9,
+      "hasIcloud": true,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1QsZQ4NPK_FCoBOce0A3TAS88q5LfUpIo",
+      "catalogCode": "A07",
+      "seriesName": "01-A",
+      "title": "A Springtime Celebration",
+      "composer": "Alfred Reed",
+      "folderUrl": "https://drive.google.com/drive/folders/1QsZQ4NPK_FCoBOce0A3TAS88q5LfUpIo",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 11,
+      "hasIcloud": true,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1iWgZM21D03p98-XG6HoyrqPUA3eV5P0n",
+      "catalogCode": "A08",
+      "seriesName": "01-A",
+      "title": "ABBA GOLD",
+      "composer": "",
+      "folderUrl": "https://drive.google.com/drive/folders/1iWgZM21D03p98-XG6HoyrqPUA3eV5P0n",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 11,
+      "hasIcloud": true,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1c04TQgd5Pk4KcJyXqFmPB9z7uqnCjJnI",
+      "catalogCode": "A09",
+      "seriesName": "01-A",
+      "title": "Aladdin",
+      "composer": "",
+      "folderUrl": "https://drive.google.com/drive/folders/1c04TQgd5Pk4KcJyXqFmPB9z7uqnCjJnI",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 0,
+      "hasIcloud": true,
+      "reason": "資料夾內僅發現 .icloud 佔位檔，無法確認總譜"
+    },
+    {
+      "catalogId": "19LEpEi97yxhenBky6rUkedtfcWQRXXyx",
+      "catalogCode": "A12",
+      "seriesName": "01-A",
+      "title": "At Dawn They Slept",
+      "composer": "Jay Bocook",
+      "folderUrl": "https://drive.google.com/drive/folders/19LEpEi97yxhenBky6rUkedtfcWQRXXyx",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 0,
+      "hasIcloud": true,
+      "reason": "資料夾內僅發現 .icloud 佔位檔，無法確認總譜"
+    },
+    {
+      "catalogId": "1AieadID31P7dra6o5pw3owQHkIYLb_2B",
+      "catalogCode": "A13",
+      "seriesName": "01-A",
+      "title": "Appalachian Overture",
+      "composer": "James Barnes",
+      "folderUrl": "https://drive.google.com/drive/folders/1AieadID31P7dra6o5pw3owQHkIYLb_2B",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 0,
+      "hasIcloud": true,
+      "reason": "資料夾內僅發現 .icloud 佔位檔，無法確認總譜"
+    },
+    {
+      "catalogId": "1GTXbNGlxEHGzgFrWVxNRAebnMo2rbUUD",
+      "catalogCode": "A16",
+      "seriesName": "01-A",
+      "title": "A Trumpeter_s Lullaby",
+      "composer": "Leroy Anderson",
+      "folderUrl": "https://drive.google.com/drive/folders/1GTXbNGlxEHGzgFrWVxNRAebnMo2rbUUD",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 0,
+      "hasIcloud": true,
+      "reason": "資料夾內僅發現 .icloud 佔位檔，無法確認總譜"
+    },
+    {
+      "catalogId": "1Cz079TUsoVYYABPkYe8gQ_Q2BYHqaeWS",
+      "catalogCode": "A17",
+      "seriesName": "01-A",
+      "title": "A Vision of Majesty",
+      "composer": "James Swearingen",
+      "folderUrl": "https://drive.google.com/drive/folders/1Cz079TUsoVYYABPkYe8gQ_Q2BYHqaeWS",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 0,
+      "hasIcloud": true,
+      "reason": "資料夾內僅發現 .icloud 佔位檔，無法確認總譜"
+    },
+    {
+      "catalogId": "1hxDA__gZiW7PrrRvpEQ6ogHPnl6ZGCDY",
+      "catalogCode": "A18",
+      "seriesName": "01-A",
+      "title": "Arsenal Concert March",
+      "composer": "Jan Van Der Roost",
+      "folderUrl": "https://drive.google.com/drive/folders/1hxDA__gZiW7PrrRvpEQ6ogHPnl6ZGCDY",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 10,
+      "hasIcloud": true,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1o0Zp6U_nxnxZUFa9vu8oOCevFDQiceQ8",
+      "catalogCode": "A19",
+      "seriesName": "01-A",
+      "title": "Arabesque",
+      "composer": "Samuel R . Hazo",
+      "folderUrl": "https://drive.google.com/drive/folders/1o0Zp6U_nxnxZUFa9vu8oOCevFDQiceQ8",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 11,
+      "hasIcloud": true,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1y4zr2qzgkooRKEFkdWbUy3VNI74Mycwk",
+      "catalogCode": "A20",
+      "seriesName": "01-A",
+      "title": "At the break of gondwana",
+      "composer": "Benjamin YEO",
+      "folderUrl": "https://drive.google.com/drive/folders/1y4zr2qzgkooRKEFkdWbUy3VNI74Mycwk",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 11,
+      "hasIcloud": true,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1K3xySP7ttqTUI4JhpKKLpz9gh-E4rQi9",
+      "catalogCode": "A21",
+      "seriesName": "01-A",
+      "title": "Ancient airs of ireland",
+      "composer": "Michael sweeney",
+      "folderUrl": "https://drive.google.com/drive/folders/1K3xySP7ttqTUI4JhpKKLpz9gh-E4rQi9",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 12,
+      "hasIcloud": true,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "19B7Z8617m1jyiGzcGS03hdJYTStSymjH",
+      "catalogCode": "C01",
+      "seriesName": "03-C",
+      "title": "’’Can-Can’’ you name these tones",
+      "composer": "Jerry Williams",
+      "folderUrl": "https://drive.google.com/drive/folders/19B7Z8617m1jyiGzcGS03hdJYTStSymjH",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1hzo5N8cDE7y9r7KbitWl7d0YD984Y2xT",
+      "catalogCode": "C12",
+      "seriesName": "03-C",
+      "title": "Christmas through the ages",
+      "composer": "",
+      "folderUrl": "https://drive.google.com/drive/folders/1hzo5N8cDE7y9r7KbitWl7d0YD984Y2xT",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1b9nnAB0dwpmLMii4mz_4M1nzAPuXcqJV",
+      "catalogCode": "D10",
+      "seriesName": "04-D",
+      "title": "Deep Blue Valley",
+      "composer": "酒井格",
+      "folderUrl": "https://drive.google.com/drive/folders/1b9nnAB0dwpmLMii4mz_4M1nzAPuXcqJV",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 2,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "13Da7I28jApd2Ky_6t_Z7ubJGTzTXz9gj",
+      "catalogCode": "F02",
+      "seriesName": "06-F",
+      "title": "Fanfare espirit",
+      "composer": "Douglas Court",
+      "folderUrl": "https://drive.google.com/drive/folders/13Da7I28jApd2Ky_6t_Z7ubJGTzTXz9gj",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1I5poNEWXHYSLXHQUOL8e5H7C7-A4ix1O",
+      "catalogCode": "H04",
+      "seriesName": "08-H",
+      "title": "Hebrew folk song suite no.2",
+      "composer": "Leroy Osmon",
+      "folderUrl": "https://drive.google.com/drive/folders/1I5poNEWXHYSLXHQUOL8e5H7C7-A4ix1O",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1JRH42tq_sGina4BYQct22VS5S6zYAb0x",
+      "catalogCode": "H08",
+      "seriesName": "08-H",
+      "title": "Hollywood milestones",
+      "composer": "",
+      "folderUrl": "https://drive.google.com/drive/folders/1JRH42tq_sGina4BYQct22VS5S6zYAb0x",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1oCHqu7VmMbtfP3XTN0Zhyvl_UISdFpOY",
+      "catalogCode": "H09",
+      "seriesName": "08-H",
+      "title": "Hopetown holiday",
+      "composer": "Steven Reineke",
+      "folderUrl": "https://drive.google.com/drive/folders/1oCHqu7VmMbtfP3XTN0Zhyvl_UISdFpOY",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1klL9z0RST57v2JCpJFvoscA2RdF1wL8F",
+      "catalogCode": "H12",
+      "seriesName": "08-H",
+      "title": "Hymn to the infinite sky",
+      "composer": "Satoshi Yagisawa",
+      "folderUrl": "https://drive.google.com/drive/folders/1klL9z0RST57v2JCpJFvoscA2RdF1wL8F",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 1,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1I-9JoSk_DURskPl1JyUUSTjInR5kePVG",
+      "catalogCode": "H15",
+      "seriesName": "08-H",
+      "title": "Hypnotic Memories(白袍)",
+      "composer": "Rossano Galante",
+      "folderUrl": "https://drive.google.com/drive/folders/1I-9JoSk_DURskPl1JyUUSTjInR5kePVG",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1cYPCjPJPdmQP4dhon08eI18_vTvZexZM",
+      "catalogCode": "J01",
+      "seriesName": "10-J",
+      "title": "Jupiter",
+      "composer": "Gustav Holst",
+      "folderUrl": "https://drive.google.com/drive/folders/1cYPCjPJPdmQP4dhon08eI18_vTvZexZM",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1tnc-DebHhj5hMml8EvlLYKqGvjZp46ik",
+      "catalogCode": "L03",
+      "seriesName": "12-L",
+      "title": "Latin celebration",
+      "composer": "",
+      "folderUrl": "https://drive.google.com/drive/folders/1tnc-DebHhj5hMml8EvlLYKqGvjZp46ik",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1Rj9kTTa9y0Uj3bluQsGcjL1xZ-dNxQ3O",
+      "catalogCode": "M12",
+      "seriesName": "13-M",
+      "title": "Memories of friendship",
+      "composer": "Satoshi Yagisawa",
+      "folderUrl": "https://drive.google.com/drive/folders/1Rj9kTTa9y0Uj3bluQsGcjL1xZ-dNxQ3O",
+      "scanStatus": "scanned",
+      "partFileCount": 29,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1gZ7AhQCy35QdAoECIgMoHLKZklTYKx0G",
+      "catalogCode": "M13",
+      "seriesName": "13-M",
+      "title": "My Neighbor Totoro",
+      "composer": "久石 讓",
+      "folderUrl": "https://drive.google.com/drive/folders/1gZ7AhQCy35QdAoECIgMoHLKZklTYKx0G",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 11,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1Ece4ydn3FCuyZMzI6KveZjypxQ2k-ZD2",
+      "catalogCode": "O03",
+      "seriesName": "15-O",
+      "title": "On A Hymnsong of phillip_bliss",
+      "composer": "David R. Holsinge(ASCAP)",
+      "folderUrl": "https://drive.google.com/drive/folders/1Ece4ydn3FCuyZMzI6KveZjypxQ2k-ZD2",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1bTlgI3J5SnHWq9rf_SJKCYixUhm2z014",
+      "catalogCode": "R02",
+      "seriesName": "18-R",
+      "title": "Rhapsody in blue",
+      "composer": "George Gershwin",
+      "folderUrl": "https://drive.google.com/drive/folders/1bTlgI3J5SnHWq9rf_SJKCYixUhm2z014",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "10-q2_kRd4g7Ye3JfIg0kTegnRAfVbE7K",
+      "catalogCode": "R06",
+      "seriesName": "18-R",
+      "title": "Rephrygeration",
+      "composer": "Todd Stalter",
+      "folderUrl": "https://drive.google.com/drive/folders/10-q2_kRd4g7Ye3JfIg0kTegnRAfVbE7K",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 12,
+      "hasIcloud": true,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1VNlLRpyHll4v_POTHqXadRR4yamJPsNt",
+      "catalogCode": "S09",
+      "seriesName": "19-S",
+      "title": "Sonata pathetique",
+      "composer": "Ludwig van Beethoven",
+      "folderUrl": "https://drive.google.com/drive/folders/1VNlLRpyHll4v_POTHqXadRR4yamJPsNt",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "19doDJI9uTUDIkeHQf77BiJvdGUlYPbA9",
+      "catalogCode": "T01",
+      "seriesName": "20-T",
+      "title": "Tears in Heaven",
+      "composer": "",
+      "folderUrl": "https://drive.google.com/drive/folders/19doDJI9uTUDIkeHQf77BiJvdGUlYPbA9",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1QHTG5vvkTAzEvL1YjavSp7AfCVsYi4fk",
+      "catalogCode": "T07",
+      "seriesName": "20-T",
+      "title": "The phantom of the opera medley",
+      "composer": "Andrew Lloyd Webber",
+      "folderUrl": "https://drive.google.com/drive/folders/1QHTG5vvkTAzEvL1YjavSp7AfCVsYi4fk",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1roeHvWBcdEVhF4ZBjEjeHMMrjnXAyhER",
+      "catalogCode": "T14",
+      "seriesName": "20-T",
+      "title": "Third suite",
+      "composer": "Robert Jager",
+      "folderUrl": "https://drive.google.com/drive/folders/1roeHvWBcdEVhF4ZBjEjeHMMrjnXAyhER",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1xahvf-ncBa0gQP_h2AYGX58NqE2O7Yl_",
+      "catalogCode": "T15",
+      "seriesName": "20-T",
+      "title": "Tico-Tico",
+      "composer": "Zequinha Abreu",
+      "folderUrl": "https://drive.google.com/drive/folders/1xahvf-ncBa0gQP_h2AYGX58NqE2O7Yl_",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "149vZcs58RcOL0eMqTrM4gE7zx1QhCGHF",
+      "catalogCode": "T18",
+      "seriesName": "20-T",
+      "title": "To the summit!",
+      "composer": "Robert W. Smith",
+      "folderUrl": "https://drive.google.com/drive/folders/149vZcs58RcOL0eMqTrM4gE7zx1QhCGHF",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1uEmB3dPw305vs1QRAPA2QgRVZBYHWWyf",
+      "catalogCode": "T22",
+      "seriesName": "20-T",
+      "title": "T-bone concerto",
+      "composer": "Johan de Meij",
+      "folderUrl": "https://drive.google.com/drive/folders/1uEmB3dPw305vs1QRAPA2QgRVZBYHWWyf",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 2,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1-50LZqqgnPYL2IuKwKRxgp09umZCfD3_",
+      "catalogCode": "T31",
+      "seriesName": "20-T",
+      "title": "The Bells of Sagrada Familia",
+      "composer": "八木澤教司",
+      "folderUrl": "https://drive.google.com/drive/folders/1-50LZqqgnPYL2IuKwKRxgp09umZCfD3_",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1I3YMU43rCakNmgkQFWKX5astQXsYhvcd",
+      "catalogCode": "T33",
+      "seriesName": "20-T",
+      "title": "The Miner's Saga",
+      "composer": "Otto M Schwarz",
+      "folderUrl": "https://drive.google.com/drive/folders/1I3YMU43rCakNmgkQFWKX5astQXsYhvcd",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 11,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1hnDn8p5sJT0Yjrh8IKmT2yUvVvF3sR-S",
+      "catalogCode": "T34",
+      "seriesName": "20-T",
+      "title": "The Wolves of Alaska",
+      "composer": "Robert W. Smith",
+      "folderUrl": "https://drive.google.com/drive/folders/1hnDn8p5sJT0Yjrh8IKmT2yUvVvF3sR-S",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 11,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "17WdX-gviMClbBNkMeOc0vu2jouJFp_F_",
+      "catalogCode": "T35",
+      "seriesName": "20-T",
+      "title": "The Inferno",
+      "composer": "Robert W. Smith",
+      "folderUrl": "https://drive.google.com/drive/folders/17WdX-gviMClbBNkMeOc0vu2jouJFp_F_",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 1,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1YfBAL-p18N4yobUrnH_-ul8NC6_m0-G6",
+      "catalogCode": "W01",
+      "seriesName": "23-W",
+      "title": "Washington post",
+      "composer": "John Philip Sousa",
+      "folderUrl": "https://drive.google.com/drive/folders/1YfBAL-p18N4yobUrnH_-ul8NC6_m0-G6",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "11KbKi2Upw6HiSpfMaZhuIuj_6lWWQl00",
+      "catalogCode": "W05",
+      "seriesName": "23-W",
+      "title": "Will you still love me",
+      "composer": "",
+      "folderUrl": "https://drive.google.com/drive/folders/11KbKi2Upw6HiSpfMaZhuIuj_6lWWQl00",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "14lP72WIDE6-g0v0aCG_x0V8P6OJxDbgm",
+      "catalogCode": "W07",
+      "seriesName": "23-W",
+      "title": "Wolf river sunset",
+      "composer": "John Harmon",
+      "folderUrl": "https://drive.google.com/drive/folders/14lP72WIDE6-g0v0aCG_x0V8P6OJxDbgm",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1bF5jhCCpy8flHCOG8Pzqepa3VzdiQbJc",
+      "catalogCode": "Y01",
+      "seriesName": "25-Y",
+      "title": "Young pheasants in the sky",
+      "composer": "Satoshi Yagisawa",
+      "folderUrl": "https://drive.google.com/drive/folders/1bF5jhCCpy8flHCOG8Pzqepa3VzdiQbJc",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 0,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
     {
       "catalogId": "1sTwLdPEHczDUyk8FIPh5EWw64qvUvz8Q",
       "catalogCode": "JP14",
@@ -217,6 +801,45 @@
       "scanStatus": "scanned",
       "partFileCount": 0,
       "partFolderCount": 11,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1D0BdNl3vrrPDvHE7IIQ3S8AxNityYRP5",
+      "catalogCode": "OT03",
+      "seriesName": "35-OT其他",
+      "title": "蘇沙 - 進行曲",
+      "composer": "",
+      "folderUrl": "https://drive.google.com/drive/folders/1D0BdNl3vrrPDvHE7IIQ3S8AxNityYRP5",
+      "scanStatus": "scanned",
+      "partFileCount": 0,
+      "partFolderCount": 55,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "1nn9eUldSLfjcz0LYOuWS8Q5IZGTPLCqp",
+      "catalogCode": "OT05",
+      "seriesName": "35-OT其他",
+      "title": "Chord Practice Daily Training(陳日建製作,勿外傳)",
+      "composer": "",
+      "folderUrl": "https://drive.google.com/drive/folders/1nn9eUldSLfjcz0LYOuWS8Q5IZGTPLCqp",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 11,
+      "hasIcloud": false,
+      "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
+    },
+    {
+      "catalogId": "12mCR1K4_PqxeZvSHA02CT6V8U7jEZjg9",
+      "catalogCode": "PER05",
+      "seriesName": "36-PER打擊重奏",
+      "title": "千本櫻",
+      "composer": "黑兔P",
+      "folderUrl": "https://drive.google.com/drive/folders/12mCR1K4_PqxeZvSHA02CT6V8U7jEZjg9",
+      "scanStatus": "scanned",
+      "partFileCount": 1,
+      "partFolderCount": 0,
       "hasIcloud": false,
       "reason": "已完成深度掃描，未找到含總譜/Score 關鍵字之 PDF"
     }
@@ -529,6 +1152,61 @@
       "fileId": "1UmsrperLPVWqN81QaQ6Ld30nMWfp6uFV",
       "folderUrl": "https://drive.google.com/drive/folders/1o0Zp6U_nxnxZUFa9vu8oOCevFDQiceQ8",
       "url": "https://drive.google.com/file/d/1UmsrperLPVWqN81QaQ6Ld30nMWfp6uFV/view"
+    },
+    {
+      "catalogId": "1y4zr2qzgkooRKEFkdWbUy3VNI74Mycwk",
+      "catalogCode": "A20",
+      "seriesName": "01-A",
+      "title": "At the break of gondwana",
+      "fileName": ".AT THE BREAK OF GONDWANA 分譜.pdf.icloud",
+      "parentName": "A20-At the break of gondwana",
+      "fileId": "1kd1bRwD8rBZ6I-ComRFyvnQfimfXRD5C",
+      "folderUrl": "https://drive.google.com/drive/folders/1y4zr2qzgkooRKEFkdWbUy3VNI74Mycwk",
+      "url": "https://drive.google.com/file/d/1kd1bRwD8rBZ6I-ComRFyvnQfimfXRD5C/view"
+    },
+    {
+      "catalogId": "1y4zr2qzgkooRKEFkdWbUy3VNI74Mycwk",
+      "catalogCode": "A20",
+      "seriesName": "01-A",
+      "title": "At the break of gondwana",
+      "fileName": ".AT THE BREAK OF GONDWANA 總譜.pdf.icloud",
+      "parentName": "A20-At the break of gondwana",
+      "fileId": "14lXYn8rTrm83OWGZfvZuJfz7J5YVzvYM",
+      "folderUrl": "https://drive.google.com/drive/folders/1y4zr2qzgkooRKEFkdWbUy3VNI74Mycwk",
+      "url": "https://drive.google.com/file/d/14lXYn8rTrm83OWGZfvZuJfz7J5YVzvYM/view"
+    },
+    {
+      "catalogId": "1K3xySP7ttqTUI4JhpKKLpz9gh-E4rQi9",
+      "catalogCode": "A21",
+      "seriesName": "01-A",
+      "title": "Ancient airs of ireland",
+      "fileName": ".Ancient airs of ireland - 總譜.pdf.icloud",
+      "parentName": "A21-Ancient airs of ireland",
+      "fileId": "1pPmnUdEfV-IpKTbFwU-OhrdvWZpfe87w",
+      "folderUrl": "https://drive.google.com/drive/folders/1K3xySP7ttqTUI4JhpKKLpz9gh-E4rQi9",
+      "url": "https://drive.google.com/file/d/1pPmnUdEfV-IpKTbFwU-OhrdvWZpfe87w/view"
+    },
+    {
+      "catalogId": "10-q2_kRd4g7Ye3JfIg0kTegnRAfVbE7K",
+      "catalogCode": "R06",
+      "seriesName": "18-R",
+      "title": "Rephrygeration",
+      "fileName": ".Rephrygeration -  總譜.pdf.icloud",
+      "parentName": "R06-Rephrygeration",
+      "fileId": "1JQB-1KdbIU1kLvGHTPOFdPJZf8GCQCuJ",
+      "folderUrl": "https://drive.google.com/drive/folders/10-q2_kRd4g7Ye3JfIg0kTegnRAfVbE7K",
+      "url": "https://drive.google.com/file/d/1JQB-1KdbIU1kLvGHTPOFdPJZf8GCQCuJ/view"
+    },
+    {
+      "catalogId": "10-q2_kRd4g7Ye3JfIg0kTegnRAfVbE7K",
+      "catalogCode": "R06",
+      "seriesName": "18-R",
+      "title": "Rephrygeration",
+      "fileName": ".Rephrygeration- 分譜.pdf.icloud",
+      "parentName": "R06-Rephrygeration",
+      "fileId": "1Kv4J34vOP1RA_lgoPigMRnClz8SVVTjM",
+      "folderUrl": "https://drive.google.com/drive/folders/10-q2_kRd4g7Ye3JfIg0kTegnRAfVbE7K",
+      "url": "https://drive.google.com/file/d/1Kv4J34vOP1RA_lgoPigMRnClz8SVVTjM/view"
     }
   ],
   "duplicates": [
@@ -583,8 +1261,8 @@
           "title": "Bugler_s Holiday",
           "composer": "Leroy Anderson",
           "folderUrl": "https://drive.google.com/drive/folders/1IyyWvU3FmNxXgFkWSefSxiS3z2B-Icyl",
-          "hasScore": false,
-          "scanStatus": "shallow"
+          "hasScore": true,
+          "scanStatus": "scanned"
         }
       ]
     },
@@ -602,7 +1280,7 @@
           "composer": "Satoshi Yagisawa",
           "folderUrl": "https://drive.google.com/drive/folders/1klL9z0RST57v2JCpJFvoscA2RdF1wL8F",
           "hasScore": false,
-          "scanStatus": "shallow"
+          "scanStatus": "scanned"
         },
         {
           "catalogId": "1kGw3Jffz6Yc7JcN8jB7-_ia0eDLDnvA1",
@@ -630,7 +1308,7 @@
           "composer": "Gustav Holst",
           "folderUrl": "https://drive.google.com/drive/folders/1cYPCjPJPdmQP4dhon08eI18_vTvZexZM",
           "hasScore": false,
-          "scanStatus": "shallow"
+          "scanStatus": "scanned"
         },
         {
           "catalogId": "1m_FnLZ-6wVx4m1GJwUADaLNaL_ojg1qv",
@@ -639,8 +1317,8 @@
           "title": "Jupiter",
           "composer": "Gustav Holst",
           "folderUrl": "https://drive.google.com/drive/folders/1m_FnLZ-6wVx4m1GJwUADaLNaL_ojg1qv",
-          "hasScore": false,
-          "scanStatus": "shallow"
+          "hasScore": true,
+          "scanStatus": "scanned"
         }
       ]
     },
@@ -657,8 +1335,8 @@
           "title": "Les miserable",
           "composer": "",
           "folderUrl": "https://drive.google.com/drive/folders/1z2XxcU9JbpIhJ8Ya_oehih5bSzoQFNZ9",
-          "hasScore": false,
-          "scanStatus": "shallow"
+          "hasScore": true,
+          "scanStatus": "scanned"
         },
         {
           "catalogId": "1qPhLuRuxdkNvajdud5biAdZFPvkxYQPH",
@@ -667,8 +1345,8 @@
           "title": "Les miserable",
           "composer": "Claude Michel Schonberg",
           "folderUrl": "https://drive.google.com/drive/folders/1qPhLuRuxdkNvajdud5biAdZFPvkxYQPH",
-          "hasScore": false,
-          "scanStatus": "shallow"
+          "hasScore": true,
+          "scanStatus": "scanned"
         }
       ]
     },
@@ -685,8 +1363,8 @@
           "title": "Libertango",
           "composer": "Piazolla",
           "folderUrl": "https://drive.google.com/drive/folders/1gvhhdZ_tMo76e04DgfBD9niSd1TG0TIR",
-          "hasScore": false,
-          "scanStatus": "shallow"
+          "hasScore": true,
+          "scanStatus": "scanned"
         },
         {
           "catalogId": "1FayPDTUwZ8Kc9Z5TLZfAn3IaiyJwTEpI",
@@ -695,8 +1373,8 @@
           "title": "Libertango",
           "composer": "Piazolla",
           "folderUrl": "https://drive.google.com/drive/folders/1FayPDTUwZ8Kc9Z5TLZfAn3IaiyJwTEpI",
-          "hasScore": false,
-          "scanStatus": "shallow"
+          "hasScore": true,
+          "scanStatus": "scanned"
         }
       ]
     },
@@ -714,7 +1392,7 @@
           "composer": "久石 讓",
           "folderUrl": "https://drive.google.com/drive/folders/1gZ7AhQCy35QdAoECIgMoHLKZklTYKx0G",
           "hasScore": false,
-          "scanStatus": "shallow"
+          "scanStatus": "scanned"
         },
         {
           "catalogId": "1pAC9fOQsUOa-jcRcTaopmOhHLuLWh3__",
@@ -741,8 +1419,8 @@
           "title": "Tequila(Doug Adams)",
           "composer": "",
           "folderUrl": "https://drive.google.com/drive/folders/1NVZ_WNUFpqUNKHIHAOicWlNBa8KTqumz",
-          "hasScore": false,
-          "scanStatus": "shallow"
+          "hasScore": true,
+          "scanStatus": "scanned"
         },
         {
           "catalogId": "1_X7Kd1D6XIh4C3r-f92lpTUu0bogndla",
@@ -751,8 +1429,8 @@
           "title": "Tequila(Mike Story)",
           "composer": "Chuck Rio",
           "folderUrl": "https://drive.google.com/drive/folders/1_X7Kd1D6XIh4C3r-f92lpTUu0bogndla",
-          "hasScore": false,
-          "scanStatus": "shallow"
+          "hasScore": true,
+          "scanStatus": "scanned"
         }
       ]
     },
@@ -769,8 +1447,8 @@
           "title": "Theme from schindler_s list (Violine)",
           "composer": "JOHN WILLIAMS",
           "folderUrl": "https://drive.google.com/drive/folders/1I7HqDBsWHaVxp15wXo89zDqcxMzyo6ze",
-          "hasScore": false,
-          "scanStatus": "shallow"
+          "hasScore": true,
+          "scanStatus": "scanned"
         },
         {
           "catalogId": "1H0XfOQhsqy5_TVrgsp62ovj-rD6BgtS2",
@@ -779,8 +1457,8 @@
           "title": "Theme from ‘’ Schindler’s list’’",
           "composer": "",
           "folderUrl": "https://drive.google.com/drive/folders/1H0XfOQhsqy5_TVrgsp62ovj-rD6BgtS2",
-          "hasScore": false,
-          "scanStatus": "shallow"
+          "hasScore": true,
+          "scanStatus": "scanned"
         }
       ]
     },

@@ -1,23 +1,23 @@
 {
   "version": "11.0",
   "schemaVersion": "11.0.0",
-  "generatedAt": "2026-12-29T12:45:22Z",
+  "generatedAt": "2026-12-29T13:20:27Z",
   "rootFolderId": "157jO2chz10pT_ZcwulrTcXX_JmJDZAal",
   "rootFolderUrl": "https://drive.google.com/drive/folders/157jO2chz10pT_ZcwulrTcXX_JmJDZAal",
   "schoolFolderId": "1KXGinT_-XRDSRvHaj3mAo-9uKLSILU-M",
   "schoolFolderUrl": "https://drive.google.com/drive/folders/1KXGinT_-XRDSRvHaj3mAo-9uKLSILU-M",
-  "fullFileScanComplete": false,
-  "scanProgressPercent": 27.8,
+  "fullFileScanComplete": true,
+  "scanProgressPercent": 100.0,
   "aiAliasMode": "offline-seeded",
   "counts": {
     "series": 35,
     "pieces": 352,
-    "piecesScanned": 98,
-    "piecesShallow": 254,
-    "withScore": 102,
-    "missingScore": 14,
-    "withIcloud": 17,
-    "icloudFiles": 28,
+    "piecesScanned": 352,
+    "piecesShallow": 0,
+    "withScore": 288,
+    "missingScore": 64,
+    "withIcloud": 20,
+    "icloudFiles": 33,
     "duplicateGroups": 10,
     "schools": 14,
     "schoolItems": 7969,
@@ -49,10 +49,10 @@
       "seriesName": "01-A",
       "id": "1YWYFSGzGJp2PmT6MkYPujdYEcHqKWn6-",
       "depth1Complete": true,
-      "depth2Complete": false,
+      "depth2Complete": true,
       "pieceCount": 24,
-      "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "scannedCount": 24,
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "02-B",
@@ -62,137 +62,137 @@
       "depth2Complete": true,
       "pieceCount": 11,
       "scannedCount": 11,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "03-C",
       "seriesName": "03-C",
       "id": "10CoVwOogptW0XNCSyz8DS7InNrblbnio",
       "depth1Complete": true,
-      "depth2Complete": false,
+      "depth2Complete": true,
       "pieceCount": 20,
-      "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "scannedCount": 20,
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "04-D",
       "seriesName": "04-D",
       "id": "1DSxXJB3zGi7glL4JV4a4clhiGkciW-CX",
       "depth1Complete": true,
-      "depth2Complete": false,
+      "depth2Complete": true,
       "pieceCount": 10,
-      "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "scannedCount": 10,
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "05-E",
       "seriesName": "05-E",
       "id": "1UnTQNNpSEuwg5xzJJANRtPht83vYJ2Va",
       "depth1Complete": true,
-      "depth2Complete": false,
+      "depth2Complete": true,
       "pieceCount": 7,
-      "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "scannedCount": 7,
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "06-F",
       "seriesName": "06-F",
       "id": "12Pc8xUf7M44Dl_Ih3_ADj4WjNYjGH-28",
       "depth1Complete": true,
-      "depth2Complete": false,
+      "depth2Complete": true,
       "pieceCount": 12,
-      "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "scannedCount": 12,
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "07-G",
       "seriesName": "07-G",
       "id": "1Q8LuaBK9H8lfjQvqJvdpZectxSo3X0VQ",
       "depth1Complete": true,
-      "depth2Complete": false,
+      "depth2Complete": true,
       "pieceCount": 4,
-      "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "scannedCount": 4,
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "08-H",
       "seriesName": "08-H",
       "id": "1Tj3jZJRHKDCXnHBQdrWnqrU2t1KU2KZ0",
       "depth1Complete": true,
-      "depth2Complete": false,
+      "depth2Complete": true,
       "pieceCount": 16,
-      "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "scannedCount": 16,
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "09-I",
       "seriesName": "09-I",
       "id": "1d6vsZiuMMrvBKbgbcGdFej-9h_zNt8Vt",
       "depth1Complete": true,
-      "depth2Complete": false,
+      "depth2Complete": true,
       "pieceCount": 6,
-      "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "scannedCount": 6,
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "10-J",
       "seriesName": "10-J",
       "id": "1pf-wGSrzSfl__Ra8GhvYqyQq42AEDRk4",
       "depth1Complete": true,
-      "depth2Complete": false,
+      "depth2Complete": true,
       "pieceCount": 6,
-      "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "scannedCount": 6,
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "12-L",
       "seriesName": "12-L",
       "id": "1qcPFe_eJXgnGIg8qz4zflvuZ8zADTslA",
       "depth1Complete": true,
-      "depth2Complete": false,
+      "depth2Complete": true,
       "pieceCount": 14,
-      "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "scannedCount": 14,
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "13-M",
       "seriesName": "13-M",
       "id": "1red96TBLpFhap2pg5NK7GS6vatVmSReR",
       "depth1Complete": true,
-      "depth2Complete": false,
+      "depth2Complete": true,
       "pieceCount": 15,
-      "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "scannedCount": 15,
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "14-N",
       "seriesName": "14-N",
       "id": "1XYd9HzL_G4lljEg3lrHU3LhsiNg8hGdk",
       "depth1Complete": true,
-      "depth2Complete": false,
+      "depth2Complete": true,
       "pieceCount": 5,
-      "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "scannedCount": 5,
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "15-O",
       "seriesName": "15-O",
       "id": "10UPHRXLYfg1lKcz_MozFeV1OuYE7cmin",
       "depth1Complete": true,
-      "depth2Complete": false,
+      "depth2Complete": true,
       "pieceCount": 10,
-      "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "scannedCount": 10,
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "16-P",
       "seriesName": "16-P",
       "id": "1M3-4Rocv_eXJ9FjIhPd1dkZB_CkQXX-G",
       "depth1Complete": true,
-      "depth2Complete": false,
+      "depth2Complete": true,
       "pieceCount": 8,
-      "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "scannedCount": 8,
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "17-Q",
@@ -202,37 +202,37 @@
       "depth2Complete": true,
       "pieceCount": 0,
       "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "18-R",
       "seriesName": "18-R",
       "id": "1uCnuKGvTt6CTsQlxI7g-LvZf5nG4okr9",
       "depth1Complete": true,
-      "depth2Complete": false,
+      "depth2Complete": true,
       "pieceCount": 6,
-      "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "scannedCount": 6,
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "19-S",
       "seriesName": "19-S",
       "id": "1Lu4S3eZ0Th46AM_jl1p79KsNZ6GeZW2U",
       "depth1Complete": true,
-      "depth2Complete": false,
+      "depth2Complete": true,
       "pieceCount": 18,
-      "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "scannedCount": 18,
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "20-T",
       "seriesName": "20-T",
       "id": "1Qk_le8kzUclcPZmgjaGiRh_mnnC8ZxOH",
       "depth1Complete": true,
-      "depth2Complete": false,
+      "depth2Complete": true,
       "pieceCount": 35,
-      "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "scannedCount": 35,
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "21-U",
@@ -242,27 +242,27 @@
       "depth2Complete": true,
       "pieceCount": 0,
       "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "22-V",
       "seriesName": "22-V",
       "id": "1YGaXfYkGQylimd2TKKm3FsOFzFaOgWpK",
       "depth1Complete": true,
-      "depth2Complete": false,
+      "depth2Complete": true,
       "pieceCount": 1,
-      "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "scannedCount": 1,
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "23-W",
       "seriesName": "23-W",
       "id": "1GY7qV632wzVi9JlNg6YGSzico6kexEQg",
       "depth1Complete": true,
-      "depth2Complete": false,
+      "depth2Complete": true,
       "pieceCount": 10,
-      "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "scannedCount": 10,
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "24-X",
@@ -272,17 +272,17 @@
       "depth2Complete": true,
       "pieceCount": 0,
       "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "25-Y",
       "seriesName": "25-Y",
       "id": "1tycsnlMCM4bxI7rL3_PseG2rwfCrIT8E",
       "depth1Complete": true,
-      "depth2Complete": false,
+      "depth2Complete": true,
       "pieceCount": 1,
-      "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "scannedCount": 1,
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "26-Z",
@@ -292,7 +292,7 @@
       "depth2Complete": true,
       "pieceCount": 0,
       "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "27-NB系列",
@@ -302,7 +302,7 @@
       "depth2Complete": true,
       "pieceCount": 1,
       "scannedCount": 1,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "28-JP日文系列",
@@ -312,7 +312,7 @@
       "depth2Complete": true,
       "pieceCount": 57,
       "scannedCount": 57,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "29-JH久石讓系列",
@@ -322,7 +322,7 @@
       "depth2Complete": true,
       "pieceCount": 11,
       "scannedCount": 11,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "30-CH中文曲目",
@@ -332,67 +332,67 @@
       "depth2Complete": true,
       "pieceCount": 18,
       "scannedCount": 18,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "31-JG風情畫系列(日)",
       "seriesName": "31-JG風情畫系列(日)",
       "id": "15QNlSi28xVXuIIVjuSPnme1kZkb2E0XZ",
       "depth1Complete": true,
-      "depth2Complete": false,
+      "depth2Complete": true,
       "pieceCount": 2,
-      "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "scannedCount": 2,
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "32-AG風情畫系列(美)",
       "seriesName": "32-AG風情畫系列(美)",
       "id": "15VhQzbvdvmGuiOtA_ziZapEyKoIRP9lu",
       "depth1Complete": true,
-      "depth2Complete": false,
+      "depth2Complete": true,
       "pieceCount": 1,
-      "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "scannedCount": 1,
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "34-IC協奏曲系列",
       "seriesName": "34-IC協奏曲系列",
       "id": "1DsXI_q9zpY9C4TWfGwnEkNSsJex73aJF",
       "depth1Complete": true,
-      "depth2Complete": false,
+      "depth2Complete": true,
       "pieceCount": 5,
-      "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "scannedCount": 5,
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "35-OT其他",
       "seriesName": "35-OT其他",
       "id": "1OTgV_3ffT-Twi-JTKzNvLPJ_QL5IBD_y",
       "depth1Complete": true,
-      "depth2Complete": false,
+      "depth2Complete": true,
       "pieceCount": 7,
-      "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "scannedCount": 7,
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "36-PER打擊重奏",
       "seriesName": "36-PER打擊重奏",
       "id": "1pDhunYbOMJJUnF2I-ac8Fo7QB2znJvqA",
       "depth1Complete": true,
-      "depth2Complete": false,
+      "depth2Complete": true,
       "pieceCount": 6,
-      "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "scannedCount": 6,
+      "lastUpdated": "2026-12-29T13:20:25Z"
     },
     {
       "seriesCode": "37-EN重奏系列",
       "seriesName": "37-EN重奏系列",
       "id": "1qlDPMwrFlwZCStnuHBfp5MNpXWOOJ-q6",
       "depth1Complete": true,
-      "depth2Complete": false,
+      "depth2Complete": true,
       "pieceCount": 5,
-      "scannedCount": 0,
-      "lastUpdated": "2026-12-29T12:45:20Z"
+      "scannedCount": 5,
+      "lastUpdated": "2026-12-29T13:20:25Z"
     }
   ]
 }
